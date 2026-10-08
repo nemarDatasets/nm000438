@@ -1,0 +1,144 @@
+{
+  "species": {
+    "Description": "Species of the participant",
+    "Levels": {
+      "homo sapiens": "Human"
+    },
+    "Source": "release files/participants.tsv (Pennsieve PennEPI release; 'home sapiens' in some releases normalised to 'homo sapiens')"
+  },
+  "population": {
+    "Description": "Adult or pediatric population classification",
+    "Levels": {
+      "adult": "adult",
+      "pediatric": "pediatric"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "sex": {
+    "Description": "Biological sex of the subject, collected from health record",
+    "Levels": {
+      "Female": "Female",
+      "Male": "Male"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "MRI_lesion": {
+    "Description": "Preimplant MRI lesion status",
+    "Levels": {
+      "lesional": "lesional",
+      "nonlesional": "nonlesional",
+      "n/a": "not available"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "MRI_lesionType": {
+    "Description": "Type of MRI lesion",
+    "Levels": {
+      "Encephalocele": "Encephalocele",
+      "FCD": "Focal Cortical Dysplasia",
+      "MTS": "Medial Temporal Sclerosis",
+      "Multiple": "see MRI_lesionDetails for description",
+      "Prior surgery": "prior resection",
+      "PVNH": "periventricular nodular heterotopia",
+      "Tubers": "Tubers",
+      "n/a": "nonlesional",
+      "Other": "see MRI_lesionDetails for description"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "MRI_lesionDetails": {
+    "Description": "Type of MRI lesion, specified",
+    "Source": "release files/participants.tsv"
+  },
+  "ieeg_isFocal": {
+    "Description": "Postimplant determination of seizure onset focality",
+    "Levels": {
+      "focal": "focal",
+      "nonfocal": "nonfocal"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "age_intervention": {
+    "Description": "Age of subject at postimplant surgical intervention",
+    "Units": "years",
+    "Source": "release files/participants.tsv"
+  },
+  "intervention_type": {
+    "Description": "Postimplant intervention, associated data in postsurgery session if applicable",
+    "Levels": {
+      "ablation": "laser ablation",
+      "DBS": "Deep brain stimulation device",
+      "medication": "medication management, no surgical intervention post iEEG implant",
+      "resection": "resection",
+      "RNS": "Responsive neurostimulation (NeuroPace RNS System)",
+      "VNS": "Vagal nerve stimulator device"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "intervention_side": {
+    "Description": "Hemisphere of surgical intervention",
+    "Levels": {
+      "Bilateral": "Bilateral",
+      "Left": "Left",
+      "Right": "Right",
+      "n/a": "no surgical intervention"
+    },
+    "Source": "release files/participants.tsv"
+  },
+  "intervention_location": {
+    "Description": "Brain region of surgical intervention",
+    "Source": "release files/participants.tsv"
+  },
+  "seizure_Engel12m": {
+    "Description": "Engel outcome classification 12 months post-surgical intervention; integer represents roman numeral classes and .1 = A, .2 = B, .3 = C, .4 = D",
+    "Reference": "Wieser HG, Blume WT, Fish D, Goldensohn E, Hufnagel A, King D, Sperling MR, L\u00fcders H, Pedley TA; Commission on Neurosurgery of the International League Against Epilepsy (ILAE). ILAE Commission Report. Proposal for a new classification of outcome with respect to epileptic seizures following epilepsy surgery. Epilepsia. 2001 Feb;42(2):282-6. PMID: 11240604.",
+    "Units": "number class",
+    "Source": "release files/participants.tsv"
+  },
+  "seizure_Engel24m": {
+    "Description": "Engel outcome classification 24 months postsurgical intervention; integer represents roman numeral classes and .1 = A, .2 = B, .3 = C, .4 = D",
+    "Reference": "Wieser HG, Blume WT, Fish D, Goldensohn E, Hufnagel A, King D, Sperling MR, L\u00fcders H, Pedley TA; Commission on Neurosurgery of the International League Against Epilepsy (ILAE). ILAE Commission Report. Proposal for a new classification of outcome with respect to epileptic seizures following epilepsy surgery. Epilepsia. 2001 Feb;42(2):282-6. PMID: 11240604.",
+    "Units": "number class",
+    "Source": "release files/participants.tsv"
+  },
+  "fiveSenseScore": {
+    "Description": "5-SENSE Score",
+    "Reference": "Astner-Rohracher A, Zimmermann G, Avigdor T, Abdallah C, Barot N, Br\u00e1zdil M, Dole\u017ealov\u00e1 I, Gotman J, Hall JA, Ikeda K, Kahane P, Kalss G, Kokkinos V, Leitinger M, Mindruta I, Minotti L, Mizera MM, Oane I, Richardson M, Schuele SU, Trinka E, Urban A, Whatley B, Dubeau F, Frauscher B. Development and Validation of the 5-SENSE Score to Predict Focality of the Seizure-Onset Zone as Assessed by Stereoelectroencephalography. JAMA Neurol. 2022 Jan 1;79(1):70-79. doi: 10.1001/jamaneurol.2021.4405. PMID: 34870697; PMCID: PMC8649918.",
+    "Units": "number index",
+    "Source": "release files/participants.tsv"
+  },
+  "pennsieve_id": {
+    "Description": "Pennsieve Discover dataset id of the single-subject PennEPI release"
+  },
+  "pennsieve_doi": {
+    "Description": "DOI of the PennEPI release"
+  },
+  "ieeg_org_id": {
+    "Description": "IEEG.org dataset name of the same recording when the release states it (release readme.md: 'Previously published on ieeg.org as <id>'); n/a when the release does not state it"
+  },
+  "implant_type": {
+    "Description": "electrode types in *_electrodes.tsv type column (SEEG/grid/strip/depth)",
+    "Source": "primary/sub-*/ses-postimplant/ieeg/*_space-MNI152NLin6ASym_electrodes.tsv"
+  },
+  "implanted_hemisphere": {
+    "Source": "*_electrodes.tsv hemisphere column"
+  },
+  "n_contacts": {
+    "Description": "SEEGChannelCount + ECOGChannelCount",
+    "Source": "*_task-clinical_ieeg.json"
+  },
+  "n_localised": {
+    "Description": "rows in *_electrodes.tsv (0 = no localisation file in the release)",
+    "Source": "release listing"
+  },
+  "regions_sampled": {
+    "Description": "coarse regions of the roi labels",
+    "Source": "*_electrodes.tsv roi via regionmap.map_label"
+  },
+  "pennsieve_version": {
+    "Description": "Pennsieve Discover version that was converted"
+  },
+  "ds004100_participant": {
+    "Description": "Participant of OpenNeuro ds004100 / NEMAR on004100 (HUP iEEG, short EDF clips) who is the same patient, when this can be established from public files (ieeg_org_id HUPnnn = ds004100 sub-HUPnnn); n/a = not established"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "Name": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nishant Sinha",
+    "Erin C. Conrad",
+    "Kathryn A. Davis",
+    "Joost B. Wagenaar",
+    "Brian Litt"
+  ],
+  "Acknowledgements": "Single-subject releases PennEPI000xx published on Pennsieve Discover / Epilepsy.Science by the University of Pennsylvania (Penn CNT), prepared by the iEEG-BIDS Migration Tool (github.com/Pennsieve/migrationtools). Converted for NEMAR from MEF 2.1 to BrainVision; MEF decoding uses mef_lib_2_1 (Mayo Systems Electrophysiology Laboratory, Apache-2.0).",
+  "HowToAcknowledge": "Please cite this dataset using the information in the footer found on epilepsy.science Cite each release DOI used (participants.tsv pennsieve_doi) and Lucas et al. 2024 Epilepsia doi:10.1111/epi.17863 for the electrode localisation.",
+  "Funding": [
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health K99NS138680",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health K23NS121401",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health R01NS125137",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health R01NS116504",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health U24NS134536",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health U24NS063930",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health R61NS125568",
+    "National Institue of Neurological Disorders and Stroke of the National Institutes of Health DP1NS122038",
+    "The Burroughs Welcome Fund"
+  ],
+  "EthicsApprovals": [
+    "University of Pennsylvania Human Research Protections Program, Institutional Review Boards (Protocol 703979, 811097, and/or 821778)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.26275/zhx9-8ltk",
+    "https://doi.org/10.1111/epi.17863",
+    "https://doi.org/10.48550/arxiv.2409.10509",
+    "https://epilepsy.science",
+    "https://openneuro.org/datasets/ds004100 (overlapping patient: PennEPI00049 = HUP173)"
+  ],
+  "Keywords": [
+    "epilepsy",
+    "intracranial EEG",
+    "stereo-EEG",
+    "ECoG",
+    "long-term monitoring",
+    "MRI",
+    "electrode localisation",
+    "epilepsy.science"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w8_convert_pennepi.py + mef2dump (NEMAR conversion)",
+      "Description": "MEF 2.1 decoded with mef_lib_2_1 (block CRCs validated), runs split at MEF discontinuities, written as BrainVision INT_32 (lossless integer counts), every sample compared with the decoded MEF; release sidecars, electrodes and defaced anatomical MRI carried over; all other release files in sourcedata/."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.26275/bqfv-kfqd",
+      "URL": "https://discover.pennsieve.io/datasets/564/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/emjx-1cm7",
+      "URL": "https://discover.pennsieve.io/datasets/623/version/1",
+      "Version": "1"
+    }
+  ]
+}

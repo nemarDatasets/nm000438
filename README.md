@@ -1,0 +1,101 @@
+# PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)
+
+## Overview
+Long-term clinical intracranial EEG (mostly stereo-EEG, some grids/strips) from patients with medication-resistant
+focal epilepsy evaluated at the Penn Epilepsy Center (Hospital of the University of Pennsylvania), with electrode
+localisation (iEEG-recon, MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, clinical
+and outcome variables. The source is 103 single-subject releases "PennEPI000xx" on Pennsieve Discover / Epilepsy.Science
+(publisher: The University of Pennsylvania; creator Nishant Sinha; contributors Erin C. Conrad, Kathryn A. Davis, Joost
+B. Wagenaar, Brian Litt; licence "Creative Commons Attribution" = CC-BY-4.0). Release readme: "Previously published on
+ieeg.org, this dataset has been supplemented with metadata, imaging, derivatives and republished on Epilepsy.Science
+using semi-automated migration methods."
+
+This NEMAR dataset is filled in subject batches; this version holds 2 subject(s), 17 runs, 136 h of iEEG.
+
+| participant | Pennsieve release | channels | Hz | runs | hours | defaced MRI | IEEG.org id |
+|---|---|---|---|---|---|---|---|
+| sub-PennEPI00014 | 564 v1 (doi:10.26275/bqfv-kfqd) | 86 | 500 | 10 | 88.1 | 0 | n/a |
+| sub-PennEPI00051 | 623 v1 (doi:10.26275/emjx-1cm7) | 140 | 512 | 7 | 47.9 | 0 | n/a |
+
+## Overlap with OpenNeuro ds004100 / NEMAR on004100
+ds004100 ("HUP iEEG Epilepsy Dataset", Bernabei et al.) holds short ictal and interictal EDF clips (minutes) of 58 HUP
+patients. PennEPI holds the full continuous monitoring of IEEG.org recordings plus imaging. The releases state their
+IEEG.org name only for PennEPI00049 ("Previously published on ieeg.org as HUP173_phaseII"); sub-HUP173 is in ds004100,
+so sub-PennEPI00049 is the same patient (participants.tsv `ieeg_org_id`, `ds004100_participant`). The other releases do
+not state their IEEG.org id, so further overlap with ds004100 cannot be established from the public files; it is
+possible. Decision recorded by the depositor (2026-10-08): upload as new content with the overlap documented.
+
+## Data
+- `sub-*/ses-postimplant/ieeg/*_task-clinical_run-NN_ieeg.vhdr/.eeg/.vmrk`: BrainVision INT_32, the MEF integer samples
+  unchanged; per channel resolution = MEF voltage_conversion_factor in µV per count, written with its sign
+  (1 subject(s) have a negative factor in the MEF headers, i.e. inverted polarity as stored; readers that apply
+  the resolution recover the same µV values as MEF readers). One run per continuous MEF segment: runs start at the
+  discontinuities flagged in the MEF block headers; `ses-postimplant/*_scans.tsv` gives each run's offset in seconds from
+  the start of the recording (calendar times are not released; see Privacy).
+- `_ieeg.json`: fields from the release `_ieeg.json` (Natus Quantum, Penn Medicine, AD-TECH electrodes, iEEGReference,
+  iEEGGround, TaskDescription), with SamplingFrequency from the MEF headers, RecordingDuration per run in seconds,
+  RecordingType continuous per run, and HardwareFilters from the release "Hardware bandwidth filter" min/max.
+- `_channels.tsv`: type, reference and group from the release `_channels.tsv`. The release lists `high_cutoff` 0.01 and
+  `low_cutoff` n/a (the high-pass value in the low-pass column); per-channel cut-offs are therefore written n/a and the
+  amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a).
+- `_space-MNI152NLin6Asym_electrodes.tsv` + `_coordsystem.json`: from the release (iEEG-recon, Lucas et al.
+  2024, Epilepsia, doi:10.1111/epi.17863), plus two derived columns from the NEMAR enrichment lane (`region_coarse`,
+  `atlas_label_aal3_coarse`; see electrodes.json). The release writes the space as "MNI152NLin6ASym", which is not a
+  BIDS label; it is written here as the BIDS template label "MNI152NLin6Asym" (case only, file names and
+  iEEGCoordinateSystem). Source inconsistency kept as released: the description says "Transformation of electrodes to
+  MNI152NLin2009cAsym standard space". Subjects whose release has no electrode localisation get an electrodes.tsv with
+  the iEEG contacts of the channel list and coordinates n/a (coordsystem "Other"; see the notes per subject);
+  electrode names in electrodes.tsv may drop the leading zero of the channel names (LD1 vs LD01). The coordsystem
+  `IntendedFor` (bids::derivatives/freesurfer/mri/T1.nii.gz) is removed because that file lives in sourcedata here.
+- `ses-preimplant/anat/*_acq-3Ddefaced_T1w|T2w`: the release's defaced pre-implant MRI (`acq-3D_defaced` renamed to a
+  valid BIDS label; empty JSON fields dropped). Other imaging (post-implant CT, post-surgery T1w, DWI, fMRI, field maps),
+  the scalp EEG EDF and all derivatives (FreeSurfer, iEEG-recon modules 1-4, voxtool) are in sourcedata (not BIDS-valid
+  as released).
+- `participants.tsv`: the release participants.tsv columns (population, sex, MRI lesion, focality, age and type of
+  intervention, Engel outcome at 12/24 months, 5-SENSE score), Pennsieve id/version/DOI, the IEEG.org crosswalk, and
+  enrichment columns (implant type/hemisphere, contacts, localised contacts, regions sampled).
+- `sourcedata/pennsieve-<id>-v<ver>/`: the complete release (MEF 2.1 originals byte-identical under
+  `files/primary/.../*_ieeg-mef/`, release sidecars, imaging, derivatives, metadata models, readme, manifest, the
+  Pennsieve file listing with checksums `pennsieve_listing.tsv` and the fetch log). `promoted_to_bids.tsv` lists the
+  files that moved into the BIDS tree, `date_scrub.tsv` / `edf_scrub.tsv` the privacy edits (see Privacy), and
+  `nemar_convert_log.txt` the conversion log.
+
+## Notes per subject (from the conversion)
+- sub-PennEPI00014: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 84 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00051: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00051: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+
+## Enrichment (NEMAR batch-3 enrichment lane)
+
+**Task / paradigm.** "IEEG monitoring for diagnostic clinical purposes, secondary use of clinical data for research purposes" (TaskDescription in each *_task-clinical_ieeg.json); RecordingType discontinuous. Releases were migrated from IEEG.org and supplemented with metadata, imaging and derivatives on Epilepsy.Science (PennEPI00049 readme.md: "Previously published on ieeg.org as HUP173_phaseII").
+
+**Recording system.** Natus Quantum in 103/103 releases with an ieeg.json; SamplingFrequency 1024 Hz (55), 512 Hz (37), 500 Hz (10), 256 Hz (1); hardware bandwidth e.g. 0.01-4000 Hz (PennEPI00049); PowerLineFrequency 60 Hz (*_ieeg.json). Median 130 iEEG channels per subject.
+
+**Reference scheme.** Per subject in iEEGReference / iEEGGround (e.g. PennEPI00049: reference LE10, ground RE06) (*_ieeg.json).
+
+**Electrode types.** Mostly SEEG (11954 of 12763 localised contacts), plus grid (368), strip (333) and depth (96) contacts; ElectrodeManufacturer e.g. AD-TECH (electrodes.tsv, ieeg.json).
+
+**Localisation method.** iEEG-recon (Lucas et al. 2024, Epilepsia, doi:10.1111/epi.17863): CT-to-T1 coregistration, FreeSurfer labels (roi), MNI152 transformation (module4). 88 of 104 releases ship primary/.../*_space-MNI152NLin6ASym_electrodes.tsv (name, x, y, z, size, manufacturer, group, hemisphere, type, dimension, roi) and derivatives/ieeg_recon/module3/electrodes2ROI.csv (native mm/vox + roi) and module4/electrodes2ROI_mni.csv.
+
+## Privacy
+MEF headers: subject name, subject id, anonymised-name, institution and comment fields are empty in every channel of
+every converted subject (checked by the converter; a non-empty value stops the subject); recording start times are in
+January 2000, the IEEG.org de-identification epoch, not calendar dates; data unencrypted. Text files of the releases
+(JSON/TSV/CSV/JSONL/logs) are copied with every calendar date set to day 01 (`date_scrub.tsv`; the unedited copies are
+not part of this deposit). The scalp EEG EDF header has its patient field set to "X X X X" and its start date day set to
+01 (`edf_scrub.tsv`). Ages are as released (age at intervention / at session, years). The post-surgery T1w and the CT
+are not labelled defaced in the release and are kept only in sourcedata as released.
+
+## Ethics approval
+University of Pennsylvania Human Research Protections Program, Institutional Review Boards (Protocol 703979, 811097, and/or 821778) (release dataset_description.json).
+
+## Funding
+National Institue of Neurological Disorders and Stroke of the National Institutes of Health K99NS138680; National Institue of Neurological Disorders and Stroke of the National Institutes of Health K23NS121401; National Institue of Neurological Disorders and Stroke of the National Institutes of Health R01NS125137; National Institue of Neurological Disorders and Stroke of the National Institutes of Health R01NS116504; National Institue of Neurological Disorders and Stroke of the National Institutes of Health U24NS134536; National Institue of Neurological Disorders and Stroke of the National Institutes of Health U24NS063930; National Institue of Neurological Disorders and Stroke of the National Institutes of Health R61NS125568; National Institue of Neurological Disorders and Stroke of the National Institutes of Health DP1NS122038; The Burroughs Welcome Fund.
+
+## Licence
+CC-BY-4.0 (Pennsieve licence "Creative Commons Attribution"; release dataset_description.json "CC-BY").
+
+## Conversion
+MEF 2.1 decoded with mef_lib_2_1 (github.com/benbrinkmann/mef_lib_2_1, Apache-2.0; block CRCs validated on the
+compressed bytes). All channels of a recording share the same segment boundaries (checked). Every written sample was
+compared with the decoded MEF sample (exact equality).

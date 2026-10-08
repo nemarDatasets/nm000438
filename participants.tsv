@@ -1,0 +1,3 @@
+participant_id	species	population	sex	MRI_lesion	MRI_lesionType	MRI_lesionDetails	ieeg_isFocal	age_intervention	intervention_type	intervention_side	intervention_location	seizure_Engel12m	seizure_Engel24m	fiveSenseScore	pennsieve_id	pennsieve_version	pennsieve_doi	ieeg_org_id	ds004100_participant	implant_type	implanted_hemisphere	n_contacts	n_localised	regions_sampled
+sub-PennEPI00014	homo sapiens	adult	Male	n/a	n/a	n/a	n/a	n/a	medication	n/a	n/a	n/a	n/a	n/a	564	1	doi:10.26275/bqfv-kfqd	n/a	n/a	n/a	n/a	84	0	n/a
+sub-PennEPI00051	homo sapiens	adult	Female	lesional	FCD	n/a	nonfocal	n/a	medication	n/a	n/a	n/a	n/a	0.244918535	623	1	doi:10.26275/emjx-1cm7	n/a	n/a	SEEG	bilateral	138	140	basal_ganglia;cing;ifg;insula;motor;pfc;wm
