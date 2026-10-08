@@ -1,0 +1,158 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Nishant Sinha": {
+      "orcid": "0000-0002-2090-4889"
+    },
+    "Erin C. Conrad": {},
+    "Kathryn A. Davis": {
+      "orcid": "0000-0002-7020-6480"
+    },
+    "Joost B. Wagenaar": {
+      "orcid": "0000-0003-0837-7120"
+    },
+    "Brian Litt": {
+      "orcid": "0000-0003-2732-6927"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.26275/bqfv-kfqd",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/emjx-1cm7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/zhx9-8ltk",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1111/epi.17863",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.48550/arxiv.2409.10509",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000438",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000438",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "The Burroughs Welcome Fund"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "K99NS138680"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "K23NS121401"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "R01NS125137"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "R01NS116504"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "U24NS134536"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "U24NS063930"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "R61NS125568"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "DP1NS122038"
+    },
+    {
+      "funder_name": "Burroughs Wellcome Fund"
+    }
+  ],
+  "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "153 GB (610 files)"
+  ],
+  "formats": [
+    ".annot",
+    ".csv",
+    ".eeg",
+    ".gz",
+    ".html",
+    ".inflated",
+    ".itksnap",
+    ".json",
+    ".jsonl",
+    ".log",
+    ".mat",
+    ".md",
+    ".mef",
+    ".mgz",
+    ".pial",
+    ".png",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".white",
+    ".xfm"
+  ],
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings (mostly stereo-EEG, with some grids and strips) from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and Pennsieve Discover releases, and includes iEEG-recon electrode localisation in MNI152 space, defaced pre-implant MRI, and clinical and outcome variables. The current version contains 2 subjects, 17 runs and about 136 hours of recordings, converted from MEF 2.1 to BrainVision.",
+  "methods_description": "Recordings were acquired clinically with a Natus Quantum system using AD-TECH electrodes at sampling rates of 256-1024 Hz. Electrodes were localised with iEEG-recon (CT-to-T1 coregistration, FreeSurfer labels, MNI152 transformation). MEF 2.1 data were decoded with mef_lib_2_1, split into runs at MEF discontinuities, and written losslessly as BrainVision INT_32.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "electrode localisation"
+    },
+    {
+      "term": "long-term monitoring"
+    }
+  ],
+  "source_hash": "1ea43da44ac279c2cbed812a71156fd82e4ebda1da4ea0d888503e7b8ad7e2d9"
+}
