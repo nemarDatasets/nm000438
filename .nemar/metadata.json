@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science releases and converted to BIDS with BrainVision files. They include electrode localisation (iEEG-recon, MNI152 coordinates, FreeSurfer labels), defaced pre-implant MRI, and clinical and outcome variables. This version contains 3 subjects, 42 runs and about 372 hours of iEEG.",
+  "methods_description": "Recordings were acquired clinically with a Natus Quantum system (AD-TECH electrodes) at sampling rates of 256-1024 Hz. MEF 2.1 data were decoded and written losslessly as BrainVision INT_32, split into runs at MEF discontinuities. Electrodes were localised with iEEG-recon (CT-to-T1 coregistration, FreeSurfer labels, MNI152 coordinates).",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Nishant Sinha": {
       "orcid": "0000-0002-2090-4889"
@@ -16,6 +21,30 @@
       "orcid": "0000-0003-2732-6927"
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "long-term monitoring"
+    },
+    {
+      "term": "electrode localisation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26275/bqfv-kfqd",
@@ -26,11 +55,6 @@
       "identifier": "10.26275/emjx-1cm7",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.26275/zhx9-8ltk",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "10.1111/epi.17863",
@@ -51,6 +75,11 @@
       "identifier": "https://nemar.org/dataset/nm000438",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.26275/zhx9-8ltk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -93,66 +122,66 @@
       "funder_name": "Burroughs Wellcome Fund"
     }
   ],
-  "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
   "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg",
+    "anat"
+  ],
   "sizes": [
-    "153 GB (610 files)"
+    "314 GB (1197 files)"
   ],
   "formats": [
+    ".H",
+    ".K",
+    ".T1",
     ".annot",
+    ".area",
+    ".avg_curv",
+    ".bval",
+    ".bvec",
+    ".crv",
     ".csv",
+    ".curv",
+    ".dat",
+    ".defect_borders",
+    ".defect_chull",
+    ".defect_labels",
+    ".edf",
     ".eeg",
     ".gz",
     ".html",
     ".inflated",
     ".itksnap",
+    ".jacobian_white",
     ".json",
     ".jsonl",
     ".log",
     ".mat",
     ".md",
     ".mef",
+    ".mgh",
     ".mgz",
+    ".mid",
+    ".nofix",
+    ".orig",
     ".pial",
     ".png",
+    ".pointset",
+    ".preaparc",
+    ".premesh",
+    ".reg",
+    ".smoothwm",
+    ".sphere",
+    ".sulc",
+    ".thickness",
     ".tsv",
     ".txt",
     ".vhdr",
     ".vmrk",
+    ".volume",
     ".white",
     ".xfm"
   ],
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings (mostly stereo-EEG, with some grids and strips) from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and Pennsieve Discover releases, and includes iEEG-recon electrode localisation in MNI152 space, defaced pre-implant MRI, and clinical and outcome variables. The current version contains 2 subjects, 17 runs and about 136 hours of recordings, converted from MEF 2.1 to BrainVision.",
-  "methods_description": "Recordings were acquired clinically with a Natus Quantum system using AD-TECH electrodes at sampling rates of 256-1024 Hz. Electrodes were localised with iEEG-recon (CT-to-T1 coregistration, FreeSurfer labels, MNI152 transformation). MEF 2.1 data were decoded with mef_lib_2_1, split into runs at MEF discontinuities, and written losslessly as BrainVision INT_32.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "electrode localisation"
-    },
-    {
-      "term": "long-term monitoring"
-    }
-  ],
-  "source_hash": "1ea43da44ac279c2cbed812a71156fd82e4ebda1da4ea0d888503e7b8ad7e2d9"
+  "source_hash": "2894fb80af5b0c71f9c587cfd6b75f03afca877af7172ee9b76a61ccd0502dd3"
 }
