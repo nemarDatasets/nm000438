@@ -1,0 +1,31 @@
+{
+  "TaskName": "clinical",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "LE10",
+  "iEEGGround": "RE06",
+  "Manufacturer": "Natus",
+  "ManufacturersModelName": "Quantum",
+  "InstitutionName": "Penn Medicine",
+  "ElectrodeManufacturer": "AD-TECH",
+  "TaskDescription": "IEEG monitoring for diagnostic clinical purposes, secondary use of clinical data for research purposes",
+  "SamplingFrequency": 256,
+  "RecordingDuration": 55898.035156,
+  "RecordingType": "continuous",
+  "HardwareFilters": {
+    "HighpassFilter": {
+      "CutoffFrequency": 0.01
+    },
+    "LowpassFilter": {
+      "CutoffFrequency": 4000.0
+    }
+  },
+  "ECGChannelCount": 2,
+  "ECOGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "SEEGChannelCount": 124,
+  "TriggerChannelCount": 0
+}
