@@ -1,0 +1,12 @@
+{
+  "acq_time": {
+    "Description": "Not released: the MEF recording start is the IEEG.org de-identification epoch (2000-01), not a calendar date"
+  },
+  "start_offset_s": {
+    "Description": "Start of the run in seconds after the start of the MEF recording (runs are split at the discontinuities flagged in the MEF block headers)",
+    "Units": "s"
+  },
+  "n_samples": {
+    "Description": "Samples per channel in the run"
+  }
+}

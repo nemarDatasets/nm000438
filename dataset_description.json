@@ -51,6 +51,11 @@
   ],
   "SourceDatasets": [
     {
+      "DOI": "doi:10.26275/jorx-ino0",
+      "URL": "https://discover.pennsieve.io/datasets/518/version/2",
+      "Version": "2"
+    },
+    {
       "DOI": "doi:10.26275/bqfv-kfqd",
       "URL": "https://discover.pennsieve.io/datasets/564/version/1",
       "Version": "1"
@@ -63,6 +68,51 @@
     {
       "DOI": "doi:10.26275/emjx-1cm7",
       "URL": "https://discover.pennsieve.io/datasets/623/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/iqgp-3b0i",
+      "URL": "https://discover.pennsieve.io/datasets/549/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/dlmu-465o",
+      "URL": "https://discover.pennsieve.io/datasets/550/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/syt8-qasv",
+      "URL": "https://discover.pennsieve.io/datasets/551/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/x77b-qofr",
+      "URL": "https://discover.pennsieve.io/datasets/552/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/ttus-bgkl",
+      "URL": "https://discover.pennsieve.io/datasets/553/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/hsw2-jfhf",
+      "URL": "https://discover.pennsieve.io/datasets/555/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/uxqa-epr2",
+      "URL": "https://discover.pennsieve.io/datasets/556/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/jjv4-0awi",
+      "URL": "https://discover.pennsieve.io/datasets/557/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/tbdm-jj1w",
+      "URL": "https://discover.pennsieve.io/datasets/558/version/1",
       "Version": "1"
     }
   ]
