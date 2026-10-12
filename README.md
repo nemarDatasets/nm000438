@@ -10,7 +10,7 @@ B. Wagenaar, Brian Litt; licence "Creative Commons Attribution" = CC-BY-4.0). Re
 ieeg.org, this dataset has been supplemented with metadata, imaging, derivatives and republished on Epilepsy.Science
 using semi-automated migration methods."
 
-This NEMAR dataset is filled in subject batches; this version holds 13 subject(s), 1107 runs, 2342 h of iEEG.
+This NEMAR dataset is filled in subject batches; this version holds 23 subject(s), 1240 runs, 4257 h of iEEG.
 
 | participant | Pennsieve release | channels | Hz | runs | hours | defaced MRI | IEEG.org id |
 |---|---|---|---|---|---|---|---|
@@ -27,6 +27,16 @@ This NEMAR dataset is filled in subject batches; this version holds 13 subject(s
 | sub-PennEPI00093 | 556 v1 (doi:10.26275/uxqa-epr2) | 102 | 1024 | 9 | 148.4 | 1 | n/a |
 | sub-PennEPI00095 | 557 v1 (doi:10.26275/jjv4-0awi) | 129 | 1024 | 14 | 289.3 | 0 | n/a |
 | sub-PennEPI00096 | 558 v1 (doi:10.26275/tbdm-jj1w) | 68 | 1024 | 12 | 163.4 | 0 | n/a |
+| sub-PennEPI00098 | 559 v1 (doi:10.26275/odty-geri) | 186 | 1024 | 8 | 146.6 | 0 | n/a |
+| sub-PennEPI00099 | 560 v1 (doi:10.26275/kjjk-wzzu) | 178 | 1024 | 10 | 146.2 | 0 | n/a |
+| sub-PennEPI00102 | 561 v1 (doi:10.26275/jb2c-ulmo) | 202 | 1024 | 11 | 144.8 | 0 | n/a |
+| sub-PennEPI00103 | 565 v1 (doi:10.26275/g7wk-ofgm) | 110 | 1024 | 9 | 115.9 | 0 | n/a |
+| sub-PennEPI00106 | 566 v1 (doi:10.26275/kwdv-ho7s) | 183 | 1024 | 12 | 188.7 | 0 | n/a |
+| sub-PennEPI00107 | 567 v1 (doi:10.26275/2yrx-wfzi) | 126 | 1024 | 12 | 138.9 | 0 | n/a |
+| sub-PennEPI00108 | 568 v1 (doi:10.26275/urxl-wlej) | 186 | 1024 | 24 | 283.3 | 0 | n/a |
+| sub-PennEPI00110 | 569 v1 (doi:10.26275/ij7d-w8ww) | 126 | 1024 | 11 | 137.8 | 0 | n/a |
+| sub-PennEPI00137 | 562 v1 (doi:10.26275/gwbh-jbac) | 162 | 1024 | 6 | 89.4 | 0 | n/a |
+| sub-PennEPI00138 | 563 v1 (doi:10.26275/rvrl-nghk) | 166 | 1024 | 30 | 522.8 | 0 | n/a |
 
 ## Overlap with OpenNeuro ds004100 / NEMAR on004100
 ds004100 ("HUP iEEG Epilepsy Dataset", Bernabei et al.) holds short ictal and interictal EDF clips (minutes) of 58 HUP
@@ -39,7 +49,7 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 ## Data
 - `sub-*/ses-postimplant/ieeg/*_task-clinical_run-NN_ieeg.vhdr/.eeg/.vmrk`: BrainVision INT_32, the MEF integer samples
   unchanged; per channel resolution = MEF voltage_conversion_factor in µV per count, written with its sign
-  (11 subject(s) have a negative factor in the MEF headers, i.e. inverted polarity as stored; readers that apply
+  (21 subject(s) have a negative factor in the MEF headers, i.e. inverted polarity as stored; readers that apply
   the resolution recover the same µV values as MEF readers). One run per continuous MEF segment: runs start at the
   discontinuities flagged in the MEF block headers; `ses-postimplant/*_scans.tsv` gives each run's offset in seconds from
   the start of the recording (calendar times are not released; see Privacy).
@@ -108,6 +118,28 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 - sub-PennEPI00096: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00096: sub-PennEPI00096_ses-postimplant_task-clinical: 2 MEF channel(s) not in the release channels.tsv: ['Cz', 'Fz']
 - sub-PennEPI00096: sub-PennEPI00096_ses-postimplant_task-clinical: 2 release channels.tsv row(s) without a MEF file: ['CZ', 'FZ']
+- sub-PennEPI00098: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00098: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00099: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00099: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00102: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 194 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00102: sub-PennEPI00102_ses-postimplant_task-clinical: 2 MEF channel(s) not in the release channels.tsv: ['Cz', 'Fz']
+- sub-PennEPI00102: sub-PennEPI00102_ses-postimplant_task-clinical: 2 release channels.tsv row(s) without a MEF file: ['CZ', 'FZ']
+- sub-PennEPI00103: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00103: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00106: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00106: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00106: sub-PennEPI00106_ses-postimplant_task-clinical: 3 MEF channel(s) not in the release channels.tsv: ['Cz', 'Fp1', 'Fz']
+- sub-PennEPI00106: sub-PennEPI00106_ses-postimplant_task-clinical: 3 release channels.tsv row(s) without a MEF file: ['CZ', 'FP1', 'FZ']
+- sub-PennEPI00107: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00107: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00108: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 178 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00110: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00110: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00137: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00137: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00138: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00138: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 
 ## Enrichment (NEMAR batch-3 enrichment lane)
 

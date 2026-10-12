@@ -73,7 +73,7 @@
       "RNS": "Responsive neurostimulation (NeuroPace RNS System)",
       "VNS": "Vagal nerve stimulator device"
     },
-    "Source": "release files/participants.tsv"
+    "Source": "release files/participants.tsv ('Resection' in some releases written as the Levels key 'resection' (letter case only; the release files in sourcedata keep the original))"
   },
   "intervention_side": {
     "Description": "Hemisphere of surgical intervention",
