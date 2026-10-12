@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science releases and converted to BIDS with BrainVision files. They include electrode localisation (iEEG-recon, MNI152 coordinates, FreeSurfer labels), defaced pre-implant MRI, and clinical and outcome variables. This version contains 3 subjects, 42 runs and about 372 hours of iEEG.",
-  "methods_description": "Recordings were acquired clinically with a Natus Quantum system (AD-TECH electrodes) at sampling rates of 256-1024 Hz. MEF 2.1 data were decoded and written losslessly as BrainVision INT_32, split into runs at MEF discontinuities. Electrodes were localised with iEEG-recon (CT-to-T1 coregistration, FreeSurfer labels, MNI152 coordinates).",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover/Epilepsy.Science single-subject releases and converted to BIDS with BrainVision files. The current version holds 13 subjects, 1107 runs and about 2342 hours of iEEG. It includes electrode localisation in MNI152 space with FreeSurfer labels, defaced pre-implant MRI, and clinical and outcome variables.",
+  "methods_description": "Recordings were acquired clinically with Natus Quantum amplifiers and AD-TECH electrodes. Original MEF 2.1 files were decoded losslessly and written as BrainVision INT_32, with runs split at MEF discontinuities. Electrode localisation was performed with iEEG-recon and pre-implant MRI was defaced.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,14 +29,14 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "long-term monitoring"
@@ -78,6 +78,56 @@
     },
     {
       "identifier": "10.26275/zhx9-8ltk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/jorx-ino0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/iqgp-3b0i",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/dlmu-465o",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/syt8-qasv",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/x77b-qofr",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ttus-bgkl",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/hsw2-jfhf",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/uxqa-epr2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/jjv4-0awi",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/tbdm-jj1w",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
@@ -129,7 +179,7 @@
     "anat"
   ],
   "sizes": [
-    "314 GB (1197 files)"
+    "5.61 TB (7430 files)"
   ],
   "formats": [
     ".H",
@@ -183,5 +233,5 @@
     ".white",
     ".xfm"
   ],
-  "source_hash": "2894fb80af5b0c71f9c587cfd6b75f03afca877af7172ee9b76a61ccd0502dd3"
+  "source_hash": "add1ba9bb2b8cfc58ed2e6bf54e24d2ce4520eb0b34082f7bef086ecdd14a94c"
 }
