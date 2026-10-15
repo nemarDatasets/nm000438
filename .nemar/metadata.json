@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover/Epilepsy.Science single-subject releases and converted to BIDS with BrainVision files. The current version holds 13 subjects, 1107 runs and about 2342 hours of iEEG. It includes electrode localisation in MNI152 space with FreeSurfer labels, defaced pre-implant MRI, and clinical and outcome variables.",
-  "methods_description": "Recordings were acquired clinically with Natus Quantum amplifiers and AD-TECH electrodes. Original MEF 2.1 files were decoded losslessly and written as BrainVision INT_32, with runs split at MEF discontinuities. Electrode localisation was performed with iEEG-recon and pre-implant MRI was defaced.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. This batch contains 23 subjects, 1240 runs and about 4257 hours of iEEG, migrated from IEEG.org and Pennsieve Discover/Epilepsy.Science releases. It includes electrode localisation in MNI152 space with FreeSurfer labels, defaced pre-implant MRI, and clinical and surgical outcome variables.",
+  "methods_description": "Recordings were acquired clinically with Natus Quantum amplifiers and AD-TECH electrodes. Original MEF 2.1 data were decoded and split at discontinuities into runs, then written losslessly as BrainVision INT_32. Electrodes were localised with iEEG-recon, and defaced pre-implant MRI was carried over. All other release files were kept in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,14 +29,12 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "electrocorticography"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "long-term monitoring"
@@ -130,6 +128,56 @@
       "identifier": "10.26275/tbdm-jj1w",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/odty-geri",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/kjjk-wzzu",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/jb2c-ulmo",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/g7wk-ofgm",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/kwdv-ho7s",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/2yrx-wfzi",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/urxl-wlej",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ij7d-w8ww",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/gwbh-jbac",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/rvrl-nghk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -179,7 +227,7 @@
     "anat"
   ],
   "sizes": [
-    "5.61 TB (7430 files)"
+    "12.07 TB (12075 files)"
   ],
   "formats": [
     ".H",
@@ -233,5 +281,5 @@
     ".white",
     ".xfm"
   ],
-  "source_hash": "add1ba9bb2b8cfc58ed2e6bf54e24d2ce4520eb0b34082f7bef086ecdd14a94c"
+  "source_hash": "b1fece9bdea3b7291c00f4fc92bd0311362e69056221eff2c0e4532159550fae"
 }
