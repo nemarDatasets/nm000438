@@ -1,0 +1,9 @@
+{
+  "session_description": {
+    "Description": "From the release sessions.tsv"
+  },
+  "subject_age_session": {
+    "Description": "Age at the session, from the release sessions.tsv",
+    "Units": "year"
+  }
+}

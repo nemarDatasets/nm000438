@@ -51,6 +51,11 @@
   ],
   "SourceDatasets": [
     {
+      "DOI": "doi:10.26275/yku7-tnny",
+      "URL": "https://discover.pennsieve.io/datasets/580/version/1",
+      "Version": "1"
+    },
+    {
       "DOI": "doi:10.26275/jorx-ino0",
       "URL": "https://discover.pennsieve.io/datasets/518/version/2",
       "Version": "2"
@@ -61,6 +66,26 @@
       "Version": "1"
     },
     {
+      "DOI": "doi:10.26275/ephg-k2x6",
+      "URL": "https://discover.pennsieve.io/datasets/581/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/ayxx-sus2",
+      "URL": "https://discover.pennsieve.io/datasets/582/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/yyoy-ewsc",
+      "URL": "https://discover.pennsieve.io/datasets/583/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/mty4-mtpi",
+      "URL": "https://discover.pennsieve.io/datasets/584/version/1",
+      "Version": "1"
+    },
+    {
       "DOI": "doi:10.26275/zhx9-8ltk",
       "URL": "https://discover.pennsieve.io/datasets/458/version/5",
       "Version": "5"
@@ -68,6 +93,16 @@
     {
       "DOI": "doi:10.26275/emjx-1cm7",
       "URL": "https://discover.pennsieve.io/datasets/623/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/nhe2-tltb",
+      "URL": "https://discover.pennsieve.io/datasets/585/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/tvog-zqut",
+      "URL": "https://discover.pennsieve.io/datasets/586/version/1",
       "Version": "1"
     },
     {
@@ -201,6 +236,16 @@
       "Version": "1"
     },
     {
+      "DOI": "doi:10.26275/f8ji-7h8k",
+      "URL": "https://discover.pennsieve.io/datasets/578/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/dyj6-ppin",
+      "URL": "https://discover.pennsieve.io/datasets/579/version/1",
+      "Version": "1"
+    },
+    {
       "DOI": "doi:10.26275/gwbh-jbac",
       "URL": "https://discover.pennsieve.io/datasets/562/version/1",
       "Version": "1"
@@ -208,6 +253,11 @@
     {
       "DOI": "doi:10.26275/rvrl-nghk",
       "URL": "https://discover.pennsieve.io/datasets/563/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/mzs6-jvvy",
+      "URL": "https://discover.pennsieve.io/datasets/587/version/1",
       "Version": "1"
     }
   ]
