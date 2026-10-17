@@ -51,8 +51,18 @@
   ],
   "SourceDatasets": [
     {
+      "DOI": "doi:10.26275/ohk1-qwbz",
+      "URL": "https://discover.pennsieve.io/datasets/591/version/1",
+      "Version": "1"
+    },
+    {
       "DOI": "doi:10.26275/yku7-tnny",
       "URL": "https://discover.pennsieve.io/datasets/580/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/1lcq-s2og",
+      "URL": "https://discover.pennsieve.io/datasets/592/version/1",
       "Version": "1"
     },
     {
@@ -61,8 +71,38 @@
       "Version": "2"
     },
     {
+      "DOI": "doi:10.26275/p1w2-cxdc",
+      "URL": "https://discover.pennsieve.io/datasets/593/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/npwp-ccrp",
+      "URL": "https://discover.pennsieve.io/datasets/594/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/e99l-2jm3",
+      "URL": "https://discover.pennsieve.io/datasets/595/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/tzvf-l0gy",
+      "URL": "https://discover.pennsieve.io/datasets/596/version/1",
+      "Version": "1"
+    },
+    {
       "DOI": "doi:10.26275/bqfv-kfqd",
       "URL": "https://discover.pennsieve.io/datasets/564/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/5rah-70tj",
+      "URL": "https://discover.pennsieve.io/datasets/597/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/wedh-jf5c",
+      "URL": "https://discover.pennsieve.io/datasets/598/version/1",
       "Version": "1"
     },
     {
@@ -241,6 +281,11 @@
       "Version": "1"
     },
     {
+      "DOI": "doi:10.26275/u4ga-1mag",
+      "URL": "https://discover.pennsieve.io/datasets/589/version/1",
+      "Version": "1"
+    },
+    {
       "DOI": "doi:10.26275/dyj6-ppin",
       "URL": "https://discover.pennsieve.io/datasets/579/version/1",
       "Version": "1"
@@ -258,6 +303,11 @@
     {
       "DOI": "doi:10.26275/mzs6-jvvy",
       "URL": "https://discover.pennsieve.io/datasets/587/version/1",
+      "Version": "1"
+    },
+    {
+      "DOI": "doi:10.26275/tltq-p1i4",
+      "URL": "https://discover.pennsieve.io/datasets/588/version/1",
       "Version": "1"
     }
   ]
