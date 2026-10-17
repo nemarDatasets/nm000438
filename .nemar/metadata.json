@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and the Pennsieve Discover / Epilepsy.Science single-subject releases, and converted from MEF 2.1 to BrainVision. The current version contains 32 subjects, 1357 runs and about 6179 hours of recordings. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, and clinical and outcome variables.",
-  "methods_description": "Continuous clinical iEEG was recorded with a Natus Quantum system and AD-TECH electrodes. MEF 2.1 files were decoded with block CRC validation, split at MEF discontinuities into runs, and written losslessly as BrainVision INT_32. Electrodes were localised with iEEG-recon and registered to MNI152 space. Defaced pre-implant T1w/T2w MRI was carried over from the releases.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover releases into BIDS, with BrainVision-format continuous recordings, electrode localisation in MNI152 space with FreeSurfer labels, defaced pre-implant MRI, and clinical and outcome variables. This version contains 42 subjects, 1568 runs, and about 8428 hours of iEEG.",
+  "methods_description": "Recordings were acquired clinically with Natus Quantum amplifiers and AD-TECH electrodes. Original MEF 2.1 files were decoded with block CRC validation, split into runs at MEF discontinuities, and written losslessly as BrainVision INT_32. Electrodes were localised with iEEG-recon and mapped to MNI152 space.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -225,6 +225,56 @@
       "identifier": "10.26275/7t8s-tvea",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/yku7-tnny",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ephg-k2x6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ayxx-sus2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/yyoy-ewsc",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/mty4-mtpi",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/nhe2-tltb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/tvog-zqut",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/f8ji-7h8k",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/dyj6-ppin",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/mzs6-jvvy",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -274,7 +324,7 @@
     "anat"
   ],
   "sizes": [
-    "18.65 TB (17288 files)"
+    "24.33 TB (19902 files)"
   ],
   "formats": [
     ".H",
@@ -328,5 +378,5 @@
     ".white",
     ".xfm"
   ],
-  "source_hash": "d8e5d2704bd4ce6113cee7f89908860fd0d03dcdd7a49019cdd5c487c9f54704"
+  "source_hash": "7eeab0d10530e2f8159ac4a74fc1cc3f87e3a976a95de2490a42794cf9b1365a"
 }
