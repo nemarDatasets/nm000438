@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover releases into BIDS, with BrainVision-format continuous recordings, electrode localisation in MNI152 space with FreeSurfer labels, defaced pre-implant MRI, and clinical and outcome variables. This version contains 42 subjects, 1568 runs, and about 8428 hours of iEEG.",
-  "methods_description": "Recordings were acquired clinically with Natus Quantum amplifiers and AD-TECH electrodes. Original MEF 2.1 files were decoded with block CRC validation, split into runs at MEF discontinuities, and written losslessly as BrainVision INT_32. Electrodes were localised with iEEG-recon and mapped to MNI152 space.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings (mainly stereo-EEG, with some grids and strips) from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science single-subject releases and converted from MEF 2.1 to BrainVision format. They are accompanied by electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, and clinical and outcome variables. This version contains 52 subjects, 1793 runs, and about 10,701 hours of recordings.",
+  "methods_description": "Clinical intracranial EEG was recorded with a Natus Quantum system using AD-TECH electrodes. MEF 2.1 files were decoded with mef_lib_2_1 with block CRC validation. Recordings were split into runs at MEF discontinuities and written losslessly as BrainVision INT_32 integer counts, with every sample checked against the decoded MEF. Release sidecars, electrode localisations and defaced anatomical MRI were carried over.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -275,6 +275,56 @@
       "identifier": "10.26275/mzs6-jvvy",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ohk1-qwbz",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/1lcq-s2og",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/p1w2-cxdc",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/npwp-ccrp",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/e99l-2jm3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/tzvf-l0gy",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/5rah-70tj",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/wedh-jf5c",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/u4ga-1mag",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/tltq-p1i4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -324,7 +374,7 @@
     "anat"
   ],
   "sizes": [
-    "24.33 TB (19902 files)"
+    "27.50 TB (24012 files)"
   ],
   "formats": [
     ".H",
@@ -378,5 +428,5 @@
     ".white",
     ".xfm"
   ],
-  "source_hash": "7eeab0d10530e2f8159ac4a74fc1cc3f87e3a976a95de2490a42794cf9b1365a"
+  "source_hash": "ceec7d8ee1e3057779921708923c45369d9d6dc4379aed41411254e284637ac6"
 }
