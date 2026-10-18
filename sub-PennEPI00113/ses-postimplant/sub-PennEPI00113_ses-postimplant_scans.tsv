@@ -1,5 +1,4 @@
 filename	acq_time	start_offset_s	n_samples
-ieeg/sub-PennEPI00113_ses-postimplant_task-clinical_run-01_ieeg.vhdr	n/a	0.0	1
 ieeg/sub-PennEPI00113_ses-postimplant_task-clinical_run-02_ieeg.vhdr	n/a	4.123046	17302232
 ieeg/sub-PennEPI00113_ses-postimplant_task-clinical_run-03_ieeg.vhdr	n/a	17016.261353	44746917
 ieeg/sub-PennEPI00113_ses-postimplant_task-clinical_run-04_ieeg.vhdr	n/a	60734.739881	88453009

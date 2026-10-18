@@ -284,3 +284,6 @@ CC-BY-4.0 (Pennsieve licence "Creative Commons Attribution"; release dataset_des
 MEF 2.1 decoded with mef_lib_2_1 (github.com/benbrinkmann/mef_lib_2_1, Apache-2.0; block CRCs validated on the
 compressed bytes). All channels of a recording share the same segment boundaries (checked). Every written sample was
 compared with the decoded MEF sample (exact equality).
+
+## Known issues / changes
+- 2026-10-17 (QC): every PennEPI MEF recording begins with a placeholder block of one all-zero sample, flagged as a discontinuity in the MEF export; the conversion had written it as a 1-sample `run-01`. These `run-01` files and their `scans.tsv` rows were removed. Run numbering is unchanged, so these recordings start at `run-02`. The sample is still in the MEF originals in `sourcedata/`, and later batches skip it at conversion.
