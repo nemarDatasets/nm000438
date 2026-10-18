@@ -1,0 +1,26 @@
+{
+  "roi": {
+    "Description": "Anatomical label of the contact from the release (iEEG-recon module 3, FreeSurfer aseg/Desikan-Killiany names)"
+  },
+  "hemisphere": {
+    "Description": "Hemisphere, from the release"
+  },
+  "dimension": {
+    "Description": "Electrode contact layout, from the release"
+  },
+  "group": {
+    "Description": "Electrode (lead) name, from the release"
+  },
+  "manufacturer": {
+    "Description": "Electrode manufacturer, from the release"
+  },
+  "type": {
+    "Description": "Contact type, from the release"
+  },
+  "region_coarse": {
+    "Description": "Coarse region derived from roi by the NEMAR enrichment lane (report/ieeg-atlas/build/regionmap.py map_label; parahippocampal -> mtl_ctx fix)"
+  },
+  "atlas_label_aal3_coarse": {
+    "Description": "AAL3 atlas lookup of x/y/z treated as MNI152 (report/ieeg-atlas/build/coord_regions.py), coarse region; derived, not part of the release"
+  }
+}
