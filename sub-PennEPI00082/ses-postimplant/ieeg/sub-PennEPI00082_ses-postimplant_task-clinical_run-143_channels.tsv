@@ -1,227 +1,227 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-C3	EEG	µV	n/a	n/a	RT06	C3	1024	n/a	n/a
-C4	EEG	µV	n/a	n/a	RT06	C4	1024	n/a	n/a
-Cz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
-ECG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a
-ECG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a
-Fz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
-LA01	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA02	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA03	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA04	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA05	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA06	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA07	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA08	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA09	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA10	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA11	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LA12	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a
-LB01	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB02	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB03	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB04	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB05	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB06	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB07	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB08	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB09	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB10	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB11	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LB12	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a
-LI01	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI02	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI03	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI04	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI05	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI06	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI07	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LI08	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a
-LOC	EOG	µV	n/a	n/a	RT06	LOC	1024	n/a	n/a
-LOF01	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF02	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF03	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF04	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF05	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF06	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF07	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF08	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF09	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF10	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF11	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LOF12	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a
-LP01	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP02	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP03	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP04	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP05	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP06	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP07	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LP08	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a
-LQ01	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ02	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ03	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ04	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ05	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ06	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ07	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LQ08	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a
-LS01	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS02	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS03	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS04	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS05	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS06	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS07	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS08	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS09	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS10	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS11	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LS12	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a
-LT01	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT02	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT03	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT04	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT05	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT06	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT08	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT09	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT10	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT11	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LT12	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a
-LX01	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX02	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX03	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX04	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX05	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX06	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX07	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LX08	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a
-LY01	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY02	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY03	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY04	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY05	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY06	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY07	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY08	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY09	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY10	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY11	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-LY12	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a
-RA01	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA02	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA03	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA04	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA05	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA06	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA07	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA08	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA09	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA10	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA11	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RA12	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a
-RB01	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB02	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB03	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB04	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB05	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB06	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB07	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB08	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB09	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB10	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB11	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RB12	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a
-RI01	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI02	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI03	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI04	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI05	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI06	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI07	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-RI08	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a
-ROC	EOG	µV	n/a	n/a	RT06	ROC	1024	n/a	n/a
-ROF01	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF02	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF03	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF04	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF05	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF06	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF07	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF08	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF09	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF10	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF11	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-ROF12	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a
-RP01	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP02	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP03	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP04	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP05	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP06	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP07	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP08	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP09	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP10	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP11	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RP12	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a
-RQ01	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ02	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ03	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ04	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ05	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ06	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ07	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ08	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ09	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ10	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ11	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RQ12	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a
-RS01	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS02	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS03	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS04	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS05	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS06	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS07	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS08	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS09	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS10	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS11	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RS12	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a
-RT01	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT02	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT03	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT04	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT05	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT07	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT08	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT09	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT10	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT11	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RT12	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a
-RX01	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX02	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX03	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX04	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX05	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX06	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX07	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX08	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX09	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX10	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX11	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RX12	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a
-RY01	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY02	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY03	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY04	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY05	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY06	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY07	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY08	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY09	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY10	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY11	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
-RY12	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+C3	EEG	µV	n/a	n/a	RT06	C3	1024	n/a	n/a	n/a
+C4	EEG	µV	n/a	n/a	RT06	C4	1024	n/a	n/a	n/a
+Cz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
+ECG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
+ECG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
+Fz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
+LA01	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA02	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA03	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA04	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA05	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA06	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA07	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA08	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA09	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA10	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA11	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LA12	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	n/a	n/a
+LB01	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB02	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB03	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB04	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB05	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB06	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB07	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB08	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB09	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB10	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB11	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LB12	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	n/a	n/a
+LI01	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI02	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI03	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI04	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI05	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI06	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI07	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LI08	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	n/a	n/a
+LOC	EOG	µV	n/a	n/a	RT06	LOC	1024	n/a	n/a	n/a
+LOF01	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF02	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF03	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF04	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF05	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF06	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF07	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF08	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF09	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF10	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF11	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LOF12	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	n/a	n/a
+LP01	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP02	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP03	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP04	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP05	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP06	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP07	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LP08	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	n/a	n/a
+LQ01	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ02	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ03	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ04	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ05	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ06	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ07	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LQ08	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	n/a	n/a
+LS01	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS02	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS03	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS04	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS05	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS06	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS07	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS08	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS09	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS10	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS11	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	n/a	n/a
+LS12	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LT01	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT02	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT03	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT04	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT05	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT06	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT08	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT09	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT10	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT11	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	n/a	n/a
+LT12	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LX01	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX02	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX03	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX04	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX05	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX06	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX07	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LX08	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	n/a	n/a
+LY01	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY02	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY03	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY04	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY05	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY06	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY07	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY08	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY09	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY10	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY11	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+LY12	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
+RA01	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA02	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA03	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA04	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA05	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA06	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA07	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA08	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA09	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA10	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA11	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RA12	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a
+RB01	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB02	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB03	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB04	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB05	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB06	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB07	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB08	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB09	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB10	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB11	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RB12	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
+RI01	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI02	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI03	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI04	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI05	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI06	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI07	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+RI08	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
+ROC	EOG	µV	n/a	n/a	RT06	ROC	1024	n/a	n/a	n/a
+ROF01	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF02	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF03	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF04	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF05	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF06	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF07	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF08	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF09	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF10	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF11	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+ROF12	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
+RP01	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP02	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP03	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP04	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP05	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP06	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP07	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP08	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP09	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP10	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP11	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RP12	SEEG	µV	n/a	n/a	RT06	RP	1024	n/a	n/a	n/a
+RQ01	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ02	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ03	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ04	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ05	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ06	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ07	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ08	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ09	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ10	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ11	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RQ12	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
+RS01	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS02	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS03	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS04	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS05	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS06	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS07	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS08	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS09	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS10	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS11	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RS12	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
+RT01	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT02	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT03	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT04	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT05	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT07	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT08	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT09	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT10	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT11	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RT12	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
+RX01	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX02	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX03	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX04	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX05	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX06	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX07	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX08	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX09	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX10	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX11	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RX12	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a
+RY01	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY02	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY03	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY04	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY05	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY06	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY07	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY08	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY09	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY10	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY11	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a
+RY12	SEEG	µV	n/a	n/a	RT06	RY	1024	n/a	n/a	n/a

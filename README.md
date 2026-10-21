@@ -287,3 +287,26 @@ compared with the decoded MEF sample (exact equality).
 
 ## Known issues / changes
 - 2026-10-17 (QC): every PennEPI MEF recording begins with a placeholder block of one all-zero sample, flagged as a discontinuity in the MEF export; the conversion had written it as a 1-sample `run-01`. These `run-01` files and their `scans.tsv` rows were removed. Run numbering is unchanged, so these recordings start at `run-02`. The sample is still in the MEF originals in `sourcedata/`, and later batches skip it at conversion.
+- 2026-10-21 (QC): 8,139 channels in 341 runs (14 subjects) sit at the 24-bit amplifier full scale (|int32 count| >= 8,388,000, about
+  34.8 mV; e.g. 8388544) for more than half of the run. They are marked `bad` in `channels.tsv`, with the fraction of samples in a new
+  `status_description` column. The values are the MEF samples (see Conversion), so the pinning is in the source. 245 of these runs are
+  shorter than 1 s; in the long runs a few contacts are pinned run after run (e.g. sub-PennEPI00138 RP08-RP10 in runs 08-30). Fractions
+  use every sample of runs up to 51,200 samples and 200 evenly spaced 256-sample windows otherwise (refined to 5,000 windows, or
+  every sample, for channels at 25-75%).
+
+| subject | runs affected | bad channels per run | runs |
+|---|---|---|---|
+| sub-PennEPI00006 | 1 of 32 | 71 | 02 |
+| sub-PennEPI00023 | 4 of 21 | 5-25 | 02, 20-22 |
+| sub-PennEPI00024 | 22 of 30 | 1-24 | 02, 11-31 |
+| sub-PennEPI00026 | 15 of 15 | 1-8 | 02-16 |
+| sub-PennEPI00028 | 2 of 20 | 26 | 02-03 |
+| sub-PennEPI00031 | 1 of 38 | 4 | 02 |
+| sub-PennEPI00082 | 258 of 959 | 1-129 | 011-014, 022, 025-027, 030, 035-037, 043-073, 077-086, 088, 090, 093-106, 110-115, 117, 119, 121-124, 130, 134, 141, 143-144, 146, 171, 180, 182-184, 186, 194-195, 204-208, 213, 216, 218, 241-242, 258-259, 274, 276-286, 293-295, 297, 321, 329, 333, 342, 347, 360-363, 367, 380-385, 405, 407-414, 442, 453-456, 468-469, 471-472, 474-478, 507, 524-525, 530, 545-560, 577, 583, 586, 588-592, 599-600, 602-608, 615, 624-626, 628, 636, 642, 683, 689, 709-711, 715, 728, 730, 736-740, 758, 762-764, 775, 779, 790, 807, 813, 830, 838, 843-844, 846, 856, 858, 860, 864, 874, 886-887, 899, 908, 913, 915, 917-918, 921-924, 939-940, 944-945, 947-948, 959-960 |
+| sub-PennEPI00096 | 6 of 11 | 2 | 02-07 |
+| sub-PennEPI00107 | 1 of 11 | 1 | 12 |
+| sub-PennEPI00108 | 2 of 23 | 1-127 | 14-15 |
+| sub-PennEPI00131 | 1 of 12 | 110 | 03 |
+| sub-PennEPI00134 | 1 of 24 | 2 | 02 |
+| sub-PennEPI00135 | 2 of 16 | 7-128 | 09, 12 |
+| sub-PennEPI00138 | 25 of 29 | 3-141 | 04-05, 08-30 |
