@@ -1,14 +1,14 @@
 name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
-C3	EEG	µV	n/a	n/a	scalp ref white	C3	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-C4	EEG	µV	n/a	n/a	scalp ref white	C4	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+C3	EEG	µV	n/a	n/a	scalp ref white	C3	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+C4	EEG	µV	n/a	n/a	scalp ref white	C4	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 CZ	EEG	µV	n/a	n/a	scalp ref white	CZ	1024	n/a	n/a	n/a
 EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
 EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
-F3	EEG	µV	n/a	n/a	scalp ref white	F3	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-F4	EEG	µV	n/a	n/a	scalp ref white	F4	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-F7	EEG	µV	n/a	n/a	scalp ref white	F7	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-F8	EEG	µV	n/a	n/a	scalp ref white	F8	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-FZ	EEG	µV	n/a	n/a	scalp ref white	FZ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+F3	EEG	µV	n/a	n/a	scalp ref white	F3	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+F4	EEG	µV	n/a	n/a	scalp ref white	F4	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+F7	EEG	µV	n/a	n/a	scalp ref white	F7	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+F8	EEG	µV	n/a	n/a	scalp ref white	F8	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+FZ	EEG	µV	n/a	n/a	scalp ref white	FZ	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 LA01	SEEG	µV	n/a	n/a	scalp ref white	LA	1024	n/a	n/a	n/a
 LA02	SEEG	µV	n/a	n/a	scalp ref white	LA	1024	n/a	n/a	n/a
 LA03	SEEG	µV	n/a	n/a	scalp ref white	LA	1024	n/a	n/a	n/a
@@ -52,7 +52,7 @@ LE08	SEEG	µV	n/a	n/a	scalp ref white	LE	1024	n/a	n/a	n/a
 LF01	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF02	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF03	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
-LF04	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LF04	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 LF05	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF06	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF07	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
@@ -104,7 +104,7 @@ RE08	SEEG	µV	n/a	n/a	scalp ref white	RE	1024	n/a	n/a	n/a
 RF01	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	n/a	n/a
 RF02	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	n/a	n/a
 RF03	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	n/a	n/a
-RF04	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+RF04	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 RF05	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	n/a	n/a
 RF06	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	n/a	n/a
 RF07	SEEG	µV	n/a	n/a	scalp ref white	RF	1024	n/a	n/a	n/a

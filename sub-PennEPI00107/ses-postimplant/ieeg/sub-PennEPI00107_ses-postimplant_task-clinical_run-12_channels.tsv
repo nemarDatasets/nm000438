@@ -17,7 +17,7 @@ RA08	SEEG	µV	n/a	n/a	RB10	RA	1024	n/a	n/a	n/a
 RA09	SEEG	µV	n/a	n/a	RB10	RA	1024	n/a	n/a	n/a
 RA10	SEEG	µV	n/a	n/a	RB10	RA	1024	n/a	n/a	n/a
 RA11	SEEG	µV	n/a	n/a	RB10	RA	1024	n/a	n/a	n/a
-RA12	SEEG	µV	n/a	n/a	RB10	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 70.3% of samples
+RA12	SEEG	µV	n/a	n/a	RB10	RA	1024	n/a	bad	constant at int32 count 8388544 in 69.4% of samples
 RB01	SEEG	µV	n/a	n/a	RB10	RB	1024	n/a	n/a	n/a
 RB02	SEEG	µV	n/a	n/a	RB10	RB	1024	n/a	n/a	n/a
 RB03	SEEG	µV	n/a	n/a	RB10	RB	1024	n/a	n/a	n/a

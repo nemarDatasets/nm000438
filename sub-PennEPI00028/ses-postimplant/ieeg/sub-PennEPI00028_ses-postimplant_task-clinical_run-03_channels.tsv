@@ -1,6 +1,6 @@
 name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
-EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 LA1	SEEG	µV	n/a	n/a	LD5	LA	1024	n/a	n/a	n/a
 LA2	SEEG	µV	n/a	n/a	LD5	LA	1024	n/a	n/a	n/a
 LA3	SEEG	µV	n/a	n/a	LD5	LA	1024	n/a	n/a	n/a
@@ -21,28 +21,28 @@ LB8	SEEG	µV	n/a	n/a	LD5	LB	1024	n/a	n/a	n/a
 LD1	SEEG	µV	n/a	n/a	LD5	LD	1024	n/a	n/a	n/a
 LD2	SEEG	µV	n/a	n/a	LD5	LD	1024	n/a	n/a	n/a
 LD3	SEEG	µV	n/a	n/a	LD5	LD	1024	n/a	n/a	n/a
-LF1	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF2	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF3	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF4	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF5	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF8	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF9	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF10	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF11	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LF12	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI1	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI2	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI3	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI4	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI5	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI6	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI7	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI8	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LJ1	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LJ2	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LJ3	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LJ4	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LF1	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF2	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF3	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF4	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF5	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF8	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF9	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF10	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF11	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LF12	SEEG	µV	n/a	n/a	LD5	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI1	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI2	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI3	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI4	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI5	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI6	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI7	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI8	SEEG	µV	n/a	n/a	LD5	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LJ1	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LJ2	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LJ3	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LJ4	SEEG	µV	n/a	n/a	LD5	LJ	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 RA1	SEEG	µV	n/a	n/a	LD5	RA	1024	n/a	n/a	n/a
 RA2	SEEG	µV	n/a	n/a	LD5	RA	1024	n/a	n/a	n/a
 RA3	SEEG	µV	n/a	n/a	LD5	RA	1024	n/a	n/a	n/a
@@ -92,7 +92,7 @@ RE8	SEEG	µV	n/a	n/a	LD5	RE	1024	n/a	n/a	n/a
 RE9	SEEG	µV	n/a	n/a	LD5	RE	1024	n/a	n/a	n/a
 RE10	SEEG	µV	n/a	n/a	LD5	RE	1024	n/a	n/a	n/a
 RF1	SEEG	µV	n/a	n/a	LD5	RF	1024	n/a	n/a	n/a
-RF2	SEEG	µV	n/a	n/a	LD5	RF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+RF2	SEEG	µV	n/a	n/a	LD5	RF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 RF3	SEEG	µV	n/a	n/a	LD5	RF	1024	n/a	n/a	n/a
 RF4	SEEG	µV	n/a	n/a	LD5	RF	1024	n/a	n/a	n/a
 RF5	SEEG	µV	n/a	n/a	LD5	RF	1024	n/a	n/a	n/a
@@ -113,7 +113,7 @@ RH5	SEEG	µV	n/a	n/a	LD5	RH	1024	n/a	n/a	n/a
 RH6	SEEG	µV	n/a	n/a	LD5	RH	1024	n/a	n/a	n/a
 RH7	SEEG	µV	n/a	n/a	LD5	RH	1024	n/a	n/a	n/a
 RH8	SEEG	µV	n/a	n/a	LD5	RH	1024	n/a	n/a	n/a
-RI1	SEEG	µV	n/a	n/a	LD5	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+RI1	SEEG	µV	n/a	n/a	LD5	RI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 RI2	SEEG	µV	n/a	n/a	LD5	RI	1024	n/a	n/a	n/a
 RI3	SEEG	µV	n/a	n/a	LD5	RI	1024	n/a	n/a	n/a
 RI7	SEEG	µV	n/a	n/a	LD5	RI	1024	n/a	n/a	n/a

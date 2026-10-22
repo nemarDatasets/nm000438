@@ -198,7 +198,7 @@ RT05	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
 RT07	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
 RT08	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
 RT09	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
-RT10	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 85.8% of samples
+RT10	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	bad	constant at int32 count 8388544 in 85.8% of samples
 RT11	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
 RT12	SEEG	µV	n/a	n/a	RT06	RT	1024	n/a	n/a	n/a
 RX01	SEEG	µV	n/a	n/a	RT06	RX	1024	n/a	n/a	n/a

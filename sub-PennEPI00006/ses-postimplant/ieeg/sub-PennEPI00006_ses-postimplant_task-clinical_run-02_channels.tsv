@@ -1,24 +1,24 @@
 name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
-AT1	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-AT2	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-AT3	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-AT4	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DA1	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DA2	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DA3	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DA4	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DH1	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DH2	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DH3	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-DH4	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-EKG1	ECG	µV	n/a	n/a	unknown	n/a	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-EKG2	ECG	µV	n/a	n/a	unknown	n/a	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-IF1	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-IF2	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-IF3	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-IF4	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-IF5	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-IF6	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+AT1	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+AT2	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+AT3	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+AT4	ECOG	µV	n/a	n/a	SF6	AT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DA1	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DA2	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DA3	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DA4	SEEG	µV	n/a	n/a	SF6	DA	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DH1	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DH2	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DH3	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+DH4	SEEG	µV	n/a	n/a	SF6	DH	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+EKG1	ECG	µV	n/a	n/a	unknown	n/a	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+EKG2	ECG	µV	n/a	n/a	unknown	n/a	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+IF1	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+IF2	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+IF3	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+IF4	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+IF5	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+IF6	ECOG	µV	n/a	n/a	SF6	IF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 LG1	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
 LG2	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
 LG3	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
@@ -50,54 +50,54 @@ LG28	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
 LG29	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
 LG30	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
 LG31	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	n/a	n/a
-LG32	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG33	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG34	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG35	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG36	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG37	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG38	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG39	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG40	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG41	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG42	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG43	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG44	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG45	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG46	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG47	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG48	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG49	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG50	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG51	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG52	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG53	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG54	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG55	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG56	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG57	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG58	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG59	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG60	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG61	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG62	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG63	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LG64	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MF1	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MF2	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MF3	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MF4	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MF5	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MF6	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MT1	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MT2	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MT3	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-MT4	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-PT1	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-PT2	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-PT3	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-PT4	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-SF1	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-SF2	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-SF3	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-SF4	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LG32	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG33	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG34	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG35	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG36	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG37	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG38	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG39	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG40	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG41	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG42	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG43	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG44	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG45	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG46	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG47	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG48	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG49	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG50	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG51	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG52	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG53	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG54	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG55	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG56	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG57	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG58	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG59	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG60	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG61	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG62	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG63	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LG64	ECOG	µV	n/a	n/a	SF6	LG	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MF1	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MF2	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MF3	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MF4	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MF5	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MF6	ECOG	µV	n/a	n/a	SF6	MF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MT1	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MT2	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MT3	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+MT4	ECOG	µV	n/a	n/a	SF6	MT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+PT1	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+PT2	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+PT3	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+PT4	ECOG	µV	n/a	n/a	SF6	PT	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+SF1	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+SF2	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+SF3	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+SF4	ECOG	µV	n/a	n/a	SF6	SF	500	n/a	bad	constant at int32 count 8388607 in 100.0% of samples

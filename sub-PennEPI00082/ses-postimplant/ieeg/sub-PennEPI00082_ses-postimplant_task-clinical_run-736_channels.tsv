@@ -106,7 +106,7 @@ LY06	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
 LY07	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
 LY08	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
 LY09	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
-LY10	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 55.2% of samples
+LY10	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 55.2% of samples
 LY11	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
 LY12	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	n/a	n/a
 RA01	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	n/a	n/a

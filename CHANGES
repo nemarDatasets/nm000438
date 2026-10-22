@@ -1,6 +1,7 @@
 1.0.1 2026-10-21
-  - channels.tsv: 8,139 channels in 341 runs that sit at the 24-bit amplifier full scale for more than half of the run are marked bad,
-    with a new status_description column (fraction of samples); README lists the runs. Data files unchanged.
+  - channels.tsv: 6,880 channels in 329 runs that are constant at int32 count 8388480, 8388544 or 8388607 for more than half of
+    the run are marked bad, with a new status_description column (value and fraction of samples); README lists the runs.
+    Data files unchanged.
 
 1.0.0 (NEMAR conversion of the PennEPI Pennsieve releases, filled in subject batches)
   - 2026-10-08 batch b00: added sub-PennEPI00051, sub-PennEPI00014

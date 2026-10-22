@@ -1,6 +1,6 @@
 name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
-EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 LE1	SEEG	µV	n/a	n/a	RD11	LE	1024	n/a	n/a	n/a
 LE3	SEEG	µV	n/a	n/a	RD11	LE	1024	n/a	n/a	n/a
 LE5	SEEG	µV	n/a	n/a	RD11	LE	1024	n/a	n/a	n/a
@@ -31,8 +31,8 @@ LH7	SEEG	µV	n/a	n/a	RD11	LH	1024	n/a	n/a	n/a
 LH8	SEEG	µV	n/a	n/a	RD11	LH	1024	n/a	n/a	n/a
 LI1	SEEG	µV	n/a	n/a	RD11	LI	1024	n/a	n/a	n/a
 LI3	SEEG	µV	n/a	n/a	RD11	LI	1024	n/a	n/a	n/a
-LI5	SEEG	µV	n/a	n/a	RD11	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
-LI7	SEEG	µV	n/a	n/a	RD11	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LI5	SEEG	µV	n/a	n/a	RD11	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LI7	SEEG	µV	n/a	n/a	RD11	LI	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 RA1	SEEG	µV	n/a	n/a	RD11	RA	1024	n/a	n/a	n/a
 RA2	SEEG	µV	n/a	n/a	RD11	RA	1024	n/a	n/a	n/a
 RA3	SEEG	µV	n/a	n/a	RD11	RA	1024	n/a	n/a	n/a

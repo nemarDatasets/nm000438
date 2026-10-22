@@ -111,7 +111,7 @@ LO09	SEEG	µV	n/a	n/a	LO06	LO	1024	n/a	n/a	n/a
 LO10	SEEG	µV	n/a	n/a	LO06	LO	1024	n/a	n/a	n/a
 LO11	SEEG	µV	n/a	n/a	LO06	LO	1024	n/a	n/a	n/a
 LO12	SEEG	µV	n/a	n/a	LO06	LO	1024	n/a	n/a	n/a
-LOC	EOG	µV	n/a	n/a	LO06	LOC	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 72.0% of samples
+LOC	EOG	µV	n/a	n/a	LO06	LOC	1024	n/a	bad	constant at int32 counts 8388480 or 8388544 in 71.5% of samples
 LQ01	SEEG	µV	n/a	n/a	LO06	LQ	1024	n/a	n/a	n/a
 LQ02	SEEG	µV	n/a	n/a	LO06	LQ	1024	n/a	n/a	n/a
 LQ03	SEEG	µV	n/a	n/a	LO06	LQ	1024	n/a	n/a	n/a

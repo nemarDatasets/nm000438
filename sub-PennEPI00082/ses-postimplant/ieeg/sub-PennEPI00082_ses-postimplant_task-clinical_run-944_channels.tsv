@@ -177,7 +177,7 @@ RQ08	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
 RQ09	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
 RQ10	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
 RQ11	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	n/a	n/a
-RQ12	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+RQ12	SEEG	µV	n/a	n/a	RT06	RQ	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
 RS01	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
 RS02	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a
 RS03	SEEG	µV	n/a	n/a	RT06	RS	1024	n/a	n/a	n/a

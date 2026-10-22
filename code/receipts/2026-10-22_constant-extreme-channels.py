@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-FULL_SCALE = 8_388_000  # abs int32 count; 24-bit full scale is 2**23 = 8_388_608
+EXTREME = 8_388_000  # abs int32 count
 PASS1 = (200, 256)
 REFINE = (5000, 128)
 REFINE_RANGE = (0.25, 0.75)
@@ -26,12 +26,18 @@ def fractions(x, n_windows, length):
     if n <= n_windows * length:
         n_windows, length = 1, n
     acc = np.zeros(x.shape[1])
-    values = Counter()
+    values = [Counter() for _ in range(x.shape[1])]
     for start in np.linspace(0, n - length, n_windows).astype(np.int64):
         w = x[start : start + length].astype(np.int64)
-        pinned = np.abs(w) >= FULL_SCALE
-        acc += pinned.mean(axis=0)
-        values.update(dict(zip(*(a.tolist() for a in np.unique(w[pinned], return_counts=True)))))
+        eq = w[1:] == w[:-1]
+        same = np.zeros(w.shape, dtype=bool)
+        same[1:] |= eq
+        same[:-1] |= eq
+        flat = same & (np.abs(w) >= EXTREME)
+        acc += flat.mean(axis=0)
+        keys, counts = np.unique((np.nonzero(flat)[1] << 32) | (w[flat] + 2**31), return_counts=True)
+        for key, k in zip(keys.tolist(), counts.tolist()):
+            values[key >> 32][(key & 0xFFFFFFFF) - 2**31] += k
     return np.round(acc / n_windows, 4), f"{n_windows}x{length}", values
 
 
@@ -70,20 +76,20 @@ def main():
     with ThreadPoolExecutor(8) as ex:
         runs = list(ex.map(scan, vhdrs))
     hit = [r for r in runs if (r["frac"] > BAD_FRACTION).any()]
-    res = sorted({v for r in runs for v in r["res"]})
-    res_bad = sorted({v for r in hit for v, f in zip(r["res"], r["frac"]) if f > BAD_FRACTION})
-    n_bad = sum(int((r["frac"] > BAD_FRACTION).sum()) for r in hit)
+    bad = [(r, i) for r in hit for i in np.flatnonzero(r["frac"] > BAD_FRACTION)]
+    res_bad = sorted({r["res"][i] for r, i in bad})
+    n_values = Counter(len(r["values"][i]) for r, i in bad)
+    values = sum((r["values"][i] for r, i in bad), Counter())
     n_refined = sum(r["refined"] for r in runs)
     print(f"{len(runs)} runs scanned: {sum(r['n'] <= PASS1[0] * PASS1[1] for r in runs)} at every sample, the others "
-          f"at 200x256, of which {n_refined} were refined (5000x128, or every sample up to 640000 samples); "
-          f"resolutions (µV/count): {', '.join(res)}; of the bad channels: {', '.join(res_bad)}, i.e. abs count "
-          f"{FULL_SCALE} = {', '.join(sorted({f'{FULL_SCALE * abs(float(v)) / 1000:.1f}' for v in res_bad}))} mV.")
-    values = sum((r["values"] for r in runs), Counter())
-    top = ", ".join(f"{v} ({100 * c / values.total():.1f}%)" for v, c in values.most_common(3))
-    print(f"Most frequent counts among the samples read at abs count >= {FULL_SCALE}: {top}.")
-    print(f"{n_bad} channels in {len(hit)} runs of {len({r['stem'].split('_')[0] for r in hit})} subjects with more than "
-          f"50% of samples at abs count >= {FULL_SCALE}; {sum(r['n'] < r['sfreq'] for r in hit)} of these runs are shorter "
-          "than 1 s.\n")
+          f"at 200x256, of which {n_refined} were refined (5000x128, or every sample up to 640000 samples).")
+    print(f"{len(bad)} channels in {len(hit)} runs of {len({r['stem'].split('_')[0] for r in hit})} subjects are "
+          f"constant at abs count >= {EXTREME} in more than 50% of samples; {sum(r['n'] < r['sfreq'] for r in hit)} of "
+          "these runs are shorter than 1 s.")
+    print("Constant values of these channels (share of their constant samples): "
+          + ", ".join(f"{v} ({100 * c / values.total():.1f}%)" for v, c in values.most_common()) + "; "
+          + ", ".join(f"{c} channels with {k} value(s)" for k, c in sorted(n_values.items())) + ".")
+    print(f"Header resolutions (µV/count) of these channels: {', '.join(res_bad)}.\n")
     per_sub = defaultdict(list)
     n_runs = defaultdict(int)
     for r in runs:
@@ -98,15 +104,17 @@ def main():
         labels = [re.search(r"_run-(\d+)", r["stem"]).group(1) for r in rs]
         print(f"| {sub} | {len(rs)} of {n_runs[sub]} | {span} | {ranges(labels)} |")
     print(f"\n<details><summary>Per-run summary ({len(hit)} runs)</summary>\n")
-    print("| run | samples | channels | windows x samples | bad channels | % of samples at full scale (min-max) |")
+    print("| run | samples | channels | windows x samples | bad channels | % of samples constant at the extreme (min-max) |")
     print("|---|---:|---:|---|---:|---|")
     for r in hit:
         f = r["frac"][r["frac"] > BAD_FRACTION]
         print(f"| {r['stem']} | {r['n']} | {len(r['names'])} | {r['how']} | {len(f)} "
               f"| {100 * f.min():.1f}-{100 * f.max():.1f} |")
-    print("\n</details>\n\n<details><summary>Per-channel % of samples at full scale (all bad channels)</summary>\n")
+    print("\n</details>\n\n<details><summary>Per-channel % of samples constant at the extreme, and the value(s) "
+          "(all bad channels)</summary>\n")
     for r in hit:
-        listed = ", ".join(f"{n} {100 * f:.1f}" for n, f in zip(r["names"], r["frac"]) if f > BAD_FRACTION)
+        listed = ", ".join(f"{name} {100 * f:.1f} ({'/'.join(str(v) for v in sorted(vals))})"
+                           for name, f, vals in zip(r["names"], r["frac"], r["values"]) if f > BAD_FRACTION)
         print(f"- {r['stem']}: {listed}")
     print("\n</details>")
 

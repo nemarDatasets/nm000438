@@ -5,126 +5,126 @@ Cz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
 ECG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
 ECG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
 Fz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
-LA01	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA02	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA03	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA04	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA05	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA06	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA07	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA08	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA09	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA10	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA11	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LA12	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB01	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB02	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB03	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB04	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB05	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB06	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB07	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB08	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB09	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB10	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB11	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LB12	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI01	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI02	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI03	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI04	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI05	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI06	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI07	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LI08	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
+LA01	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA02	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA03	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA04	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA05	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA06	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA07	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA08	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA09	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA10	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA11	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LA12	SEEG	µV	n/a	n/a	RT06	LA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB01	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB02	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB03	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB04	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB05	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB06	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB07	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB08	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB09	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB10	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB11	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LB12	SEEG	µV	n/a	n/a	RT06	LB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI01	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI02	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI03	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI04	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI05	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI06	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI07	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LI08	SEEG	µV	n/a	n/a	RT06	LI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
 LOC	EOG	µV	n/a	n/a	RT06	LOC	1024	n/a	n/a	n/a
-LOF01	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF02	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF03	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF04	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF05	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF06	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF07	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF08	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF09	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF10	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF11	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LOF12	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP01	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP02	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP03	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP04	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP05	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP06	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP07	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LP08	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ01	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ02	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ03	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ04	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ05	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ06	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ07	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LQ08	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS01	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS02	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS03	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS04	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS05	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS06	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS07	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS08	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS09	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS10	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS11	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LS12	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT01	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT02	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT03	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT04	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT05	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT06	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT08	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT09	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT10	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT11	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LT12	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX01	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX02	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX03	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX04	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX05	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX06	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX07	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LX08	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY01	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY02	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY03	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY04	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY05	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY06	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY07	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY08	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY09	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY10	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY11	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-LY12	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA01	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA02	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA03	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA04	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA05	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA06	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA07	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA08	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA09	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA10	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA11	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RA12	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RB01	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RB02	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RB03	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RB04	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
+LOF01	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF02	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF03	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF04	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF05	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF06	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF07	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF08	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF09	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF10	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF11	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LOF12	SEEG	µV	n/a	n/a	RT06	LOF	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP01	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP02	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP03	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP04	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP05	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP06	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP07	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LP08	SEEG	µV	n/a	n/a	RT06	LP	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ01	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ02	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ03	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ04	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ05	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ06	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ07	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LQ08	SEEG	µV	n/a	n/a	RT06	LQ	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS01	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS02	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS03	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS04	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS05	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS06	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS07	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS08	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS09	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS10	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS11	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LS12	SEEG	µV	n/a	n/a	RT06	LS	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT01	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT02	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT03	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT04	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT05	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT06	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT08	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT09	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT10	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT11	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LT12	SEEG	µV	n/a	n/a	RT06	LT	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX01	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX02	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX03	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX04	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX05	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX06	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX07	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LX08	SEEG	µV	n/a	n/a	RT06	LX	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY01	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY02	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY03	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY04	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY05	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY06	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY07	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY08	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY09	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY10	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY11	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+LY12	SEEG	µV	n/a	n/a	RT06	LY	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA01	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA02	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA03	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA04	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA05	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA06	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA07	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA08	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA09	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA10	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA11	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RA12	SEEG	µV	n/a	n/a	RT06	RA	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RB01	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RB02	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RB03	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RB04	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
 RB05	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
 RB06	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
 RB07	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
@@ -133,14 +133,14 @@ RB09	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
 RB10	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
 RB11	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
 RB12	SEEG	µV	n/a	n/a	RT06	RB	1024	n/a	n/a	n/a
-RI01	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI02	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI03	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI04	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI05	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI06	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI07	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
-RI08	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 66.7% of samples
+RI01	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI02	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI03	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI04	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI05	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI06	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI07	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
+RI08	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	bad	constant at int32 count 8388544 in 66.7% of samples
 ROC	EOG	µV	n/a	n/a	RT06	ROC	1024	n/a	n/a	n/a
 ROF01	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
 ROF02	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a

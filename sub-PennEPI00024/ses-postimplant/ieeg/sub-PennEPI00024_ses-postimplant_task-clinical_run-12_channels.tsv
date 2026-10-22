@@ -52,7 +52,7 @@ LE08	SEEG	µV	n/a	n/a	scalp ref white	LE	1024	n/a	n/a	n/a
 LF01	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF02	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF03	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
-LF04	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 100.0% of samples
+LF04	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 LF05	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF06	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a
 LF07	SEEG	µV	n/a	n/a	scalp ref white	LF	1024	n/a	n/a	n/a

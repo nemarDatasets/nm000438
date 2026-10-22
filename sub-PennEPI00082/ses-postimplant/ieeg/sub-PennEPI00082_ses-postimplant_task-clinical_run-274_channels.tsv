@@ -141,7 +141,7 @@ RI05	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
 RI06	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
 RI07	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
 RI08	SEEG	µV	n/a	n/a	RT06	RI	1024	n/a	n/a	n/a
-ROC	EOG	µV	n/a	n/a	RT06	ROC	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 58.2% of samples
+ROC	EOG	µV	n/a	n/a	RT06	ROC	1024	n/a	bad	constant at int32 count 8388544 in 58.2% of samples
 ROF01	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
 ROF02	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a
 ROF03	SEEG	µV	n/a	n/a	RT06	ROF	1024	n/a	n/a	n/a

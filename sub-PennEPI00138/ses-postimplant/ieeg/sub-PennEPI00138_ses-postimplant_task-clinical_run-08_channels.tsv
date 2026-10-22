@@ -75,9 +75,9 @@ RP04	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	n/a	n/a
 RP05	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	n/a	n/a
 RP06	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	n/a	n/a
 RP07	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	n/a	n/a
-RP08	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 64.6% of samples
-RP09	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 64.6% of samples
-RP10	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	bad	pinned at amplifier full scale (|int32 count| >= 8388000, about 34.8 mV) in 64.6% of samples
+RP08	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	bad	constant at int32 counts 8388544 or 8388607 in 64.6% of samples
+RP09	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	bad	constant at int32 counts 8388544 or 8388607 in 64.6% of samples
+RP10	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	bad	constant at int32 counts 8388544 or 8388607 in 64.6% of samples
 RP12	SEEG	µV	n/a	n/a	RP11	RP	1024	n/a	n/a	n/a
 RQ01	SEEG	µV	n/a	n/a	RP11	RQ	1024	n/a	n/a	n/a
 RQ02	SEEG	µV	n/a	n/a	RP11	RQ	1024	n/a	n/a	n/a
