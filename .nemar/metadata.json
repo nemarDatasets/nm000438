@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings (mostly stereo-EEG, with some grids and strips) from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science single-subject releases, and are converted to BIDS with BrainVision files. This version holds 52 subjects and 1793 runs. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels), defaced pre-implant MRI for some subjects, and clinical and outcome variables.",
-  "methods_description": "Clinical iEEG was recorded with Natus Quantum amplifiers and AD-TECH electrodes. Original MEF 2.1 files were decoded with mef_lib_2_1 with block CRC validation. They were split into runs at MEF discontinuities and written losslessly as BrainVision INT_32, with every sample compared against the decoded MEF. Electrodes were localised with iEEG-recon, and defaced anatomical MRI was carried over from the source releases.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. This version contains 62 subjects, 2038 runs and about 12,763 hours of recordings, migrated from IEEG.org and Pennsieve Discover releases. It includes per-contact electrode localisation (MNI152 coordinates and FreeSurfer labels), defaced pre-implant MRI, and clinical and outcome variables. The recordings were converted from MEF 2.1 to BrainVision format.",
+  "methods_description": "Recordings were made during long-term clinical monitoring with intracranial electrodes. MEF 2.1 data were decoded with mef_lib_2_1 with block CRC validation and split into runs at MEF discontinuities. They were written as lossless BrainVision INT_32 integer counts, and every sample was checked against the decoded MEF. Release sidecars, electrode localisations and defaced anatomical MRI were carried over, and all other release files were placed in sourcedata/.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,20 +29,19 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     },
     {
       "term": "long-term monitoring"
     },
     {
       "term": "electrode localisation"
+    },
+    {
+      "term": "MRI"
     }
   ],
   "related_identifiers": [
@@ -325,6 +324,56 @@
       "identifier": "10.26275/tltq-p1i4",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/tlbo-bmon",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/mhkr-bmzb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/iruw-7x9c",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/u7tx-tyhg",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ew5o-ngba",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ipj8-tm7i",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/9wmh-uw4c",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ev1u-nwhv",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/gx12-rwmv",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/qcbs-zoo9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -374,7 +423,7 @@
     "anat"
   ],
   "sizes": [
-    "27.50 TB (24014 files)"
+    "30.95 TB (28695 files)"
   ],
   "formats": [
     ".H",
@@ -428,5 +477,5 @@
     ".white",
     ".xfm"
   ],
-  "source_hash": "91ae0407a1be7115ce2b3ba0ff3102bda9328b56a091b04656d324721966bcac"
+  "source_hash": "0752c5045082168a9d7621e83f281d064b2bbe7bbd978ceaa54b04d112c8f72d"
 }
