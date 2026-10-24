@@ -10,23 +10,23 @@ B. Wagenaar, Brian Litt; licence "Creative Commons Attribution" = CC-BY-4.0). Re
 ieeg.org, this dataset has been supplemented with metadata, imaging, derivatives and republished on Epilepsy.Science
 using semi-automated migration methods."
 
-This NEMAR dataset is filled in subject batches; this version holds 62 subject(s), 2038 runs, 12763 h of iEEG.
+This NEMAR dataset is filled in subject batches; this version holds 71 subject(s), 2195 runs, 14923 h of iEEG.
 
 | participant | Pennsieve release | channels | Hz | runs | hours | defaced MRI | IEEG.org id |
 |---|---|---|---|---|---|---|---|
-| sub-PennEPI00004 | 591 v1 (doi:10.26275/ohk1-qwbz) | 116 | 500 | 13 | 140.8 | 0 | n/a |
-| sub-PennEPI00005 | 580 v1 (doi:10.26275/yku7-tnny) | 76 | 500 | 35 | 275.8 | 0 | n/a |
-| sub-PennEPI00006 | 592 v1 (doi:10.26275/1lcq-s2og) | 102 | 500 | 33 | 278.3 | 0 | n/a |
-| sub-PennEPI00007 | 518 v2 (doi:10.26275/jorx-ino0) | 127 | 500 | 12 | 158.2 | 0 | n/a |
-| sub-PennEPI00008 | 593 v1 (doi:10.26275/p1w2-cxdc) | 61 | 500 | 48 | 522.1 | 0 | n/a |
-| sub-PennEPI00010 | 594 v1 (doi:10.26275/npwp-ccrp) | 120 | 500 | 23 | 303.3 | 0 | n/a |
-| sub-PennEPI00011 | 595 v1 (doi:10.26275/e99l-2jm3) | 70 | 500 | 16 | 144.3 | 0 | n/a |
-| sub-PennEPI00013 | 596 v1 (doi:10.26275/tzvf-l0gy) | 127 | 500 | 22 | 232.4 | 0 | n/a |
-| sub-PennEPI00014 | 564 v1 (doi:10.26275/bqfv-kfqd) | 86 | 500 | 10 | 88.1 | 0 | n/a |
-| sub-PennEPI00018 | 597 v1 (doi:10.26275/5rah-70tj) | 113 | 500 | 15 | 159.1 | 0 | n/a |
-| sub-PennEPI00019 | 598 v1 (doi:10.26275/wedh-jf5c) | 128 | 1024 | 26 | 124.3 | 0 | n/a |
+| sub-PennEPI00004 | 591 v1 (doi:10.26275/ohk1-qwbz) | 116 | 500 | 12 | 140.8 | 0 | n/a |
+| sub-PennEPI00005 | 580 v1 (doi:10.26275/yku7-tnny) | 76 | 500 | 34 | 275.8 | 0 | n/a |
+| sub-PennEPI00006 | 592 v1 (doi:10.26275/1lcq-s2og) | 102 | 500 | 32 | 278.3 | 0 | n/a |
+| sub-PennEPI00007 | 518 v2 (doi:10.26275/jorx-ino0) | 127 | 500 | 11 | 158.2 | 0 | n/a |
+| sub-PennEPI00008 | 593 v1 (doi:10.26275/p1w2-cxdc) | 61 | 500 | 47 | 522.1 | 0 | n/a |
+| sub-PennEPI00010 | 594 v1 (doi:10.26275/npwp-ccrp) | 120 | 500 | 22 | 303.3 | 0 | n/a |
+| sub-PennEPI00011 | 595 v1 (doi:10.26275/e99l-2jm3) | 70 | 500 | 15 | 144.3 | 0 | n/a |
+| sub-PennEPI00013 | 596 v1 (doi:10.26275/tzvf-l0gy) | 127 | 500 | 21 | 232.4 | 0 | n/a |
+| sub-PennEPI00014 | 564 v1 (doi:10.26275/bqfv-kfqd) | 86 | 500 | 9 | 88.1 | 0 | n/a |
+| sub-PennEPI00018 | 597 v1 (doi:10.26275/5rah-70tj) | 113 | 500 | 14 | 159.1 | 0 | n/a |
+| sub-PennEPI00019 | 598 v1 (doi:10.26275/wedh-jf5c) | 128 | 1024 | 25 | 124.3 | 0 | n/a |
 | sub-PennEPI00020 | 599 v1 (doi:10.26275/tlbo-bmon) | 64 | 1024 | 17 | 123.7 | 0 | n/a |
-| sub-PennEPI00021 | 581 v1 (doi:10.26275/ephg-k2x6) | 80 | 512 | 32 | 185.8 | 0 | n/a |
+| sub-PennEPI00021 | 581 v1 (doi:10.26275/ephg-k2x6) | 80 | 512 | 31 | 185.8 | 0 | n/a |
 | sub-PennEPI00023 | 600 v1 (doi:10.26275/mhkr-bmzb) | 105 | 512 | 21 | 197.6 | 0 | n/a |
 | sub-PennEPI00024 | 601 v1 (doi:10.26275/iruw-7x9c) | 122 | 1024 | 30 | 169.9 | 0 | n/a |
 | sub-PennEPI00026 | 602 v1 (doi:10.26275/u7tx-tyhg) | 117 | 512 | 15 | 144.9 | 0 | n/a |
@@ -36,46 +36,55 @@ This NEMAR dataset is filled in subject batches; this version holds 62 subject(s
 | sub-PennEPI00030 | 606 v1 (doi:10.26275/ev1u-nwhv) | 116 | 512 | 32 | 261.3 | 0 | n/a |
 | sub-PennEPI00031 | 607 v1 (doi:10.26275/gx12-rwmv) | 128 | 1024 | 38 | 343.0 | 0 | n/a |
 | sub-PennEPI00032 | 608 v1 (doi:10.26275/qcbs-zoo9) | 96 | 512 | 10 | 113.3 | 0 | n/a |
-| sub-PennEPI00041 | 582 v1 (doi:10.26275/ayxx-sus2) | 164 | 1024 | 27 | 293.4 | 0 | n/a |
-| sub-PennEPI00042 | 583 v1 (doi:10.26275/yyoy-ewsc) | 180 | 1024 | 19 | 161.4 | 0 | n/a |
-| sub-PennEPI00044 | 584 v1 (doi:10.26275/mty4-mtpi) | 172 | 1024 | 16 | 163.5 | 0 | n/a |
-| sub-PennEPI00049 | 458 v5 (doi:10.26275/zhx9-8ltk) | 126 | 256 | 25 | 236.4 | 2 | HUP173_phaseII |
-| sub-PennEPI00051 | 623 v1 (doi:10.26275/emjx-1cm7) | 140 | 512 | 7 | 47.9 | 0 | n/a |
-| sub-PennEPI00052 | 585 v1 (doi:10.26275/nhe2-tltb) | 144 | 512 | 26 | 313.1 | 0 | n/a |
-| sub-PennEPI00061 | 586 v1 (doi:10.26275/tvog-zqut) | 174 | 512 | 12 | 139.1 | 0 | n/a |
+| sub-PennEPI00033 | 609 v1 (doi:10.26275/yzct-olex) | 180 | 512 | 22 | 186.6 | 0 | n/a |
+| sub-PennEPI00034 | 610 v1 (doi:10.26275/ufqv-uedh) | 188 | 512 | 13 | 69.1 | 0 | n/a |
+| sub-PennEPI00035 | 611 v1 (doi:10.26275/7o52-v1ke) | 200 | 512 | 19 | 171.6 | 0 | n/a |
+| sub-PennEPI00036 | 612 v1 (doi:10.26275/59vf-jkur) | 172 | 1024 | 14 | 190.1 | 0 | n/a |
+| sub-PennEPI00037 | 613 v1 (doi:10.26275/zm8u-bo15) | 232 | 512 | 12 | 169.0 | 0 | n/a |
+| sub-PennEPI00038 | 614 v1 (doi:10.26275/lpmw-blx8) | 118 | 1024 | 35 | 334.6 | 0 | n/a |
+| sub-PennEPI00039 | 615 v1 (doi:10.26275/kydf-28e2) | 196 | 512 | 23 | 279.5 | 0 | n/a |
+| sub-PennEPI00040 | 616 v1 (doi:10.26275/vng7-niqj) | 190 | 1024 | 29 | 302.3 | 0 | n/a |
+| sub-PennEPI00041 | 582 v1 (doi:10.26275/ayxx-sus2) | 164 | 1024 | 26 | 293.4 | 0 | n/a |
+| sub-PennEPI00042 | 583 v1 (doi:10.26275/yyoy-ewsc) | 180 | 1024 | 18 | 161.4 | 0 | n/a |
+| sub-PennEPI00043 | 617 v1 (doi:10.26275/p0pu-nsxz) | 192 | 1024 | 41 | 457.5 | 0 | n/a |
+| sub-PennEPI00044 | 584 v1 (doi:10.26275/mty4-mtpi) | 172 | 1024 | 15 | 163.5 | 0 | n/a |
+| sub-PennEPI00049 | 458 v5 (doi:10.26275/zhx9-8ltk) | 126 | 256 | 24 | 236.4 | 2 | HUP173_phaseII |
+| sub-PennEPI00051 | 623 v1 (doi:10.26275/emjx-1cm7) | 140 | 512 | 6 | 47.9 | 0 | n/a |
+| sub-PennEPI00052 | 585 v1 (doi:10.26275/nhe2-tltb) | 144 | 512 | 25 | 313.1 | 0 | n/a |
+| sub-PennEPI00061 | 586 v1 (doi:10.26275/tvog-zqut) | 174 | 512 | 11 | 139.1 | 0 | n/a |
 | sub-PennEPI00082 | 549 v1 (doi:10.26275/iqgp-3b0i) | 226 | 1024 | 960 | 316.3 | 1 | n/a |
-| sub-PennEPI00083 | 550 v1 (doi:10.26275/dlmu-465o) | 147 | 1024 | 14 | 113.0 | 1 | n/a |
-| sub-PennEPI00086 | 551 v1 (doi:10.26275/syt8-qasv) | 117 | 1024 | 10 | 139.9 | 0 | n/a |
-| sub-PennEPI00087 | 552 v1 (doi:10.26275/x77b-qofr) | 134 | 1024 | 14 | 280.2 | 1 | n/a |
-| sub-PennEPI00088 | 553 v1 (doi:10.26275/ttus-bgkl) | 102 | 1024 | 10 | 189.7 | 1 | n/a |
-| sub-PennEPI00090 | 554 v1 (doi:10.26275/shoh-f2r8) | 246 | 1024 | 11 | 143.8 | 1 | n/a |
-| sub-PennEPI00091 | 555 v1 (doi:10.26275/hsw2-jfhf) | 145 | 1024 | 10 | 171.5 | 1 | n/a |
-| sub-PennEPI00093 | 556 v1 (doi:10.26275/uxqa-epr2) | 102 | 1024 | 9 | 148.4 | 1 | n/a |
-| sub-PennEPI00095 | 557 v1 (doi:10.26275/jjv4-0awi) | 129 | 1024 | 14 | 289.3 | 0 | n/a |
-| sub-PennEPI00096 | 558 v1 (doi:10.26275/tbdm-jj1w) | 68 | 1024 | 12 | 163.4 | 0 | n/a |
-| sub-PennEPI00098 | 559 v1 (doi:10.26275/odty-geri) | 186 | 1024 | 8 | 146.6 | 0 | n/a |
-| sub-PennEPI00099 | 560 v1 (doi:10.26275/kjjk-wzzu) | 178 | 1024 | 10 | 146.2 | 0 | n/a |
-| sub-PennEPI00102 | 561 v1 (doi:10.26275/jb2c-ulmo) | 202 | 1024 | 11 | 144.8 | 0 | n/a |
-| sub-PennEPI00103 | 565 v1 (doi:10.26275/g7wk-ofgm) | 110 | 1024 | 9 | 115.9 | 0 | n/a |
-| sub-PennEPI00105 | 571 v1 (doi:10.26275/zmcz-x3hh) | 132 | 1024 | 16 | 309.1 | 0 | n/a |
-| sub-PennEPI00106 | 566 v1 (doi:10.26275/kwdv-ho7s) | 183 | 1024 | 12 | 188.7 | 0 | n/a |
-| sub-PennEPI00107 | 567 v1 (doi:10.26275/2yrx-wfzi) | 126 | 1024 | 12 | 138.9 | 0 | n/a |
-| sub-PennEPI00108 | 568 v1 (doi:10.26275/urxl-wlej) | 186 | 1024 | 24 | 283.3 | 0 | n/a |
-| sub-PennEPI00110 | 569 v1 (doi:10.26275/ij7d-w8ww) | 126 | 1024 | 11 | 137.8 | 0 | n/a |
-| sub-PennEPI00113 | 570 v1 (doi:10.26275/mtiq-oc15) | 226 | 1024 | 9 | 142.1 | 0 | n/a |
-| sub-PennEPI00125 | 572 v1 (doi:10.26275/e1gl-pwx5) | 154 | 1024 | 10 | 176.2 | 0 | n/a |
-| sub-PennEPI00127 | 573 v1 (doi:10.26275/kpad-b7m0) | 186 | 1024 | 13 | 185.2 | 0 | n/a |
-| sub-PennEPI00128 | 574 v1 (doi:10.26275/ubng-wgg1) | 234 | 1024 | 9 | 139.1 | 0 | n/a |
-| sub-PennEPI00129 | 575 v1 (doi:10.26275/ucfl-txrb) | 154 | 1024 | 26 | 499.8 | 0 | n/a |
-| sub-PennEPI00130 | 576 v1 (doi:10.26275/kha6-mden) | 162 | 1024 | 10 | 141.4 | 0 | n/a |
-| sub-PennEPI00131 | 577 v1 (doi:10.26275/7t8s-tvea) | 110 | 1024 | 13 | 185.1 | 0 | n/a |
-| sub-PennEPI00134 | 578 v1 (doi:10.26275/f8ji-7h8k) | 192 | 1024 | 25 | 454.7 | 0 | n/a |
-| sub-PennEPI00135 | 589 v1 (doi:10.26275/u4ga-1mag) | 151 | 1024 | 17 | 255.8 | 0 | n/a |
-| sub-PennEPI00136 | 579 v1 (doi:10.26275/dyj6-ppin) | 181 | 1024 | 9 | 145.9 | 0 | n/a |
-| sub-PennEPI00137 | 562 v1 (doi:10.26275/gwbh-jbac) | 162 | 1024 | 6 | 89.4 | 0 | n/a |
-| sub-PennEPI00138 | 563 v1 (doi:10.26275/rvrl-nghk) | 166 | 1024 | 30 | 522.8 | 0 | n/a |
-| sub-PennEPI00211 | 587 v1 (doi:10.26275/mzs6-jvvy) | 93 | 512 | 10 | 116.7 | 0 | n/a |
-| sub-PennEPI00212 | 588 v1 (doi:10.26275/tltq-p1i4) | 125 | 1024 | 12 | 112.8 | 0 | n/a |
+| sub-PennEPI00083 | 550 v1 (doi:10.26275/dlmu-465o) | 147 | 1024 | 13 | 113.0 | 1 | n/a |
+| sub-PennEPI00086 | 551 v1 (doi:10.26275/syt8-qasv) | 117 | 1024 | 9 | 139.9 | 0 | n/a |
+| sub-PennEPI00087 | 552 v1 (doi:10.26275/x77b-qofr) | 134 | 1024 | 13 | 280.2 | 1 | n/a |
+| sub-PennEPI00088 | 553 v1 (doi:10.26275/ttus-bgkl) | 102 | 1024 | 9 | 189.7 | 1 | n/a |
+| sub-PennEPI00090 | 554 v1 (doi:10.26275/shoh-f2r8) | 246 | 1024 | 10 | 143.8 | 1 | n/a |
+| sub-PennEPI00091 | 555 v1 (doi:10.26275/hsw2-jfhf) | 145 | 1024 | 9 | 171.5 | 1 | n/a |
+| sub-PennEPI00093 | 556 v1 (doi:10.26275/uxqa-epr2) | 102 | 1024 | 8 | 148.4 | 1 | n/a |
+| sub-PennEPI00095 | 557 v1 (doi:10.26275/jjv4-0awi) | 129 | 1024 | 13 | 289.3 | 0 | n/a |
+| sub-PennEPI00096 | 558 v1 (doi:10.26275/tbdm-jj1w) | 68 | 1024 | 11 | 163.4 | 0 | n/a |
+| sub-PennEPI00098 | 559 v1 (doi:10.26275/odty-geri) | 186 | 1024 | 7 | 146.6 | 0 | n/a |
+| sub-PennEPI00099 | 560 v1 (doi:10.26275/kjjk-wzzu) | 178 | 1024 | 9 | 146.2 | 0 | n/a |
+| sub-PennEPI00102 | 561 v1 (doi:10.26275/jb2c-ulmo) | 202 | 1024 | 10 | 144.8 | 0 | n/a |
+| sub-PennEPI00103 | 565 v1 (doi:10.26275/g7wk-ofgm) | 110 | 1024 | 8 | 115.9 | 0 | n/a |
+| sub-PennEPI00105 | 571 v1 (doi:10.26275/zmcz-x3hh) | 132 | 1024 | 15 | 309.1 | 0 | n/a |
+| sub-PennEPI00106 | 566 v1 (doi:10.26275/kwdv-ho7s) | 183 | 1024 | 11 | 188.7 | 0 | n/a |
+| sub-PennEPI00107 | 567 v1 (doi:10.26275/2yrx-wfzi) | 126 | 1024 | 11 | 138.9 | 0 | n/a |
+| sub-PennEPI00108 | 568 v1 (doi:10.26275/urxl-wlej) | 186 | 1024 | 23 | 283.3 | 0 | n/a |
+| sub-PennEPI00110 | 569 v1 (doi:10.26275/ij7d-w8ww) | 126 | 1024 | 10 | 137.8 | 0 | n/a |
+| sub-PennEPI00113 | 570 v1 (doi:10.26275/mtiq-oc15) | 226 | 1024 | 8 | 142.1 | 0 | n/a |
+| sub-PennEPI00125 | 572 v1 (doi:10.26275/e1gl-pwx5) | 154 | 1024 | 9 | 176.2 | 0 | n/a |
+| sub-PennEPI00127 | 573 v1 (doi:10.26275/kpad-b7m0) | 186 | 1024 | 12 | 185.2 | 0 | n/a |
+| sub-PennEPI00128 | 574 v1 (doi:10.26275/ubng-wgg1) | 234 | 1024 | 8 | 139.1 | 0 | n/a |
+| sub-PennEPI00129 | 575 v1 (doi:10.26275/ucfl-txrb) | 154 | 1024 | 25 | 499.8 | 0 | n/a |
+| sub-PennEPI00130 | 576 v1 (doi:10.26275/kha6-mden) | 162 | 1024 | 9 | 141.4 | 0 | n/a |
+| sub-PennEPI00131 | 577 v1 (doi:10.26275/7t8s-tvea) | 110 | 1024 | 12 | 185.1 | 0 | n/a |
+| sub-PennEPI00134 | 578 v1 (doi:10.26275/f8ji-7h8k) | 192 | 1024 | 24 | 454.7 | 0 | n/a |
+| sub-PennEPI00135 | 589 v1 (doi:10.26275/u4ga-1mag) | 151 | 1024 | 16 | 255.8 | 0 | n/a |
+| sub-PennEPI00136 | 579 v1 (doi:10.26275/dyj6-ppin) | 181 | 1024 | 8 | 145.9 | 0 | n/a |
+| sub-PennEPI00137 | 562 v1 (doi:10.26275/gwbh-jbac) | 162 | 1024 | 5 | 89.4 | 0 | n/a |
+| sub-PennEPI00138 | 563 v1 (doi:10.26275/rvrl-nghk) | 166 | 1024 | 29 | 522.8 | 0 | n/a |
+| sub-PennEPI00211 | 587 v1 (doi:10.26275/mzs6-jvvy) | 93 | 512 | 9 | 116.7 | 0 | n/a |
+| sub-PennEPI00212 | 588 v1 (doi:10.26275/tltq-p1i4) | 125 | 1024 | 11 | 112.8 | 0 | n/a |
 
 ## Overlap with OpenNeuro ds004100 / NEMAR on004100
 ds004100 ("HUP iEEG Epilepsy Dataset", Bernabei et al.) holds short ictal and interictal EDF clips (minutes) of 58 HUP
@@ -88,7 +97,7 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 ## Data
 - `sub-*/ses-postimplant/ieeg/*_task-clinical_run-NN_ieeg.vhdr/.eeg/.vmrk`: BrainVision INT_32, the MEF integer samples
   unchanged; per channel resolution = MEF voltage_conversion_factor in µV per count, written with its sign
-  (51 subject(s) have a negative factor in the MEF headers, i.e. inverted polarity as stored; readers that apply
+  (60 subject(s) have a negative factor in the MEF headers, i.e. inverted polarity as stored; readers that apply
   the resolution recover the same µV values as MEF readers). One run per continuous MEF segment: runs start at the
   discontinuities flagged in the MEF block headers; `ses-postimplant/*_scans.tsv` gives each run's offset in seconds from
   the start of the recording (calendar times are not released; see Privacy).
@@ -160,8 +169,26 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 - sub-PennEPI00031: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00031: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00032: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 94 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00033: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00033: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00034: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00034: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00035: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00035: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00036: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00036: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00037: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00037: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00038: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00038: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00039: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00039: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
+- sub-PennEPI00040: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00040: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00041: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 162 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
 - sub-PennEPI00042: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 178 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00043: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
+- sub-PennEPI00043: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00044: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 170 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
 - sub-PennEPI00049: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00049: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
