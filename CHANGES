@@ -1,5 +1,5 @@
-1.0.1 2026-10-21
-  - channels.tsv: 6,880 channels in 329 runs that are constant at int32 count 8388480, 8388544 or 8388607 for more than half of
+1.0.1 2026-10-28
+  - channels.tsv: 7,259 channels in 363 runs that are constant at int32 count 8388480, 8388544 or 8388607 for more than half of
     the run are marked bad, with a new status_description column (value and fraction of samples); README lists the runs.
     Data files unchanged.
 

@@ -1,16 +1,17 @@
 # Mark channels constant at an extreme count for most of a run as bad
 
-**Claim**: 6,880 channels in 329 runs (14 subjects) are constant at int32 count 8388544, 8388607 or 8388480
+**Claim**: 7,259 channels in 363 runs (19 subjects) are constant at int32 count 8388544, 8388607 or 8388480
 (|count| >= 8,388,000) for more than half of the run and are marked `bad`, with the value(s) and fraction in a new
-`status_description` column; 233 of these runs are shorter than 1 s. A constant channel is not physiological whatever
+`status_description` column; 234 of these runs are shorter than 1 s. A constant channel is not physiological whatever
 its cause; the cause is not claimed (see Documentation).
 
 **Source**
-- PR nemarDatasets/nm000438#1, computed at head `356a1931` (this commit changes only `channels.tsv`, README, CHANGES and
-  this receipt). Data: NEMAR copy of `origin/main` `68a33c2e` (only CI workflows added since the PR base `50d062bd`).
-  The sha256 of each of the 3,972 files read (1,986 `.vhdr`, 1,986 `.eeg`, 22.3 TB) equals its SHA256E git-annex key at
-  `68a33c2e` (hashed 2026-10-22, 16:05-17:37 UTC); after this run, the size and mtime of every file were unchanged since
-  its hash.
+- PR nemarDatasets/nm000438#1, computed at head `adb4a71e`, the merge of `origin/main` `1ea335ff` (batch b08:
+  sub-PennEPI00033-00040, sub-PennEPI00043); this commit changes only `channels.tsv`, README, CHANGES and this receipt.
+  Data: NEMAR copy of `origin/main` `1ea335ff`. The sha256 of each of the 4,388 files read (2,194 `.vhdr`, 2,194 `.eeg`,
+  26.8 TB) equals its SHA256E git-annex key at `1ea335ff` (3,972 hashed 2026-10-22, 16:05-17:37 UTC; the 416 of batch
+  b08 hashed 2026-10-28, 17:19-17:40 UTC); after this run, the size and mtime of every file were unchanged since its
+  hash.
 - Upstream: the PennEPI MEF 2.1 recordings of the Pennsieve Discover releases, mirrored in `sourcedata/`. The `.eeg`
   int32 values are the decoded MEF samples (README "Conversion": every written sample compared with the decoded MEF
   sample, exact equality).
@@ -25,9 +26,9 @@ its cause; the cause is not claimed (see Documentation).
   "MEF can encode signed integer data with 24 bits of resolution, giving a dynamic range of -(2^23 - 1) to +(2^23 - 1)"
   (p. 9), and "Negative infinity is represented by -(2^23 - 1), positive infinity by +(2^23 - 1)" (p. 4, si3). It does
   not mention 8388544 or 8388480, or what a writer stores for out-of-range input.
-- PennEPI releases (the 42 `sourcedata/pennsieve-*/` folders: readme, changelog, manifest, `_ieeg.json`) and the
-  IEEG.org documentation (main.ieeg.org/sites/default/files/IEEGDocumentation.pdf): no statement on amplifier range,
-  saturation or clipping.
+- PennEPI releases (the 71 `sourcedata/pennsieve-*/` folders at `1ea335ff`: readme, changelog, manifest,
+  `dataset_description.json`, `_ieeg.json`, recording-parameter records) and the IEEG.org documentation
+  (main.ieeg.org/sites/default/files/IEEGDocumentation.pdf): no statement on amplifier range, saturation or clipping.
 - So no source confirms these values as amplifier saturation, and the rule below does not rely on it.
 
 **Method**: numpy memory-maps the BrainVision INT_32 counts (no MNE, no scaling). A sample is constant at the extreme
@@ -36,15 +37,16 @@ samples read that are constant at the extreme; `bad` if above 50%. Samples read,
 for runs up to 51,200 samples, otherwise 200 evenly spaced 256-sample windows; runs with any channel at 25-75% are
 re-read with 5,000 windows of 128 samples (every sample up to 640,000 samples). Fractions are rounded to 4 decimals
 before both tests. The cut-offs are the PR's rule, not taken from a source; 8,388,000 only groups the three constant
-values found. Compared with the rule at `356a1931` (|count| >= 8,388,000 in more than 50% of samples, 8,139 channels):
-the 6,880 channels are all among them; 1,259 are no longer marked, 1,258 in the 11 one-sample runs of sub-PennEPI00082
-(a single sample cannot be constant) and LY10 in sub-PennEPI00082 run-030 (4 of 7 samples at the extreme, 2 constant).
+values found. Compared with the rule at `356a1931` (|count| >= 8,388,000 in more than 50% of samples, 8,646 channels):
+the 7,259 channels are all among them; 1,387 are no longer marked, 1,386 in 12 one-sample runs (sub-PennEPI00043 run-17
+and 11 runs of sub-PennEPI00082; a single sample cannot be constant) and LY10 in sub-PennEPI00082 run-030 (4 of 7
+samples at the extreme, 2 constant).
 
 **Result** (script output, unedited)
 
-1986 runs scanned: 992 at every sample, the others at 200x256, of which 15 were refined (5000x128, or every sample up to 640000 samples).
-6880 channels in 329 runs of 14 subjects are constant at abs count >= 8388000 in more than 50% of samples; 233 of these runs are shorter than 1 s.
-Constant values of these channels (share of their constant samples): 8388544 (50.8%), 8388607 (44.7%), 8388480 (4.6%); 6594 channels with 1 value(s), 286 channels with 2 value(s).
+2194 runs scanned: 1008 at every sample, the others at 200x256, of which 17 were refined (5000x128, or every sample up to 640000 samples).
+7259 channels in 363 runs of 19 subjects are constant at abs count >= 8388000 in more than 50% of samples; 234 of these runs are shorter than 1 s.
+Constant values of these channels (share of their constant samples): 8388607 (53.5%), 8388544 (42.7%), 8388480 (3.8%); 6969 channels with 1 value(s), 290 channels with 2 value(s).
 Header resolutions (µV/count) of these channels: -0.004153729475, 0.004153729475.
 
 | subject | runs affected | bad channels per run | runs |
@@ -55,6 +57,11 @@ Header resolutions (µV/count) of these channels: -0.004153729475, 0.00415372947
 | sub-PennEPI00026 | 15 of 15 | 1-8 | 02-16 |
 | sub-PennEPI00028 | 2 of 20 | 26 | 02-03 |
 | sub-PennEPI00031 | 1 of 38 | 4 | 02 |
+| sub-PennEPI00034 | 1 of 13 | 188 | 04 |
+| sub-PennEPI00035 | 2 of 19 | 9 | 02-03 |
+| sub-PennEPI00038 | 13 of 35 | 4 | 24-36 |
+| sub-PennEPI00039 | 17 of 23 | 7 | 08-24 |
+| sub-PennEPI00043 | 1 of 41 | 2 | 02 |
 | sub-PennEPI00082 | 246 of 959 | 1-129 | 011-014, 022, 025-027, 035-037, 043-073, 077-086, 088, 090, 093-106, 110-115, 117, 119, 121-124, 130, 134, 141, 143-144, 146, 171, 180, 183, 186, 194-195, 204-208, 213, 216, 218, 241-242, 258-259, 274, 276-286, 293-295, 297, 329, 333, 342, 347, 360-363, 380-385, 407-414, 442, 453-454, 456, 468-469, 471-472, 474-478, 507, 524, 530, 545-560, 577, 583, 586, 588-592, 599-600, 602-608, 615, 624-626, 628, 636, 642, 683, 709-711, 715, 728, 730, 736-740, 762-764, 775, 779, 790, 807, 813, 830, 843-844, 846, 856, 858, 860, 864, 874, 886-887, 899, 908, 913, 915, 917-918, 921-924, 939-940, 944-945, 947, 959-960 |
 | sub-PennEPI00096 | 6 of 11 | 2 | 02-07 |
 | sub-PennEPI00107 | 1 of 11 | 1 | 12 |
@@ -64,7 +71,7 @@ Header resolutions (µV/count) of these channels: -0.004153729475, 0.00415372947
 | sub-PennEPI00135 | 2 of 16 | 7-128 | 09, 12 |
 | sub-PennEPI00138 | 25 of 29 | 3-141 | 04-05, 08-30 |
 
-<details><summary>Per-run summary (329 runs)</summary>
+<details><summary>Per-run summary (363 runs)</summary>
 
 | run | samples | channels | windows x samples | bad channels | % of samples constant at the extreme (min-max) |
 |---|---:|---:|---|---:|---|
@@ -113,6 +120,40 @@ Header resolutions (µV/count) of these channels: -0.004153729475, 0.00415372947
 | sub-PennEPI00028_ses-postimplant_task-clinical_run-02 | 36037 | 124 | 1x36037 | 26 | 100.0-100.0 |
 | sub-PennEPI00028_ses-postimplant_task-clinical_run-03 | 45767 | 124 | 1x45767 | 26 | 100.0-100.0 |
 | sub-PennEPI00031_ses-postimplant_task-clinical_run-02 | 55140 | 128 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00034_ses-postimplant_task-clinical_run-04 | 32 | 188 | 1x32 | 188 | 71.9-100.0 |
+| sub-PennEPI00035_ses-postimplant_task-clinical_run-02 | 25370 | 200 | 1x25370 | 9 | 100.0-100.0 |
+| sub-PennEPI00035_ses-postimplant_task-clinical_run-03 | 216485 | 200 | 200x256 | 9 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-24 | 81390425 | 118 | 200x256 | 4 | 98.5-98.5 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-25 | 88442159 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-26 | 3596808 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-27 | 11363928 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-28 | 59641 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-29 | 73095734 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-30 | 7492217 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-31 | 80949135 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-32 | 88444427 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-33 | 63529402 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-34 | 24764134 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-35 | 14225893 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00038_ses-postimplant_task-clinical_run-36 | 665300 | 118 | 200x256 | 4 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-08 | 39317982 | 196 | 200x256 | 7 | 99.0-99.2 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-09 | 44207175 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-10 | 44122703 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-11 | 24984261 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-12 | 21944 | 196 | 1x21944 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-13 | 20655 | 196 | 1x20655 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-14 | 19011342 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-15 | 44222837 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-16 | 17832288 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-17 | 26364777 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-18 | 30631711 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-19 | 10231539 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-20 | 44224320 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-21 | 44217406 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-22 | 44088931 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-23 | 44217108 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00039_ses-postimplant_task-clinical_run-24 | 11597298 | 196 | 200x256 | 7 | 100.0-100.0 |
+| sub-PennEPI00043_ses-postimplant_task-clinical_run-02 | 58382 | 192 | 200x256 | 2 | 100.0-100.0 |
 | sub-PennEPI00082_ses-postimplant_task-clinical_run-011 | 83 | 226 | 1x83 | 2 | 56.6-100.0 |
 | sub-PennEPI00082_ses-postimplant_task-clinical_run-012 | 25 | 226 | 1x25 | 1 | 92.0-92.0 |
 | sub-PennEPI00082_ses-postimplant_task-clinical_run-013 | 950 | 226 | 1x950 | 1 | 57.7-57.7 |
@@ -447,6 +488,40 @@ Header resolutions (µV/count) of these channels: -0.004153729475, 0.00415372947
 - sub-PennEPI00028_ses-postimplant_task-clinical_run-02: EKG1 100.0 (8388607), EKG2 100.0 (8388607), LF1 100.0 (8388607), LF2 100.0 (8388607), LF3 100.0 (8388607), LF4 100.0 (8388607), LF5 100.0 (8388607), LF8 100.0 (8388607), LF9 100.0 (8388607), LF10 100.0 (8388607), LF11 100.0 (8388607), LF12 100.0 (8388607), LI1 100.0 (8388607), LI2 100.0 (8388607), LI3 100.0 (8388607), LI4 100.0 (8388607), LI5 100.0 (8388607), LI6 100.0 (8388607), LI7 100.0 (8388607), LI8 100.0 (8388607), LJ1 100.0 (8388607), LJ2 100.0 (8388607), LJ3 100.0 (8388607), LJ4 100.0 (8388607), RF2 100.0 (8388607), RI1 100.0 (8388607)
 - sub-PennEPI00028_ses-postimplant_task-clinical_run-03: EKG1 100.0 (8388607), EKG2 100.0 (8388607), LF1 100.0 (8388607), LF2 100.0 (8388607), LF3 100.0 (8388607), LF4 100.0 (8388607), LF5 100.0 (8388607), LF8 100.0 (8388607), LF9 100.0 (8388607), LF10 100.0 (8388607), LF11 100.0 (8388607), LF12 100.0 (8388607), LI1 100.0 (8388607), LI2 100.0 (8388607), LI3 100.0 (8388607), LI4 100.0 (8388607), LI5 100.0 (8388607), LI6 100.0 (8388607), LI7 100.0 (8388607), LI8 100.0 (8388607), LJ1 100.0 (8388607), LJ2 100.0 (8388607), LJ3 100.0 (8388607), LJ4 100.0 (8388607), RF2 100.0 (8388607), RI1 100.0 (8388607)
 - sub-PennEPI00031_ses-postimplant_task-clinical_run-02: EKG1 100.0 (8388607), EKG2 100.0 (8388607), LI5 100.0 (8388607), LI7 100.0 (8388607)
+- sub-PennEPI00034_ses-postimplant_task-clinical_run-04: EKG1 100.0 (8388544), EKG2 100.0 (8388544), LA1 84.4 (8388544), LA2 84.4 (8388544), LA3 78.1 (8388544), LA4 84.4 (8388544), LA5 84.4 (8388544), LA6 75.0 (8388544), LA7 78.1 (8388544), LA8 78.1 (8388544), LB1 84.4 (8388544), LB2 78.1 (8388544), LB3 84.4 (8388544), LB4 84.4 (8388544), LB5 84.4 (8388544), LB6 81.2 (8388544), LB7 78.1 (8388544), LB8 75.0 (8388544), LB9 78.1 (8388544), LB10 84.4 (8388544), LB11 84.4 (8388544), LB12 93.8 (8388544), LC1 78.1 (8388544), LC2 78.1 (8388544), LC3 84.4 (8388544), LC4 84.4 (8388544), LC5 84.4 (8388544), LC6 84.4 (8388544), LC7 78.1 (8388544), LC8 84.4 (8388544), LC9 78.1 (8388544), LC10 78.1 (8388544), LC11 84.4 (8388544), LC12 84.4 (8388544), LD1 84.4 (8388544), LD2 78.1 (8388544), LD3 84.4 (8388544), LD4 84.4 (8388544), LD5 84.4 (8388544), LD6 84.4 (8388544), LD7 84.4 (8388544), LD8 84.4 (8388544), LD9 75.0 (8388544), LD10 78.1 (8388544), LD11 78.1 (8388544), LD12 78.1 (8388544), LE1 78.1 (8388544), LE2 78.1 (8388544), LE3 84.4 (8388544), LE4 78.1 (8388544), LE5 78.1 (8388544), LE6 84.4 (8388544), LE7 84.4 (8388544), LE8 84.4 (8388544), LE9 84.4 (8388544), LE10 78.1 (8388544), LE11 75.0 (8388544), LE12 78.1 (8388544), LF1 78.1 (8388544), LF2 78.1 (8388544), LF3 78.1 (8388544), LF4 84.4 (8388544), LF5 84.4 (8388544), LF6 81.2 (8388544), LF7 84.4 (8388544), LF8 84.4 (8388544), LF9 81.2 (8388544), LF10 78.1 (8388544), LF11 84.4 (8388544), LF12 78.1 (8388544), LG1 84.4 (8388544), LG2 84.4 (8388544), LG3 84.4 (8388544), LG4 78.1 (8388544), LG5 78.1 (8388544), LG6 78.1 (8388544), LG7 78.1 (8388544), LG8 78.1 (8388544), LG9 84.4 (8388544), LG10 84.4 (8388544), LG11 78.1 (8388544), LG12 78.1 (8388544), LH1 78.1 (8388544), LH2 78.1 (8388544), LH3 78.1 (8388544), LH4 84.4 (8388544), LH5 84.4 (8388544), LH6 78.1 (8388544), LH7 84.4 (8388544), LH8 84.4 (8388544), LH9 78.1 (8388544), LH10 78.1 (8388544), LH12 78.1 (8388544), LI1 78.1 (8388544), LI2 84.4 (8388544), LI3 84.4 (8388544), LI4 84.4 (8388544), LI5 75.0 (8388544), LI6 78.1 (8388544), LI7 84.4 (8388544), LI8 78.1 (8388544), LI9 84.4 (8388544), LI10 84.4 (8388544), LI12 78.1 (8388544), LJ1 78.1 (8388544), LJ2 78.1 (8388544), LJ3 78.1 (8388544), LJ4 78.1 (8388544), LJ5 84.4 (8388544), LJ6 84.4 (8388544), LJ7 84.4 (8388544), LJ8 84.4 (8388544), LJ9 78.1 (8388544), LJ10 78.1 (8388544), LJ11 78.1 (8388544), LJ12 100.0 (8388544), LK1 78.1 (8388544), LK2 84.4 (8388544), LK3 84.4 (8388544), LK4 78.1 (8388544), LK5 78.1 (8388544), LK6 78.1 (8388544), LK7 84.4 (8388544), LK8 84.4 (8388544), LL1 78.1 (8388544), LL2 78.1 (8388544), LL3 78.1 (8388544), LL4 78.1 (8388544), LL5 78.1 (8388544), LL6 78.1 (8388544), LL7 78.1 (8388544), LL8 71.9 (8388544), LM1 78.1 (8388544), LM2 78.1 (8388544), LM3 84.4 (8388544), LM4 78.1 (8388544), LM5 78.1 (8388544), LM6 78.1 (8388544), LM7 78.1 (8388544), LM8 78.1 (8388544), LN1 84.4 (8388544), LN2 78.1 (8388544), LN3 84.4 (8388544), LN4 78.1 (8388544), LN5 78.1 (8388544), LN6 78.1 (8388544), LN7 78.1 (8388544), LN8 78.1 (8388544), RK1 84.4 (8388544), RK2 78.1 (8388544), RK3 78.1 (8388544), RK4 84.4 (8388544), RK5 78.1 (8388544), RK6 71.9 (8388544), RK7 100.0 (8388544), RK8 100.0 (8388544), RL1 84.4 (8388544), RL2 78.1 (8388544), RL3 78.1 (8388544), RL4 78.1 (8388544), RL5 84.4 (8388544), RL6 71.9 (8388544), RL7 78.1 (8388544), RL8 71.9 (8388544), RM1 78.1 (8388544), RM2 78.1 (8388544), RM3 78.1 (8388544), RM4 78.1 (8388544), RM5 78.1 (8388544), RM6 81.2 (8388544), RM7 87.5 (8388544), RM8 81.2 (8388544), RN1 78.1 (8388544), RN2 78.1 (8388544), RN3 78.1 (8388544), RN4 78.1 (8388544), RN5 78.1 (8388544), RN6 78.1 (8388544), RN7 81.2 (8388544), RN8 71.9 (8388544), RO1 84.4 (8388544), RO2 78.1 (8388544), RO3 84.4 (8388544), RO4 81.2 (8388544), RO5 81.2 (8388544), RO6 78.1 (8388544), RO7 81.2 (8388544), RO8 78.1 (8388544)
+- sub-PennEPI00035_ses-postimplant_task-clinical_run-02: EKG1 100.0 (8388607), EKG2 100.0 (8388607), RJ1 100.0 (8388607), RJ2 100.0 (8388607), RJ3 100.0 (8388607), RJ4 100.0 (8388607), RJ5 100.0 (8388607), RJ6 100.0 (8388607), RJ7 100.0 (8388607)
+- sub-PennEPI00035_ses-postimplant_task-clinical_run-03: EKG1 100.0 (8388607), EKG2 100.0 (8388607), RJ1 100.0 (8388607), RJ2 100.0 (8388607), RJ3 100.0 (8388607), RJ4 100.0 (8388607), RJ5 100.0 (8388607), RJ6 100.0 (8388607), RJ7 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-24: RC8 98.5 (8388607), RH1 98.5 (8388607), RK1 98.5 (8388607), RL1 98.5 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-25: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-26: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-27: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-28: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-29: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-30: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-31: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-32: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-33: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-34: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-35: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00038_ses-postimplant_task-clinical_run-36: RC8 100.0 (8388607), RH1 100.0 (8388607), RK1 100.0 (8388607), RL1 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-08: LG11 99.2 (8388544/8388607), LI9 99.0 (8388607), LI10 99.0 (8388607), LI11 99.0 (8388607), RC9 99.2 (8388544/8388607), RC10 99.0 (8388544/8388607), RC11 99.0 (8388544/8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-09: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-10: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-11: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-12: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-13: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-14: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-15: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-16: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-17: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-18: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-19: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-20: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-21: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-22: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-23: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00039_ses-postimplant_task-clinical_run-24: LG11 100.0 (8388607), LI9 100.0 (8388607), LI10 100.0 (8388607), LI11 100.0 (8388607), RC9 100.0 (8388607), RC10 100.0 (8388607), RC11 100.0 (8388607)
+- sub-PennEPI00043_ses-postimplant_task-clinical_run-02: EKG1 100.0 (8388607), EKG2 100.0 (8388607)
 - sub-PennEPI00082_ses-postimplant_task-clinical_run-011: RS12 56.6 (8388544), RT10 100.0 (8388544)
 - sub-PennEPI00082_ses-postimplant_task-clinical_run-012: LT12 92.0 (8388544)
 - sub-PennEPI00082_ses-postimplant_task-clinical_run-013: LS12 57.7 (8388544)
@@ -734,8 +809,8 @@ Header resolutions (µV/count) of these channels: -0.004153729475, 0.00415372947
 
 </details>
 
-**Coverage**: 1,986 of 1,986 runs, all channels, sampled as above (every sample in 992 runs). The 6,880 flagged
-channels, values and percentages equal the 6,880 `bad` rows and `status_description` values in the 329 `channels.tsv`
+**Coverage**: 2,194 of 2,194 runs, all channels, sampled as above (every sample in 1,008 runs). The 7,259 flagged
+channels, values and percentages equal the 7,259 `bad` rows and `status_description` values in the 363 `channels.tsv`
 files changed by the PR, and the subject table equals the README table; no other row is `bad`.
 
 Reproduce: `python code/receipts/2026-10-22_constant-extreme-channels.py <nm000438 root>` (Python 3.12.15, numpy 2.5.4).
