@@ -104,12 +104,13 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
   has no seizure annotations (task `clinical`: long-term clinical monitoring). Seizure-onset information is limited to the
   release `participants.tsv` columns (e.g. `ieeg_isFocal`).
 - **Scalp channel types.** In 9 subjects (sub-PennEPI00082, 00087, 00088, 00090, 00091, 00095, 00096, 00102, 00106)
-  the scalp channels `Fz` and `Cz` (and `Fp1` or `Fp2` in 00091, 00095, 00106) are typed `MISC`, although the release `channels.tsv` types them `EEG`:
+  the scalp channels `Fz` and `Cz` (and `Fp1` or `Fp2` in 00091, 00095, 00106) were typed `MISC`, although the release `channels.tsv` types them `EEG`:
   the release writes the names in capitals (`FZ`, `CZ`, `FP1`, `FP2`), the MEF channel names are mixed case, and the
   conversion matched names case-sensitively and fell back to `MISC`. In sub-PennEPI00086 the release types `ROC` (right
-  outer canthus) `EEG` where every other release types it `EOG`; sub-PennEPI00004's release types `FP1`/`FP2` `ECOG`. The
-  correction (`EEG` for the case-mismatched names) touches the same `channels.tsv` files as an open pull request on this
-  repository and will be applied after it is merged; until then read `Fz`/`Cz`/`Fp1`/`Fp2` as scalp EEG.
+  outer canthus) `EEG` where every other release types it `EOG`; sub-PennEPI00004's release types `FP1`/`FP2` `ECOG`; both
+  are the releases' own types and are kept. Corrected Oct 2026: the case-mismatched names now carry the release type `EEG`
+  (2,123 channels.tsv rows in the 9 subjects, `_ieeg.json` channel counts recounted; script
+  code/jfb1030_nm000438_scalp_types.py).
 - **Positions.** 14 of the 71 participants have no electrode localisation in their release (electrodes.tsv coordinates
   n/a). An external review reports that 6 of them (sub-PennEPI00021, 00032, 00041, 00042, 00044, 00061) are ds004100
   participants by signal identity, where positions exist; this was not checked here and no positions were copied.

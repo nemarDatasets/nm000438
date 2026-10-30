@@ -22,10 +22,10 @@
   },
   "ECGChannelCount": 2,
   "ECOGChannelCount": 0,
-  "EEGChannelCount": 8,
+  "EEGChannelCount": 11,
   "EMGChannelCount": 0,
   "EOGChannelCount": 2,
-  "MiscChannelCount": 3,
+  "MiscChannelCount": 0,
   "SEEGChannelCount": 168,
   "TriggerChannelCount": 0
 }

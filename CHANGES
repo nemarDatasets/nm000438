@@ -1,4 +1,5 @@
 1.0.1 2026-10-28
+  - channels.tsv: scalp channels Fz/Cz/Fp1/Fp2 typed EEG as in the release channels.tsv (were MISC after a case-sensitive name match) in 9 subjects, 2,123 rows; _ieeg.json counts recounted.
   - channels.tsv: 7,259 channels in 363 runs that are constant at int32 count 8388480, 8388544 or 8388607 for more than half of
     the run are marked bad, with a new status_description column (value and fraction of samples); README lists the runs.
   - events.tsv (new, 894 runs) and task-clinical_events.json: one `artifact` row per stretch of at least 1 s in which a

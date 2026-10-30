@@ -1,12 +1,12 @@
 name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
 C3	EEG	µV	n/a	n/a	RY10	C3	1024	n/a	n/a	n/a
 C4	EEG	µV	n/a	n/a	RY10	C4	1024	n/a	n/a	n/a
-Cz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
+Cz	EEG	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
 EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
 EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
 EMG1	EMG	µV	n/a	n/a	unknown	EMG1	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
 EMG2	EMG	µV	n/a	n/a	unknown	EMG2	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
-Fz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
+Fz	EEG	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a	n/a
 LOC	EOG	µV	n/a	n/a	RY10	LOC	1024	n/a	n/a	n/a
 ROC	EOG	µV	n/a	n/a	RY10	ROC	1024	n/a	n/a	n/a
 RP01	SEEG	µV	n/a	n/a	RY10	RP	1024	n/a	n/a	n/a
