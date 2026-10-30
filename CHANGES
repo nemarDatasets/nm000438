@@ -1,6 +1,8 @@
 1.0.1 2026-10-28
   - channels.tsv: 7,259 channels in 363 runs that are constant at int32 count 8388480, 8388544 or 8388607 for more than half of
     the run are marked bad, with a new status_description column (value and fraction of samples); README lists the runs.
+  - events.tsv (new, 894 runs) and task-clinical_events.json: one `artifact` row per stretch of at least 1 s in which a
+    channel holds one int32 count with |count| >= 8,388,000 (631,968 rows); README note.
     Data files unchanged.
 
 1.0.0 (NEMAR conversion of the PennEPI Pennsieve releases, filled in subject batches)

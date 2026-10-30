@@ -1,0 +1,4 @@
+onset	duration	trial_type	sample	channel	int32_value
+167.465820	3.231445	artifact	171485	LI07	8388544
+336.169922	1.523438	artifact	344238	FP2	8388544
+337.714844	1.346680	artifact	345820	FP2	8388544

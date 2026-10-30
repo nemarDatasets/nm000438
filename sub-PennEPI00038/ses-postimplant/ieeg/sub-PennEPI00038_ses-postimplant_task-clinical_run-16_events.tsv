@@ -1,0 +1,4 @@
+onset	duration	trial_type	sample	channel	int32_value
+300.940430	1.949219	artifact	308163	RH1	8388544
+302.940430	2.205078	artifact	310211	RH1	8388544
+512.122070	3.682617	artifact	524413	RH1	8388544

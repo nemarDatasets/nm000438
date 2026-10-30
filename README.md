@@ -108,6 +108,7 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
   `low_cutoff` n/a (the high-pass value in the low-pass column); per-channel cut-offs are therefore written n/a and the
   amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a); `bad` rows come from
   the 2026-10-28 QC (Known issues).
+- `_events.tsv` (894 runs) + `task-clinical_events.json`: `artifact` rows from the 2026-10-29 QC (Known issues).
 - `_space-MNI152NLin6Asym_electrodes.tsv` + `_coordsystem.json`: from the release (iEEG-recon, Lucas et al.
   2024, Epilepsia, doi:10.1111/epi.17863), plus two derived columns from the NEMAR enrichment lane (`region_coarse`,
   `atlas_label_aal3_coarse`; see electrodes.json). The release writes the space as "MNI152NLin6ASym", which is not a
@@ -349,3 +350,12 @@ compared with the decoded MEF sample (exact equality).
 | sub-PennEPI00134 | 1 of 24 | 2 | 02 |
 | sub-PennEPI00135 | 2 of 16 | 7-128 | 09, 12 |
 | sub-PennEPI00138 | 25 of 29 | 3-141 | 04-05, 08-30 |
+
+- 2026-10-29 (QC): channels also hold one int32 count with |count| >= 8,388,000 (8388607, 8388544 or 8388480) on
+  consecutive samples in shorter stretches. Every stretch of at least 1 s is an `artifact` row in the run's events.tsv
+  (onset, duration, sample, channel, held value; columns in task-clinical_events.json): 631,968 rows on 22,713 channels
+  in 894 runs of 61 subjects, 5,862.9 channel-hours, of which 525.2 on channels not marked `bad`; the 3,176 stretches of
+  at least 10 s hold 5,462.6 channel-hours. Shorter stretches are not listed. Every sample of every run was read; with
+  all samples, the `bad` channels above are exactly the channels in a stretch for more than half of their run. As for
+  those channels, the held values are the MEF samples and no source states their cause. Per-subject and per-run
+  counts: `code/receipts/2026-10-29_pinned-stretches.md`.
