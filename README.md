@@ -94,6 +94,26 @@ so sub-PennEPI00049 is the same patient (participants.tsv `ieeg_org_id`, `ds0041
 not state their IEEG.org id, so further overlap with ds004100 cannot be established from the public files; it is
 possible. Decision recorded by the depositor (2026-10-08): upload as new content with the overlap documented.
 
+## Notes from an external review (Oct 2026)
+
+- **Short runs.** 798 of the 2,194 runs are shorter than 1 s (750 of them in sub-PennEPI00082). They are the MEF
+  segments between discontinuities flagged in the MEF block headers (see Data: one run per continuous MEF segment) and are
+  kept so that every MEF sample is in the BIDS tree; `scans.tsv` gives each run's offset. Skip them if you need
+  continuous signal.
+- **No seizure annotations.** The Pennsieve releases contain no event, annotation or seizure-time files, so this dataset
+  has no seizure annotations (task `clinical`: long-term clinical monitoring). Seizure-onset information is limited to the
+  release `participants.tsv` columns (e.g. `ieeg_isFocal`).
+- **Scalp channel types.** In 9 subjects (sub-PennEPI00082, 00087, 00088, 00090, 00091, 00095, 00096, 00102, 00106)
+  the scalp channels `Fz` and `Cz` (and `Fp1` or `Fp2` in 00091, 00095, 00106) are typed `MISC`, although the release `channels.tsv` types them `EEG`:
+  the release writes the names in capitals (`FZ`, `CZ`, `FP1`, `FP2`), the MEF channel names are mixed case, and the
+  conversion matched names case-sensitively and fell back to `MISC`. In sub-PennEPI00086 the release types `ROC` (right
+  outer canthus) `EEG` where every other release types it `EOG`; sub-PennEPI00004's release types `FP1`/`FP2` `ECOG`. The
+  correction (`EEG` for the case-mismatched names) touches the same `channels.tsv` files as an open pull request on this
+  repository and will be applied after it is merged; until then read `Fz`/`Cz`/`Fp1`/`Fp2` as scalp EEG.
+- **Positions.** 14 of the 71 participants have no electrode localisation in their release (electrodes.tsv coordinates
+  n/a). An external review reports that 6 of them (sub-PennEPI00021, 00032, 00041, 00042, 00044, 00061) are ds004100
+  participants by signal identity, where positions exist; this was not checked here and no positions were copied.
+
 ## Data
 - `sub-*/ses-postimplant/ieeg/*_task-clinical_run-NN_ieeg.vhdr/.eeg/.vmrk`: BrainVision INT_32, the MEF integer samples
   unchanged; per channel resolution = MEF voltage_conversion_factor in µV per count, written with its sign
