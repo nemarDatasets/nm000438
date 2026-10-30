@@ -1,0 +1,4 @@
+onset	duration	trial_type	sample	channel	int32_value
+44.922852	1.094727	artifact	46001	LY10	8388544
+74.404297	2.322266	artifact	76190	LB11	8388544
+114.433594	2.422852	artifact	117180	LY10	8388544

@@ -1,106 +1,106 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-EKG1	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a
-EKG2	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a
-RA1	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA2	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA3	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA4	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA5	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA6	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA7	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RA8	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a
-RB1	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB2	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB3	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB4	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB5	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB6	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB7	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RB8	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a
-RC1	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC2	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC3	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC4	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC5	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC6	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC7	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC8	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC9	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RC10	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a
-RD1	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD2	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD3	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD4	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD5	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD6	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD7	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RD8	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a
-RE1	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE2	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE3	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE4	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE5	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE6	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE7	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE8	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE9	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE10	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE11	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RE12	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a
-RF1	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF2	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF3	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF4	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF5	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF6	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF7	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF8	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF9	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF10	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF11	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RF12	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a
-RG1	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG2	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG3	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG4	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG5	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG6	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG7	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG8	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG9	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG10	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG11	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RG12	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a
-RH1	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH2	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH3	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH4	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH5	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH6	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH7	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH8	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RH9	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a
-RI1	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI2	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI3	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI4	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI5	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI6	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI7	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI8	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI9	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI10	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI11	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RI12	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a
-RJ1	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ2	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ3	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ4	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ5	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ6	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ7	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ8	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ9	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ10	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ11	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
-RJ12	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+EKG1	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a	n/a
+EKG2	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a	n/a
+RA1	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA2	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA3	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA4	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA5	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA6	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA7	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RA8	SEEG	µV	n/a	n/a	RC11	RA	512	n/a	n/a	n/a
+RB1	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB2	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB3	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB4	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB5	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB6	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB7	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RB8	SEEG	µV	n/a	n/a	RC11	RB	512	n/a	n/a	n/a
+RC1	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC2	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC3	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC4	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC5	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RC6	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC7	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC8	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC9	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RC10	SEEG	µV	n/a	n/a	RC11	RC	512	n/a	n/a	n/a
+RD1	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD2	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD3	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD4	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD5	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD6	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD7	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RD8	SEEG	µV	n/a	n/a	RC11	RD	512	n/a	n/a	n/a
+RE1	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE2	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE3	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE4	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE5	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE6	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE7	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE8	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE9	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE10	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE11	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RE12	SEEG	µV	n/a	n/a	RC11	RE	512	n/a	n/a	n/a
+RF1	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF2	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF3	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF4	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF5	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF6	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF7	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF8	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF9	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RF10	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RF11	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RF12	SEEG	µV	n/a	n/a	RC11	RF	512	n/a	n/a	n/a
+RG1	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG2	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG3	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG4	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG5	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG6	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG7	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG8	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG9	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG10	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG11	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RG12	SEEG	µV	n/a	n/a	RC11	RG	512	n/a	n/a	n/a
+RH1	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH2	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH3	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH4	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH5	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH6	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH7	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH8	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RH9	SEEG	µV	n/a	n/a	RC11	RH	512	n/a	n/a	n/a
+RI1	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI2	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI3	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI4	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI5	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI6	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI7	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI8	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI9	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RI10	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI11	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI12	SEEG	µV	n/a	n/a	RC11	RI	512	n/a	n/a	n/a
+RJ1	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ2	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ3	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ4	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ5	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ6	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ7	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ8	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ9	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ10	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ11	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a
+RJ12	SEEG	µV	n/a	n/a	RC11	RJ	512	n/a	n/a	n/a

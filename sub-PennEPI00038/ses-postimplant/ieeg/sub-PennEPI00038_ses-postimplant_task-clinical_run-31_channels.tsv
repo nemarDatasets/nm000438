@@ -1,119 +1,119 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-C3	EEG	µV	n/a	n/a	RD12	C3	1024	n/a	n/a
-CZ	EEG	µV	n/a	n/a	RD12	CZ	1024	n/a	n/a
-ECG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a
-ECG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a
-F3	EEG	µV	n/a	n/a	RD12	F3	1024	n/a	n/a
-F7	EEG	µV	n/a	n/a	RD12	F7	1024	n/a	n/a
-FZ	EEG	µV	n/a	n/a	RD12	FZ	1024	n/a	n/a
-LA1	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA2	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA3	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA4	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA5	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA6	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA7	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-LA8	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a
-O1	EEG	µV	n/a	n/a	RD12	O1	1024	n/a	n/a
-P3	EEG	µV	n/a	n/a	RD12	P3	1024	n/a	n/a
-PZ	EEG	µV	n/a	n/a	RD12	PZ	1024	n/a	n/a
-RA1	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA2	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA3	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA4	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA5	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA6	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA7	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RA8	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a
-RB1	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB2	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB3	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB4	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB5	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB6	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB7	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RB8	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a
-RC1	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC2	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC3	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC4	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC5	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC6	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC7	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RC8	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a
-RD1	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD2	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD3	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD4	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD5	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD6	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD7	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD8	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD9	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD10	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RD11	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a
-RF1	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF2	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF3	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF4	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF5	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF6	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF7	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF8	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF9	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF10	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RF11	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a
-RG1	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG2	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG3	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG4	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG5	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG6	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG7	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RG8	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a
-RH1	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH2	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH3	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH4	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH5	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH6	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH7	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RH8	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a
-RI1	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI2	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI3	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI4	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI5	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI6	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI7	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RI8	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a
-RJ1	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ2	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ3	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ4	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ5	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ6	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ7	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RJ8	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a
-RK1	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK2	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK3	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK4	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK5	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK6	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK7	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RK8	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a
-RL1	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL2	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL3	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL4	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL5	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL6	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL7	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL8	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL9	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL10	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL11	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-RL12	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a
-T3	EEG	µV	n/a	n/a	RD12	T3	1024	n/a	n/a
-T5	EEG	µV	n/a	n/a	RD12	T5	1024	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+C3	EEG	µV	n/a	n/a	RD12	C3	1024	n/a	n/a	n/a
+CZ	EEG	µV	n/a	n/a	RD12	CZ	1024	n/a	n/a	n/a
+ECG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
+ECG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a	n/a
+F3	EEG	µV	n/a	n/a	RD12	F3	1024	n/a	n/a	n/a
+F7	EEG	µV	n/a	n/a	RD12	F7	1024	n/a	n/a	n/a
+FZ	EEG	µV	n/a	n/a	RD12	FZ	1024	n/a	n/a	n/a
+LA1	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA2	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA3	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA4	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA5	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA6	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA7	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+LA8	SEEG	µV	n/a	n/a	RD12	LA	1024	n/a	n/a	n/a
+O1	EEG	µV	n/a	n/a	RD12	O1	1024	n/a	n/a	n/a
+P3	EEG	µV	n/a	n/a	RD12	P3	1024	n/a	n/a	n/a
+PZ	EEG	µV	n/a	n/a	RD12	PZ	1024	n/a	n/a	n/a
+RA1	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA2	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA3	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA4	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA5	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA6	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA7	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RA8	SEEG	µV	n/a	n/a	RD12	RA	1024	n/a	n/a	n/a
+RB1	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB2	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB3	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB4	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB5	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB6	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB7	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RB8	SEEG	µV	n/a	n/a	RD12	RB	1024	n/a	n/a	n/a
+RC1	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC2	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC3	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC4	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC5	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC6	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC7	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	n/a	n/a
+RC8	SEEG	µV	n/a	n/a	RD12	RC	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RD1	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD2	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD3	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD4	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD5	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD6	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD7	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD8	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD9	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD10	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RD11	SEEG	µV	n/a	n/a	RD12	RD	1024	n/a	n/a	n/a
+RF1	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF2	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF3	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF4	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF5	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF6	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF7	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF8	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF9	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF10	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RF11	SEEG	µV	n/a	n/a	RD12	RF	1024	n/a	n/a	n/a
+RG1	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG2	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG3	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG4	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG5	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG6	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG7	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RG8	SEEG	µV	n/a	n/a	RD12	RG	1024	n/a	n/a	n/a
+RH1	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RH2	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RH3	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RH4	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RH5	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RH6	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RH7	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RH8	SEEG	µV	n/a	n/a	RD12	RH	1024	n/a	n/a	n/a
+RI1	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI2	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI3	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI4	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI5	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI6	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI7	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RI8	SEEG	µV	n/a	n/a	RD12	RI	1024	n/a	n/a	n/a
+RJ1	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ2	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ3	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ4	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ5	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ6	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ7	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RJ8	SEEG	µV	n/a	n/a	RD12	RJ	1024	n/a	n/a	n/a
+RK1	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RK2	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RK3	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RK4	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RK5	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RK6	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RK7	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RK8	SEEG	µV	n/a	n/a	RD12	RK	1024	n/a	n/a	n/a
+RL1	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RL2	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL3	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL4	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL5	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL6	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL7	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL8	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL9	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL10	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL11	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+RL12	SEEG	µV	n/a	n/a	RD12	RL	1024	n/a	n/a	n/a
+T3	EEG	µV	n/a	n/a	RD12	T3	1024	n/a	n/a	n/a
+T5	EEG	µV	n/a	n/a	RD12	T5	1024	n/a	n/a	n/a

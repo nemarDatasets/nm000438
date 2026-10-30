@@ -1,118 +1,118 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-EKG1	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a
-EKG2	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a
-LA01	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a
-LA03	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a
-LA05	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a
-LA07	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a
-LB01	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a
-LB03	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a
-LB05	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a
-LB07	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a
-LC01	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a
-LC03	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a
-LC05	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a
-LC07	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a
-LD01	SEEG	µV	n/a	n/a	LD8	LD	512	n/a	n/a
-LD03	SEEG	µV	n/a	n/a	LD8	LD	512	n/a	n/a
-LD05	SEEG	µV	n/a	n/a	LD8	LD	512	n/a	n/a
-LE01	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a
-LE03	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a
-LE05	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a
-LE07	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a
-LF01	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a
-LF03	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a
-LF05	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a
-LF07	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a
-LG01	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a
-LG03	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a
-LG05	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a
-LG07	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a
-RA01	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA02	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA03	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA04	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA05	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA06	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA07	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RA08	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a
-RB01	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB02	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB03	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB04	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB05	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB06	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB07	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB08	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB09	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB10	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB11	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RB12	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a
-RC01	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC02	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC03	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC04	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC05	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC06	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC07	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC08	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC09	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC10	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC11	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RC12	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a
-RD01	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD02	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD03	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD04	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD05	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD06	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD07	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RD08	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a
-RE01	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE02	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE03	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE04	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE05	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE06	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE07	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RE08	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a
-RF01	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF02	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF03	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF04	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF05	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF06	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF07	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RF08	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a
-RG01	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG02	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG03	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG04	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG05	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG06	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG07	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RG08	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a
-RH01	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH02	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH03	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH04	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH05	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH06	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH07	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RH08	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a
-RI01	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI02	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI03	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI04	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI05	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI06	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI07	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RI08	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a
-RJ01	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ02	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ03	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ04	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ05	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ06	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ07	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
-RJ08	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+EKG1	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a	n/a
+EKG2	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a	n/a
+LA01	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a	n/a
+LA03	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a	n/a
+LA05	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a	n/a
+LA07	SEEG	µV	n/a	n/a	LD8	LA	512	n/a	n/a	n/a
+LB01	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a	n/a
+LB03	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a	n/a
+LB05	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a	n/a
+LB07	SEEG	µV	n/a	n/a	LD8	LB	512	n/a	n/a	n/a
+LC01	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a	n/a
+LC03	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a	n/a
+LC05	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a	n/a
+LC07	SEEG	µV	n/a	n/a	LD8	LC	512	n/a	n/a	n/a
+LD01	SEEG	µV	n/a	n/a	LD8	LD	512	n/a	n/a	n/a
+LD03	SEEG	µV	n/a	n/a	LD8	LD	512	n/a	n/a	n/a
+LD05	SEEG	µV	n/a	n/a	LD8	LD	512	n/a	n/a	n/a
+LE01	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a	n/a
+LE03	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a	n/a
+LE05	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a	n/a
+LE07	SEEG	µV	n/a	n/a	LD8	LE	512	n/a	n/a	n/a
+LF01	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a	n/a
+LF03	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a	n/a
+LF05	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	n/a	n/a
+LF07	SEEG	µV	n/a	n/a	LD8	LF	512	n/a	bad	constant at int32 counts 8388544 or 8388607 in 56.5% of samples
+LG01	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a	n/a
+LG03	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a	n/a
+LG05	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a	n/a
+LG07	SEEG	µV	n/a	n/a	LD8	LG	512	n/a	n/a	n/a
+RA01	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA02	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA03	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA04	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA05	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA06	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA07	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RA08	SEEG	µV	n/a	n/a	LD8	RA	512	n/a	n/a	n/a
+RB01	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB02	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB03	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB04	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB05	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB06	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB07	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB08	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB09	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB10	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB11	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RB12	SEEG	µV	n/a	n/a	LD8	RB	512	n/a	n/a	n/a
+RC01	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC02	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC03	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC04	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC05	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC06	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC07	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC08	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC09	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC10	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC11	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RC12	SEEG	µV	n/a	n/a	LD8	RC	512	n/a	n/a	n/a
+RD01	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD02	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD03	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD04	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD05	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD06	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD07	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RD08	SEEG	µV	n/a	n/a	LD8	RD	512	n/a	n/a	n/a
+RE01	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE02	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE03	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE04	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE05	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE06	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE07	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RE08	SEEG	µV	n/a	n/a	LD8	RE	512	n/a	n/a	n/a
+RF01	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF02	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF03	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF04	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF05	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF06	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF07	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RF08	SEEG	µV	n/a	n/a	LD8	RF	512	n/a	n/a	n/a
+RG01	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG02	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG03	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG04	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG05	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG06	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG07	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RG08	SEEG	µV	n/a	n/a	LD8	RG	512	n/a	n/a	n/a
+RH01	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH02	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH03	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH04	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH05	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH06	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH07	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RH08	SEEG	µV	n/a	n/a	LD8	RH	512	n/a	n/a	n/a
+RI01	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI02	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI03	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI04	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI05	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI06	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI07	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RI08	SEEG	µV	n/a	n/a	LD8	RI	512	n/a	n/a	n/a
+RJ01	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ02	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ03	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ04	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ05	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ06	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ07	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a
+RJ08	SEEG	µV	n/a	n/a	LD8	RJ	512	n/a	n/a	n/a

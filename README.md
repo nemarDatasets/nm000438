@@ -126,7 +126,9 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
   RecordingType continuous per run, and HardwareFilters from the release "Hardware bandwidth filter" min/max.
 - `_channels.tsv`: type, reference and group from the release `_channels.tsv`. The release lists `high_cutoff` 0.01 and
   `low_cutoff` n/a (the high-pass value in the low-pass column); per-channel cut-offs are therefore written n/a and the
-  amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a).
+  amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a); `bad` rows come from
+  the 2026-10-28 QC (Known issues).
+- `_events.tsv` (894 runs) + `task-clinical_events.json`: `artifact` rows from the 2026-10-29 QC (Known issues).
 - `_space-MNI152NLin6Asym_electrodes.tsv` + `_coordsystem.json`: from the release (iEEG-recon, Lucas et al.
   2024, Epilepsia, doi:10.1111/epi.17863), plus two derived columns from the NEMAR enrichment lane (`region_coarse`,
   `atlas_label_aal3_coarse`; see electrodes.json). The release writes the space as "MNI152NLin6ASym", which is not a
@@ -334,3 +336,46 @@ compared with the decoded MEF sample (exact equality).
 
 ## Known issues / changes
 - 2026-10-17 (QC): every PennEPI MEF recording begins with a placeholder block of one all-zero sample, flagged as a discontinuity in the MEF export; the conversion had written it as a 1-sample `run-01`. These `run-01` files and their `scans.tsv` rows were removed. Run numbering is unchanged, so these recordings start at `run-02`. The sample is still in the MEF originals in `sourcedata/`, and later batches skip it at conversion.
+- 2026-10-28 (QC): 7,259 channels in 363 runs (19 subjects) are constant at int32 count 8388544, 8388607 or 8388480
+  (|count| >= 8,388,000) for more than half of the run. A channel held at one value is not physiological, whatever the
+  cause, so these channels are marked `bad` in `channels.tsv`, with the value and the fraction of samples in a new
+  `status_description` column. The values are the MEF samples (see Conversion), so they are in the source. No release or
+  format document states that they are amplifier saturation (documents checked: see the receipt), so they are not
+  described as such. 234 of these runs are shorter than 1 s; in the long runs a few contacts are constant run after run
+  (e.g. sub-PennEPI00138 RP08-RP10 in runs 08-30). A sample counts as constant if it equals the sample before or after
+  it; fractions use every sample of runs up to 51,200 samples and 200 evenly spaced 256-sample windows otherwise (refined
+  to 5,000 windows of 128 samples, or every sample, for channels at 25-75%). In 12 one-sample runs (sub-PennEPI00043
+  run 17; sub-PennEPI00082 runs 182, 184, 321, 367, 405, 455, 525, 689, 758, 838, 948), 99-128 channels have their only
+  sample at |count| >= 8,388,000; one sample cannot show a constant channel, so they are not marked. Method and
+  per-channel values: `code/receipts/2026-10-22_constant-extreme-channels.md`.
+
+| subject | runs affected | bad channels per run | runs |
+|---|---|---|---|
+| sub-PennEPI00006 | 1 of 32 | 71 | 02 |
+| sub-PennEPI00023 | 4 of 21 | 5-25 | 02, 20-22 |
+| sub-PennEPI00024 | 22 of 30 | 1-24 | 02, 11-31 |
+| sub-PennEPI00026 | 15 of 15 | 1-8 | 02-16 |
+| sub-PennEPI00028 | 2 of 20 | 26 | 02-03 |
+| sub-PennEPI00031 | 1 of 38 | 4 | 02 |
+| sub-PennEPI00034 | 1 of 13 | 188 | 04 |
+| sub-PennEPI00035 | 2 of 19 | 9 | 02-03 |
+| sub-PennEPI00038 | 13 of 35 | 4 | 24-36 |
+| sub-PennEPI00039 | 17 of 23 | 7 | 08-24 |
+| sub-PennEPI00043 | 1 of 41 | 2 | 02 |
+| sub-PennEPI00082 | 246 of 959 | 1-129 | 011-014, 022, 025-027, 035-037, 043-073, 077-086, 088, 090, 093-106, 110-115, 117, 119, 121-124, 130, 134, 141, 143-144, 146, 171, 180, 183, 186, 194-195, 204-208, 213, 216, 218, 241-242, 258-259, 274, 276-286, 293-295, 297, 329, 333, 342, 347, 360-363, 380-385, 407-414, 442, 453-454, 456, 468-469, 471-472, 474-478, 507, 524, 530, 545-560, 577, 583, 586, 588-592, 599-600, 602-608, 615, 624-626, 628, 636, 642, 683, 709-711, 715, 728, 730, 736-740, 762-764, 775, 779, 790, 807, 813, 830, 843-844, 846, 856, 858, 860, 864, 874, 886-887, 899, 908, 913, 915, 917-918, 921-924, 939-940, 944-945, 947, 959-960 |
+| sub-PennEPI00096 | 6 of 11 | 2 | 02-07 |
+| sub-PennEPI00107 | 1 of 11 | 1 | 12 |
+| sub-PennEPI00108 | 2 of 23 | 1-127 | 14-15 |
+| sub-PennEPI00131 | 1 of 12 | 110 | 03 |
+| sub-PennEPI00134 | 1 of 24 | 2 | 02 |
+| sub-PennEPI00135 | 2 of 16 | 7-128 | 09, 12 |
+| sub-PennEPI00138 | 25 of 29 | 3-141 | 04-05, 08-30 |
+
+- 2026-10-29 (QC): channels also hold one int32 count with |count| >= 8,388,000 (8388607, 8388544 or 8388480) on
+  consecutive samples in shorter stretches. Every stretch of at least 1 s is an `artifact` row in the run's events.tsv
+  (onset, duration, sample, channel, held value; columns in task-clinical_events.json): 631,968 rows on 22,713 channels
+  in 894 runs of 61 subjects, 5,862.9 channel-hours, of which 525.2 on channels not marked `bad`; the 3,176 stretches of
+  at least 10 s hold 5,462.6 channel-hours. Shorter stretches are not listed. Every sample of every run was read; with
+  all samples, the `bad` channels above are exactly the channels in a stretch for more than half of their run. As for
+  those channels, the held values are the MEF samples and no source states their cause. Per-subject and per-run
+  counts: `code/receipts/2026-10-29_pinned-stretches.md`.
