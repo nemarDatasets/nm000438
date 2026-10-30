@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and Pennsieve Discover/Epilepsy.Science single-subject releases into BIDS. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, and clinical and outcome variables. The current version holds 71 subjects, 2195 runs and about 14,900 hours of iEEG.",
-  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated), split at MEF discontinuities, and written as lossless BrainVision INT_32. Every sample was compared against the decoded MEF data. Release sidecars, electrode files and defaced anatomical MRI were carried over, and all other release files were kept in sourcedata/.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The dataset was migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science single-subject releases. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, and clinical and outcome variables. The current version holds 71 subjects and about 14,900 hours of recordings.",
+  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated), split at MEF discontinuities, and written losslessly as BrainVision INT_32. Every sample was compared against the decoded MEF data. Release sidecars, electrode localisations and defaced anatomical MRI were carried over, and all other release files were placed in sourcedata/.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,9 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Epilepsy",
@@ -40,7 +42,7 @@
       "term": "long-term monitoring"
     },
     {
-      "term": "electrode localization"
+      "term": "electrode localisation"
     },
     {
       "term": "MRI"
@@ -525,5 +527,5 @@
     ".xfm",
     ".yml"
   ],
-  "source_hash": "fdf22889235a4ee0a241df4f5b57cc0ffa74b3cc6fe75fb2a755a64943445bf6"
+  "source_hash": "5bfb24c98ebb883268d8d0e33fbb79e8df654fdd2358b31a1d645ecb5a085686"
 }
