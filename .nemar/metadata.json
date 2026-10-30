@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The dataset was migrated from IEEG.org and Pennsieve Discover releases into BIDS. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI for some subjects, and clinical and outcome variables. The current version holds 71 subjects, 2195 runs, and about 14,900 hours of iEEG.",
-  "methods_description": "Source recordings in MEF 2.1 format were decoded with mef_lib_2_1 with block CRC validation. Runs were split at MEF discontinuities and written as lossless BrainVision INT_32, with every sample verified against the decoded MEF. Release sidecars, electrode localisations and defaced anatomical MRI were carried over, and all other release files were placed in sourcedata/.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science single-subject releases into BIDS. The current version covers 71 subjects, 2195 runs and about 14,900 hours of iEEG. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI for some subjects, and clinical and outcome variables.",
+  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated) and split at MEF discontinuities. They were written as lossless BrainVision INT_32 files, and every sample was checked against the decoded MEF. Release sidecars, electrode localisations (iEEG-recon) and defaced anatomical MRI were carried over. Sampling rates are 256-1024 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,9 +43,6 @@
     },
     {
       "term": "electrode localisation"
-    },
-    {
-      "term": "MRI"
     }
   ],
   "related_identifiers": [
@@ -430,35 +427,35 @@
       "funder_name": "The Burroughs Welcome Fund"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "K99NS138680"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "K23NS121401"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "R01NS116504"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "U24NS134536"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "U24NS063930"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "R61NS125568"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke, NIH",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "DP1NS122038"
     },
     {
@@ -528,5 +525,5 @@
     ".xfm",
     ".yml"
   ],
-  "source_hash": "dfd7863204c9e61b97a4ccf32cfbb663998b44b1f31596d53f0b8deb04d554ce"
+  "source_hash": "08bb9918ea6d89a4e9ac46b90c0cf994eae38c63bfd00cf469c8fae5c434ae19"
 }
