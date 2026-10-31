@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and Pennsieve Discover / Epilepsy.Science single-subject releases into BIDS. The current version covers 71 subjects, 2195 runs and about 14,900 hours of iEEG. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI for some subjects, and clinical and outcome variables.",
-  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated) and split at MEF discontinuities. They were written as lossless BrainVision INT_32 files, and every sample was checked against the decoded MEF. Release sidecars, electrode localisations (iEEG-recon) and defaced anatomical MRI were carried over. Sampling rates are 256-1024 Hz.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It was migrated from IEEG.org and the Pennsieve Discover / Epilepsy.Science single-subject releases. It includes electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, and clinical and outcome variables. This version holds 71 subjects, 2195 runs, and about 14,923 hours of iEEG, converted to BIDS with BrainVision files.",
+  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated), split at MEF discontinuities, and written losslessly as BrainVision INT_32. Every sample was compared against the decoded MEF data. Release sidecars, electrodes and defaced anatomical MRI were carried over. Electrode localisation used iEEG-recon. The conversion used the iEEG-BIDS Migration Tool and a NEMAR conversion script.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,6 +43,9 @@
     },
     {
       "term": "electrode localisation"
+    },
+    {
+      "term": "MRI"
     }
   ],
   "related_identifiers": [
@@ -420,6 +423,11 @@
       "identifier": "10.26275/p0pu-nsxz",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds004100.v1.1.3",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -525,5 +533,5 @@
     ".xfm",
     ".yml"
   ],
-  "source_hash": "08bb9918ea6d89a4e9ac46b90c0cf994eae38c63bfd00cf469c8fae5c434ae19"
+  "source_hash": "ed402ad27915eb323f1fdf6ddf085b972acc6481e9fd0ef2f0605fd940b7b405"
 }
