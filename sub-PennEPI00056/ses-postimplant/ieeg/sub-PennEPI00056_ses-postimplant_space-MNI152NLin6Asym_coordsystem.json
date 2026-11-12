@@ -1,0 +1,7 @@
+{
+  "iEEGCoordinateSystem": "MNI152NLin6Asym",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Transformation of electrodes to MNI152NLin2009cAsym standard space",
+  "iEEGCoordinateProcessingDescription": "derivatives/ieeg_recon/dataset_description.json: PipelineSteps, Name: Module4_MNI152_Transformation",
+  "iEEGCoordinateProcessingReference": "Lucas A, Scheid BH, Pattnaik AR, Gallagher R, Mojena M, Tranquille A, Prager B, Gleichgerrcht E, Gong R, Litt B, Davis KA, Das S, Stein JM, Sinha N. iEEG-recon: A fast and scalable pipeline for accurate reconstruction of intracranial electrodes and implantable devices. Epilepsia. 2024 Mar;65(3):817-829. doi: 10.1111/epi.17863. Epub 2024 Jan 10. PMID: 38148517; PMCID: PMC10948311."
+}
