@@ -1,0 +1,13 @@
+{
+  "onset": {"Description": "Time of the first sample of the stretch", "Units": "s"},
+  "duration": {"Description": "Length of the stretch (samples / SamplingFrequency)", "Units": "s"},
+  "trial_type": {
+    "Description": "Event type",
+    "Levels": {
+      "artifact": "Stretch of at least 1 s in which one channel holds one int32 count with |count| >= 8,388,000 on consecutive samples (a held value is not physiological; no source states its cause). Rule and coverage: code/receipts/2026-10-29_pinned-stretches.md"
+    }
+  },
+  "sample": {"Description": "0-based index of the first sample of the stretch"},
+  "channel": {"Description": "Channel (channels.tsv name) the stretch belongs to"},
+  "int32_value": {"Description": "The held int32 count, as stored in the .eeg (BinaryFormat INT_32, before the header resolution)"}
+}

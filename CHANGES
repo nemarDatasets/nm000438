@@ -1,3 +1,14 @@
+1.0.2 (Oct 2026)
+  - Signal identity with OpenNeuro ds004100 checked for the 6 subjects an external review named: 6 confirmed (00021 = sub-HUP133, 00032 = sub-HUP150, 00041 = sub-HUP163, 00042 = sub-HUP164, 00044 = sub-HUP166, 00061 = sub-HUP188). participants.tsv ds004100_participant filled; electrodes.tsv x/y/z for 489 signal-confirmed contacts copied from ds004100 (fsaverage, mm), coordsystem.json updated; other contacts stay n/a; channel types unchanged. README section 'Overlap with OpenNeuro ds004100'. Data files unchanged.
+
+1.0.1 2026-10-28
+  - channels.tsv: scalp channels Fz/Cz/Fp1/Fp2 typed EEG as in the release channels.tsv (were MISC after a case-sensitive name match) in 9 subjects, 2,123 rows; _ieeg.json counts recounted.
+  - channels.tsv: 7,259 channels in 363 runs that are constant at int32 count 8388480, 8388544 or 8388607 for more than half of
+    the run are marked bad, with a new status_description column (value and fraction of samples); README lists the runs.
+  - events.tsv (new, 894 runs) and task-clinical_events.json: one `artifact` row per stretch of at least 1 s in which a
+    channel holds one int32 count with |count| >= 8,388,000 (631,968 rows); README note.
+    Data files unchanged.
+
 1.0.0 (NEMAR conversion of the PennEPI Pennsieve releases, filled in subject batches)
   - 2026-10-08 batch b00: added sub-PennEPI00051, sub-PennEPI00014
   - 2026-10-08 batch b01: added sub-PennEPI00049

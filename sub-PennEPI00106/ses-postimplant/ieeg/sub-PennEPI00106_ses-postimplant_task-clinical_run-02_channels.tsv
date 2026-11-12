@@ -1,13 +1,13 @@
 name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
 C3	EEG	µV	n/a	n/a	RQ11	C3	1024	n/a	n/a
 C4	EEG	µV	n/a	n/a	RQ11	C4	1024	n/a	n/a
-Cz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
+Cz	EEG	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
 EKG1	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a
 EKG2	ECG	µV	n/a	n/a	unknown	n/a	1024	n/a	n/a
 F3	EEG	µV	n/a	n/a	RQ11	F3	1024	n/a	n/a
 F7	EEG	µV	n/a	n/a	RQ11	F7	1024	n/a	n/a
-Fp1	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
-Fz	MISC	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
+Fp1	EEG	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
+Fz	EEG	µV	n/a	n/a	n/a	n/a	1024	n/a	n/a
 LOC	EOG	µV	n/a	n/a	RQ11	LOC	1024	n/a	n/a
 O1	EEG	µV	n/a	n/a	RQ11	O1	1024	n/a	n/a
 P3	EEG	µV	n/a	n/a	RQ11	P3	1024	n/a	n/a

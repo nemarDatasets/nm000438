@@ -1,0 +1,5 @@
+onset	duration	trial_type	sample	channel	int32_value
+0.390625	1.591797	artifact	400	ROC	8388544
+15.261719	1.029297	artifact	15628	ROC	8388544
+16.472656	1.434570	artifact	16868	ROC	8388544
+17.922852	3.683594	artifact	18353	ROC	8388544

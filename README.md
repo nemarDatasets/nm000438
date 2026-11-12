@@ -101,8 +101,65 @@ ds004100 ("HUP iEEG Epilepsy Dataset", Bernabei et al.) holds short ictal and in
 patients. PennEPI holds the full continuous monitoring of IEEG.org recordings plus imaging. The releases state their
 IEEG.org name only for PennEPI00049 ("Previously published on ieeg.org as HUP173_phaseII"); sub-HUP173 is in ds004100,
 so sub-PennEPI00049 is the same patient (participants.tsv `ieeg_org_id`, `ds004100_participant`). The other releases do
-not state their IEEG.org id, so further overlap with ds004100 cannot be established from the public files; it is
-possible. Decision recorded by the depositor (2026-10-08): upload as new content with the overlap documented.
+not state their IEEG.org id; further overlap was checked from the signal (below). Decision recorded by
+the depositor (Oct 2026): upload as new content with the overlap documented.
+
+**Signal identity check (Oct 2026).** An external review reported that sub-PennEPI00021, 00032, 00041, 00042, 00044 and
+00061 are ds004100 participants. We checked it from the signal. Each subject's candidate is the ds004100 participant
+whose channel names match best (Jaccard 0.95 to 0.99; the next best is at most 0.84). We then read the PennEPI recording
+from this dataset's storage in 10 s windows every 280 s and correlated each window with the candidate's ds004100 EDF clips
+(OpenNeuro ds004100 v1.1.3, doi:10.18112/openneuro.ds004100.v1.1.3, CC0). The run holding a match was then read in full, and
+its checksum was verified against the annex key. The rules were set before the check:
+- **Same recording.** A clip lies inside the PennEPI recording when the normalised cross-correlation (NCC) peak is >= 0.9
+  over >= 10 s.
+- **Confirmed contact**, judged over the whole overlap at 4 to 30 Hz:
+  - its correlation with the ds004100 channel of the same name is >= 0.8;
+  - that channel is its best match;
+  - the margin over the second-best match is >= 0.05.
+- **Rejected lead.** If any contact on a lead is contradicted, every contact on that lead is rejected.
+
+Identity is confirmed when at least one clip lies inside the recording and confirmed contacts outnumber contradicted ones.
+Result:
+  - sub-PennEPI00021 = ds004100 sub-HUP133: 1 clip(s) aligned (NCC 1.000), 78 of 78 compared channels correlate >= 0.8 with the channel of the same name; 59 of 78 contacts filled
+  - sub-PennEPI00032 = ds004100 sub-HUP150: 3 clip(s) aligned (NCC 1.000), 94 of 94 compared channels correlate >= 0.8 with the channel of the same name; 58 of 94 contacts filled
+  - sub-PennEPI00041 = ds004100 sub-HUP163: 1 clip(s) aligned (NCC 1.000), 143 of 143 compared channels correlate >= 0.8 with the channel of the same name; 79 of 162 contacts filled
+  - sub-PennEPI00042 = ds004100 sub-HUP164: 1 clip(s) aligned (NCC 1.000), 175 of 175 compared channels correlate >= 0.8 with the channel of the same name; 94 of 178 contacts filled
+  - sub-PennEPI00044 = ds004100 sub-HUP166: 1 clip(s) aligned (NCC 1.000), 166 of 166 compared channels correlate >= 0.8 with the channel of the same name; 113 of 170 contacts filled
+  - sub-PennEPI00061 = ds004100 sub-HUP188: 3 clip(s) aligned (NCC 1.000), 172 of 172 compared channels correlate >= 0.8 with the channel of the same name; 86 of 166 contacts filled
+
+The clips are exact copies of stretches of these recordings: the NCC is 1.000 at the predicted lag, no contact was
+contradicted, and every compared channel has the same signal under the same name. As a control, the clips of the
+participant with the second-best name match never reached 0.9 against any window (highest 0.84). Most remaining contacts sit inside a
+lead, where the neighbouring contact correlates within 0.05 of the contact itself, so the margin rule does not confirm
+them; their positions stay n/a. The ds004100 participant id is in participants.tsv `ds004100_participant`. These
+6 subjects are the same patients in both datasets (count them once). Positions were copied for 489 of their
+848 contacts from ds004100's space-fsaverage electrodes.tsv into electrodes.tsv; coordsystem.json gives the space
+fsaverage with units mm. ds004100's coordsystem says units 'm', but its values and its own description
+(256x256x256 mm^3 volume) are in mm. Channel types were not changed: ds004100 types every channel of a file the same
+way, so its types do not describe single contacts. Code and per-clip numbers: code/jfb1030_nm000438_ds004100_identity.py,
+code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identity.json.
+
+## Notes from an external review (Oct 2026)
+
+- **Short runs.** 798 of the 2,194 runs are shorter than 1 s (750 of them in sub-PennEPI00082). They are the MEF
+  segments between discontinuities flagged in the MEF block headers (see Data: one run per continuous MEF segment) and are
+  kept so that every MEF sample is in the BIDS tree; `scans.tsv` gives each run's offset. Skip them if you need
+  continuous signal.
+- **No seizure annotations.** The Pennsieve releases contain no event, annotation or seizure-time files, so this dataset
+  has no seizure annotations (task `clinical`: long-term clinical monitoring). Seizure-onset information is limited to the
+  release `participants.tsv` columns (e.g. `ieeg_isFocal`).
+- **Scalp channel types.** In 9 subjects (sub-PennEPI00082, 00087, 00088, 00090, 00091, 00095, 00096, 00102, 00106)
+  the scalp channels `Fz` and `Cz` (and `Fp1` or `Fp2` in 00091, 00095, 00106) were typed `MISC`, although the release `channels.tsv` types them `EEG`:
+  the release writes the names in capitals (`FZ`, `CZ`, `FP1`, `FP2`), the MEF channel names are mixed case, and the
+  conversion matched names case-sensitively and fell back to `MISC`. In sub-PennEPI00086 the release types `ROC` (right
+  outer canthus) `EEG` where every other release types it `EOG`; sub-PennEPI00004's release types `FP1`/`FP2` `ECOG`; both
+  are the releases' own types and are kept. Corrected Oct 2026: the case-mismatched names now carry the release type `EEG`
+  (2,123 channels.tsv rows in the 9 subjects, `_ieeg.json` channel counts recounted; script
+  code/jfb1030_nm000438_scalp_types.py).
+- **Positions.** 14 of the 71 participants have no electrode localisation in their release. An external review reported
+  that 6 of them (sub-PennEPI00021, 00032, 00041, 00042, 00044, 00061) are ds004100 participants. Checked from the signal
+  (Oct 2026): 6 of the 6 are confirmed. 489 contacts now have fsaverage positions from ds004100 (see 'Overlap
+  with OpenNeuro ds004100'); the other contacts, and the other 8 participants, stay n/a.
 
 ## Data
 - `sub-*/ses-postimplant/ieeg/*_task-clinical_run-NN_ieeg.vhdr/.eeg/.vmrk`: BrainVision INT_32, the MEF integer samples
@@ -116,7 +173,9 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
   RecordingType continuous per run, and HardwareFilters from the release "Hardware bandwidth filter" min/max.
 - `_channels.tsv`: type, reference and group from the release `_channels.tsv`. The release lists `high_cutoff` 0.01 and
   `low_cutoff` n/a (the high-pass value in the low-pass column); per-channel cut-offs are therefore written n/a and the
-  amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a).
+  amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a); `bad` rows come from
+  the 2026-10-28 QC (Known issues).
+- `_events.tsv` (894 runs) + `task-clinical_events.json`: `artifact` rows from the 2026-10-29 QC (Known issues).
 - `_space-MNI152NLin6Asym_electrodes.tsv` + `_coordsystem.json`: from the release (iEEG-recon, Lucas et al.
   2024, Epilepsia, doi:10.1111/epi.17863), plus two derived columns from the NEMAR enrichment lane (`region_coarse`,
   `atlas_label_aal3_coarse`; see electrodes.json). The release writes the space as "MNI152NLin6ASym", which is not a
@@ -161,7 +220,7 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 - sub-PennEPI00019: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00020: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00020: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
-- sub-PennEPI00021: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 78 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00021: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 78 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 59 contacts filled from ds004100 sub-HUP133 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
 - sub-PennEPI00023: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00023: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00024: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
@@ -178,7 +237,7 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 - sub-PennEPI00030: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00031: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00031: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
-- sub-PennEPI00032: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 94 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00032: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 94 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 58 contacts filled from ds004100 sub-HUP150 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
 - sub-PennEPI00033: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00033: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00034: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
@@ -195,11 +254,11 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 - sub-PennEPI00039: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00040: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00040: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
-- sub-PennEPI00041: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 162 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
-- sub-PennEPI00042: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 178 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00041: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 162 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 79 contacts filled from ds004100 sub-HUP163 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
+- sub-PennEPI00042: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 178 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 94 contacts filled from ds004100 sub-HUP164 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
 - sub-PennEPI00043: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00043: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
-- sub-PennEPI00044: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 170 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00044: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 170 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 113 contacts filled from ds004100 sub-HUP166 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
 - sub-PennEPI00045: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00045: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00046: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
@@ -225,7 +284,7 @@ possible. Decision recorded by the depositor (2026-10-08): upload as new content
 - sub-PennEPI00056: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00057: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00057: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
-- sub-PennEPI00061: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 166 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00061: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 166 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 86 contacts filled from ds004100 sub-HUP188 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
 - sub-PennEPI00082: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00082: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00082: sub-PennEPI00082_ses-postimplant_task-clinical: 2 MEF channel(s) not in the release channels.tsv: ['Cz', 'Fz']
@@ -344,3 +403,46 @@ compared with the decoded MEF sample (exact equality).
 
 ## Known issues / changes
 - 2026-10-17 (QC): every PennEPI MEF recording begins with a placeholder block of one all-zero sample, flagged as a discontinuity in the MEF export; the conversion had written it as a 1-sample `run-01`. These `run-01` files and their `scans.tsv` rows were removed. Run numbering is unchanged, so these recordings start at `run-02`. The sample is still in the MEF originals in `sourcedata/`, and later batches skip it at conversion.
+- 2026-10-28 (QC): 7,259 channels in 363 runs (19 subjects) are constant at int32 count 8388544, 8388607 or 8388480
+  (|count| >= 8,388,000) for more than half of the run. A channel held at one value is not physiological, whatever the
+  cause, so these channels are marked `bad` in `channels.tsv`, with the value and the fraction of samples in a new
+  `status_description` column. The values are the MEF samples (see Conversion), so they are in the source. No release or
+  format document states that they are amplifier saturation (documents checked: see the receipt), so they are not
+  described as such. 234 of these runs are shorter than 1 s; in the long runs a few contacts are constant run after run
+  (e.g. sub-PennEPI00138 RP08-RP10 in runs 08-30). A sample counts as constant if it equals the sample before or after
+  it; fractions use every sample of runs up to 51,200 samples and 200 evenly spaced 256-sample windows otherwise (refined
+  to 5,000 windows of 128 samples, or every sample, for channels at 25-75%). In 12 one-sample runs (sub-PennEPI00043
+  run 17; sub-PennEPI00082 runs 182, 184, 321, 367, 405, 455, 525, 689, 758, 838, 948), 99-128 channels have their only
+  sample at |count| >= 8,388,000; one sample cannot show a constant channel, so they are not marked. Method and
+  per-channel values: `code/receipts/2026-10-22_constant-extreme-channels.md`.
+
+| subject | runs affected | bad channels per run | runs |
+|---|---|---|---|
+| sub-PennEPI00006 | 1 of 32 | 71 | 02 |
+| sub-PennEPI00023 | 4 of 21 | 5-25 | 02, 20-22 |
+| sub-PennEPI00024 | 22 of 30 | 1-24 | 02, 11-31 |
+| sub-PennEPI00026 | 15 of 15 | 1-8 | 02-16 |
+| sub-PennEPI00028 | 2 of 20 | 26 | 02-03 |
+| sub-PennEPI00031 | 1 of 38 | 4 | 02 |
+| sub-PennEPI00034 | 1 of 13 | 188 | 04 |
+| sub-PennEPI00035 | 2 of 19 | 9 | 02-03 |
+| sub-PennEPI00038 | 13 of 35 | 4 | 24-36 |
+| sub-PennEPI00039 | 17 of 23 | 7 | 08-24 |
+| sub-PennEPI00043 | 1 of 41 | 2 | 02 |
+| sub-PennEPI00082 | 246 of 959 | 1-129 | 011-014, 022, 025-027, 035-037, 043-073, 077-086, 088, 090, 093-106, 110-115, 117, 119, 121-124, 130, 134, 141, 143-144, 146, 171, 180, 183, 186, 194-195, 204-208, 213, 216, 218, 241-242, 258-259, 274, 276-286, 293-295, 297, 329, 333, 342, 347, 360-363, 380-385, 407-414, 442, 453-454, 456, 468-469, 471-472, 474-478, 507, 524, 530, 545-560, 577, 583, 586, 588-592, 599-600, 602-608, 615, 624-626, 628, 636, 642, 683, 709-711, 715, 728, 730, 736-740, 762-764, 775, 779, 790, 807, 813, 830, 843-844, 846, 856, 858, 860, 864, 874, 886-887, 899, 908, 913, 915, 917-918, 921-924, 939-940, 944-945, 947, 959-960 |
+| sub-PennEPI00096 | 6 of 11 | 2 | 02-07 |
+| sub-PennEPI00107 | 1 of 11 | 1 | 12 |
+| sub-PennEPI00108 | 2 of 23 | 1-127 | 14-15 |
+| sub-PennEPI00131 | 1 of 12 | 110 | 03 |
+| sub-PennEPI00134 | 1 of 24 | 2 | 02 |
+| sub-PennEPI00135 | 2 of 16 | 7-128 | 09, 12 |
+| sub-PennEPI00138 | 25 of 29 | 3-141 | 04-05, 08-30 |
+
+- 2026-10-29 (QC): channels also hold one int32 count with |count| >= 8,388,000 (8388607, 8388544 or 8388480) on
+  consecutive samples in shorter stretches. Every stretch of at least 1 s is an `artifact` row in the run's events.tsv
+  (onset, duration, sample, channel, held value; columns in task-clinical_events.json): 631,968 rows on 22,713 channels
+  in 894 runs of 61 subjects, 5,862.9 channel-hours, of which 525.2 on channels not marked `bad`; the 3,176 stretches of
+  at least 10 s hold 5,462.6 channel-hours. Shorter stretches are not listed. Every sample of every run was read; with
+  all samples, the `bad` channels above are exactly the channels in a stretch for more than half of their run. As for
+  those channels, the held values are the MEF samples and no source states their cause. Per-subject and per-run
+  counts: `code/receipts/2026-10-29_pinned-stretches.md`.
