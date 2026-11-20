@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data include per-contact electrode localisation (MNI152 coordinates and FreeSurfer labels), defaced pre-implant MRI, and clinical and outcome variables. It is a BIDS conversion of single-subject releases originally published on IEEG.org and republished on Pennsieve Discover / Epilepsy.Science.",
-  "methods_description": "Source recordings in MEF 2.1 format were decoded with mef_lib_2_1 (block CRCs validated), split into runs at MEF discontinuities, and written as lossless BrainVision INT_32 files. Every sample was compared against the decoded MEF data. Electrode localisation was performed with iEEG-recon, and release sidecars, electrodes and defaced anatomical MRI were carried over.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The dataset combines 103 single-subject releases, originally published on IEEG.org and Pennsieve Discover / Epilepsy.Science. It includes per-contact electrode localisation (MNI152 coordinates and FreeSurfer labels), defaced pre-implant MRI for some subjects, and clinical and outcome variables.",
+  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1, with block CRCs validated and runs split at MEF discontinuities. They were written losslessly as BrainVision INT_32 and every sample was checked against the decoded MEF data. Electrodes were localised with iEEG-recon, and release sidecars, electrodes and defaced anatomical MRI were carried over from the Pennsieve releases.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,9 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Epilepsy",
@@ -37,13 +39,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "drug-resistant epilepsy"
-    },
-    {
-      "term": "electrode localization"
-    },
-    {
       "term": "long-term monitoring"
+    },
+    {
+      "term": "electrode localisation"
+    },
+    {
+      "term": "MRI"
     }
   ],
   "related_identifiers": [
@@ -521,6 +523,71 @@
       "identifier": "10.26275/gim2-ujin",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/lyxm-tkel",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/shqe-6osg",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/wwfb-lxxk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/swqm-wema",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/tjzd-8otg",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ygs7-ob9z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/r0iz-klaz",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/apyx-xccs",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/zx21-idgn",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/gndx-fsuh",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/wgbs-crov",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/izbo-syxe",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/y8rq-pfiw",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -528,35 +595,35 @@
       "funder_name": "The Burroughs Welcome Fund"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "K99NS138680"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "K23NS121401"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "R01NS116504"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "U24NS134536"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "U24NS063930"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "R61NS125568"
     },
     {
-      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke, National Institutes of Health",
       "award_number": "DP1NS122038"
     },
     {
@@ -569,7 +636,7 @@
     "ieeg"
   ],
   "sizes": [
-    "44.90 TB (45350 files)"
+    "51.15 TB (52494 files)"
   ],
   "formats": [
     ".H",
@@ -622,5 +689,5 @@
     ".xfm",
     ".yml"
   ],
-  "source_hash": "0b0a78ca608ea8852df6a6174b112cafcd111f2677559cbcaee0380bc7efdee1"
+  "source_hash": "7186bdeef9361718dedb39afcb255bb8dcef2aa4c24543933d135afab871eda1"
 }
