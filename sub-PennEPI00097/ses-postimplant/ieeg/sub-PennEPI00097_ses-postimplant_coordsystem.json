@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No electrode coordinates or localisation are published in the source release (Pennsieve 646 v1); electrodes.tsv lists the iEEG contacts of the MEF channel list with x/y/z and size n/a."
+}
