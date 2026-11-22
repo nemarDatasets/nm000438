@@ -1,115 +1,115 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-C3	EEG	µV	n/a	n/a	LM10	C3	1024	n/a	n/a
-C4	EEG	µV	n/a	n/a	LM10	C4	1024	n/a	n/a
-CZ	EEG	µV	n/a	n/a	LM10	CZ	1024	n/a	n/a
-ECG1	ECG	µV	n/a	n/a	LM10	n/a	1024	n/a	n/a
-ECG2	ECG	µV	n/a	n/a	LM10	n/a	1024	n/a	n/a
-FZ	EEG	µV	n/a	n/a	LM10	FZ	1024	n/a	n/a
-LA01	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA02	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA03	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA04	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA05	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA06	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA07	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA08	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA09	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA11	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LA12	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a
-LB01	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB02	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB03	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB04	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB05	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB06	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB07	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB08	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB09	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB10	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB11	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LB12	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a
-LC01	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC02	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC03	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC04	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC05	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC06	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC07	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC08	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC09	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC10	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC11	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LC12	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a
-LF01	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF02	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF03	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF04	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF05	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF06	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF07	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF08	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF09	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF10	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF11	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LF12	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a
-LL01	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL02	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL03	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL04	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL05	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL06	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL07	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL08	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL09	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL10	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL11	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LL12	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a
-LM01	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM02	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM03	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM04	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM05	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM06	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM07	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM08	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM09	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM11	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LM12	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a
-LN01	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN02	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN03	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN04	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN05	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN06	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN07	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN08	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN09	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN10	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN11	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LN12	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a
-LO01	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO02	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO03	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO04	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO05	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO06	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO07	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO08	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO09	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO10	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO11	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LO12	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a
-LOC	EOG	µV	n/a	n/a	LM10	LOC	1024	n/a	n/a
-LU01	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU02	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU03	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU04	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU05	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU06	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU07	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU08	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU09	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU10	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU11	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-LU12	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a
-ROC	EOG	µV	n/a	n/a	LM10	ROC	1024	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+C3	EEG	µV	n/a	n/a	LM10	C3	1024	n/a	bad	constant at int32 count 8388544 in 53.7% of samples
+C4	EEG	µV	n/a	n/a	LM10	C4	1024	n/a	n/a	n/a
+CZ	EEG	µV	n/a	n/a	LM10	CZ	1024	n/a	n/a	n/a
+ECG1	ECG	µV	n/a	n/a	LM10	n/a	1024	n/a	n/a	n/a
+ECG2	ECG	µV	n/a	n/a	LM10	n/a	1024	n/a	n/a	n/a
+FZ	EEG	µV	n/a	n/a	LM10	FZ	1024	n/a	n/a	n/a
+LA01	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA02	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA03	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA04	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA05	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA06	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA07	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA08	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA09	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA11	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LA12	SEEG	µV	n/a	n/a	LM10	LA	1024	n/a	n/a	n/a
+LB01	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB02	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB03	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB04	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB05	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB06	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB07	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB08	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB09	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB10	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB11	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LB12	SEEG	µV	n/a	n/a	LM10	LB	1024	n/a	n/a	n/a
+LC01	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC02	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC03	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC04	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC05	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC06	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC07	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC08	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC09	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC10	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC11	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LC12	SEEG	µV	n/a	n/a	LM10	LC	1024	n/a	n/a	n/a
+LF01	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF02	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF03	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF04	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF05	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF06	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF07	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF08	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF09	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF10	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF11	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LF12	SEEG	µV	n/a	n/a	LM10	LF	1024	n/a	n/a	n/a
+LL01	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL02	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL03	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL04	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL05	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL06	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL07	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL08	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL09	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL10	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL11	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LL12	SEEG	µV	n/a	n/a	LM10	LL	1024	n/a	n/a	n/a
+LM01	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM02	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM03	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM04	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM05	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM06	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM07	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM08	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM09	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM11	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LM12	SEEG	µV	n/a	n/a	LM10	LM	1024	n/a	n/a	n/a
+LN01	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN02	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN03	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN04	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN05	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN06	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN07	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN08	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN09	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN10	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN11	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LN12	SEEG	µV	n/a	n/a	LM10	LN	1024	n/a	n/a	n/a
+LO01	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO02	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO03	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO04	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO05	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO06	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO07	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO08	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO09	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO10	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO11	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LO12	SEEG	µV	n/a	n/a	LM10	LO	1024	n/a	n/a	n/a
+LOC	EOG	µV	n/a	n/a	LM10	LOC	1024	n/a	n/a	n/a
+LU01	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU02	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU03	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU04	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU05	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU06	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU07	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU08	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU09	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU10	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU11	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+LU12	SEEG	µV	n/a	n/a	LM10	LU	1024	n/a	n/a	n/a
+ROC	EOG	µV	n/a	n/a	LM10	ROC	1024	n/a	n/a	n/a

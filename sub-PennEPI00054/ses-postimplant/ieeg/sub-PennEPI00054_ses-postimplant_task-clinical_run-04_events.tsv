@@ -1,0 +1,3 @@
+onset	duration	trial_type	sample	channel	int32_value
+59773.289062	3.021484	artifact	30603924	LC07	8388544
+59778.652344	4.861328	artifact	30606670	LC07	8388544

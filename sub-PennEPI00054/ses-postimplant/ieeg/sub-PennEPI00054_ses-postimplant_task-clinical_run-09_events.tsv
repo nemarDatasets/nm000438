@@ -1,0 +1,3 @@
+onset	duration	trial_type	sample	channel	int32_value
+54559.330078	3.080078	artifact	27934377	EKG1	8388544
+54590.757812	2.777344	artifact	27950468	EKG1	8388544
