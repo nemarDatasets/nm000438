@@ -1,164 +1,164 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-EKG1	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a
-EKG2	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	n/a
-LA01	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA02	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA03	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA04	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA05	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA06	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA07	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA08	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA09	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA10	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA11	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LA12	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a
-LB01	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB02	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB03	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB04	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB05	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB06	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB07	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB08	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB09	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB10	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB11	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LB12	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a
-LC01	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC02	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC03	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC04	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC05	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC06	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC07	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC08	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC09	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC10	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC11	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LC12	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a
-LD01	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD02	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD03	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD04	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD05	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD06	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD07	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD08	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD09	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD10	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD11	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LD12	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a
-LE01	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE02	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE03	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE04	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE05	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE06	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE07	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE08	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE09	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE10	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE11	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LE12	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a
-LF01	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF02	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF03	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF04	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF05	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF06	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF07	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LF08	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a
-LG01	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG02	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG03	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG04	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG05	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG06	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG07	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG08	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG09	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG10	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG11	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LG12	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a
-LH01	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH02	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH03	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH04	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH05	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH06	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH07	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LH08	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a
-LI01	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI02	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI03	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI04	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI05	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI06	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI07	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-LI08	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a
-RA01	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA02	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA03	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA04	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA05	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA06	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA07	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA08	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA09	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA10	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RA11	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a
-RB01	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB02	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB03	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB04	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB05	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB06	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB07	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB08	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB09	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB10	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB11	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RB12	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a
-RD01	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD02	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD03	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD04	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD05	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD06	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD07	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD08	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD09	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD10	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD11	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RD12	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a
-RE01	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE02	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE03	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE04	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE05	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE06	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE07	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE08	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE09	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE10	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RE11	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a
-RG01	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG02	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG03	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG04	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG05	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG06	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG07	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG08	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG09	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG10	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG11	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RG12	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a
-RI01	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
-RI02	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
-RI03	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
-RI04	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
-RI06	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
-RI07	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
-RI08	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+EKG1	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+EKG2	ECG	µV	n/a	n/a	unknown	n/a	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+LA01	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA02	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA03	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA04	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA05	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA06	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA07	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA08	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA09	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA10	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA11	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LA12	SEEG	µV	n/a	n/a	RA12	LA	512	n/a	n/a	n/a
+LB01	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB02	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB03	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB04	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB05	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB06	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB07	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB08	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB09	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB10	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB11	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LB12	SEEG	µV	n/a	n/a	RA12	LB	512	n/a	n/a	n/a
+LC01	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC02	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC03	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC04	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC05	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC06	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC07	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC08	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC09	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC10	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC11	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LC12	SEEG	µV	n/a	n/a	RA12	LC	512	n/a	n/a	n/a
+LD01	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD02	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD03	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD04	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD05	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD06	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD07	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD08	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD09	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD10	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD11	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LD12	SEEG	µV	n/a	n/a	RA12	LD	512	n/a	n/a	n/a
+LE01	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE02	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE03	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE04	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE05	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE06	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE07	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE08	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE09	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE10	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE11	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LE12	SEEG	µV	n/a	n/a	RA12	LE	512	n/a	n/a	n/a
+LF01	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF02	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF03	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF04	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF05	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF06	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF07	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LF08	SEEG	µV	n/a	n/a	RA12	LF	512	n/a	n/a	n/a
+LG01	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG02	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG03	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG04	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG05	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG06	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG07	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG08	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG09	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG10	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG11	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LG12	SEEG	µV	n/a	n/a	RA12	LG	512	n/a	n/a	n/a
+LH01	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH02	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH03	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH04	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH05	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH06	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH07	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LH08	SEEG	µV	n/a	n/a	RA12	LH	512	n/a	n/a	n/a
+LI01	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI02	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI03	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI04	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI05	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI06	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI07	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+LI08	SEEG	µV	n/a	n/a	RA12	LI	512	n/a	n/a	n/a
+RA01	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA02	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA03	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA04	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA05	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA06	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA07	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA08	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA09	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA10	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RA11	SEEG	µV	n/a	n/a	RA12	RA	512	n/a	n/a	n/a
+RB01	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB02	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB03	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB04	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB05	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB06	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB07	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB08	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB09	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB10	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB11	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RB12	SEEG	µV	n/a	n/a	RA12	RB	512	n/a	n/a	n/a
+RD01	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD02	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD03	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD04	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD05	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD06	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD07	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD08	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD09	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD10	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD11	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RD12	SEEG	µV	n/a	n/a	RA12	RD	512	n/a	n/a	n/a
+RE01	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE02	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE03	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE04	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE05	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE06	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE07	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE08	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE09	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE10	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RE11	SEEG	µV	n/a	n/a	RA12	RE	512	n/a	n/a	n/a
+RG01	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a	n/a
+RG02	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	n/a	n/a
+RG03	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG04	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG05	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG06	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG07	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG08	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG09	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG10	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG11	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RG12	SEEG	µV	n/a	n/a	RA12	RG	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI01	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI02	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI03	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI04	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI06	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI07	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples
+RI08	SEEG	µV	n/a	n/a	RA12	RI	512	n/a	bad	constant at int32 count 8388607 in 100.0% of samples

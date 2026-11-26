@@ -196,8 +196,9 @@ code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identit
 - `_channels.tsv`: type, reference and group from the release `_channels.tsv`. The release lists `high_cutoff` 0.01 and
   `low_cutoff` n/a (the high-pass value in the low-pass column); per-channel cut-offs are therefore written n/a and the
   amplifier band is in `_ieeg.json` HardwareFilters. Status is not stated in the source (n/a); `bad` rows come from
-  the 2026-10-28 QC (Known issues).
-- `_events.tsv` (894 runs) + `task-clinical_events.json`: `artifact` rows from the 2026-10-29 QC (Known issues).
+  the 2026-10-28 and 2026-11-22 QC (Known issues).
+- `_events.tsv` (1,365 runs) + `task-clinical_events.json`: `artifact` rows from the 2026-10-29 and 2026-11-22 QC
+  (Known issues).
 - `_space-MNI152NLin6Asym_electrodes.tsv` + `_coordsystem.json`: from the release (iEEG-recon, Lucas et al.
   2024, Epilepsia, doi:10.1111/epi.17863), plus two derived columns from the NEMAR enrichment lane (`region_coarse`,
   `atlas_label_aal3_coarse`; see electrodes.json). The release writes the space as "MNI152NLin6ASym", which is not a
@@ -517,3 +518,27 @@ compared with the decoded MEF sample (exact equality).
   all samples, the `bad` channels above are exactly the channels in a stretch for more than half of their run. As for
   those channels, the held values are the MEF samples and no source states their cause. Per-subject and per-run
   counts: `code/receipts/2026-10-29_pinned-stretches.md`.
+- 2026-11-22 (QC): the 32 subjects of batches b09-b12 were converted without the two QC steps above; both are now
+  applied with the same rules, from one read of every int32 sample of their 585 runs. 1,907 channels in 33 runs of
+  14 subjects are in a held stretch for more than half of their run and are `bad`, with the value(s) and fraction in
+  `status_description` (14 of these runs are shorter than 1 s). 191,445 stretches of at least 1 s on 13,782 channels
+  in 471 runs of the 32 subjects are `artifact` rows in events.tsv: 624.1 channel-hours, of which 155.1 on channels
+  not `bad`; the 1,072 stretches of at least 10 s hold 499.6 channel-hours. Method and per-subject counts:
+  `code/receipts/2026-11-22_held-stretches-b09-b12.md`.
+
+| subject | runs affected | bad channels per run | runs |
+|---|---|---|---|
+| sub-PennEPI00047 | 1 of 40 | 19 | 02 |
+| sub-PennEPI00050 | 1 of 28 | 24 | 02 |
+| sub-PennEPI00053 | 1 of 17 | 1 | 17 |
+| sub-PennEPI00055 | 6 of 23 | 31-95 | 19-24 |
+| sub-PennEPI00059 | 1 of 17 | 12 | 03 |
+| sub-PennEPI00065 | 5 of 18 | 10 | 02-06 |
+| sub-PennEPI00069 | 2 of 12 | 9 | 02-03 |
+| sub-PennEPI00070 | 1 of 17 | 28 | 02 |
+| sub-PennEPI00071 | 1 of 28 | 9 | 02 |
+| sub-PennEPI00075 | 4 of 23 | 62-120 | 06-09 |
+| sub-PennEPI00077 | 2 of 16 | 7-8 | 08-09 |
+| sub-PennEPI00080 | 5 of 19 | 96-238 | 03, 07-08, 11-12 |
+| sub-PennEPI00084 | 2 of 14 | 1-2 | 07, 09 |
+| sub-PennEPI00097 | 1 of 14 | 126 | 07 |

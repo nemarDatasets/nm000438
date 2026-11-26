@@ -1,123 +1,123 @@
-name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status
-C03	EEG	µV	n/a	n/a	LB8	C03	1024	n/a	n/a
-C04	EEG	µV	n/a	n/a	LB8	C04	1024	n/a	n/a
-CZ	EEG	µV	n/a	n/a	LB8	CZ	1024	n/a	n/a
-ECG1	ECG	µV	n/a	n/a	uknown	n/a	1024	n/a	n/a
-ECG2	ECG	µV	n/a	n/a	uknown	n/a	1024	n/a	n/a
-FZ	EEG	µV	n/a	n/a	LB8	FZ	1024	n/a	n/a
-LA01	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA02	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA03	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA04	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA05	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA06	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA07	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA09	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA10	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA11	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LA12	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	n/a
-LB01	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB02	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB03	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB04	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB05	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB06	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB07	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB09	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB10	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB11	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LB12	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	n/a
-LC01	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC02	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC03	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC04	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC05	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC06	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC07	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC08	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC09	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC10	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC11	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LC12	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	n/a
-LD01	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD02	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD03	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD04	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD05	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD06	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD07	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD08	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD09	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD10	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD11	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LD12	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	n/a
-LE01	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE02	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE03	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE04	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE05	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE06	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE07	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE08	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE09	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE10	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE11	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LE12	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	n/a
-LF01	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF02	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF03	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF04	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF05	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF06	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF07	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF08	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF09	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF10	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF11	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LF12	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	n/a
-LG01	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG02	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG03	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG04	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG05	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG06	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG07	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG08	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG09	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG10	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG11	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LG12	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	n/a
-LH01	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH02	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH03	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH04	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH05	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH06	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH07	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH08	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH09	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH10	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH11	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LH12	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	n/a
-LI01	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI02	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI03	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI04	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI05	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI06	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI07	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI08	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI09	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI10	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI11	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LI12	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	n/a
-LJ01	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ02	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ03	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ04	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ05	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ06	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ07	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LJ08	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	n/a
-LOC	EOG	µV	n/a	n/a	LB8	LOC	1024	n/a	n/a
-ROC	EOG	µV	n/a	n/a	LB8	ROC	1024	n/a	n/a
+name	type	units	low_cutoff	high_cutoff	reference	group	sampling_frequency	notch	status	status_description
+C03	EEG	µV	n/a	n/a	LB8	C03	1024	n/a	bad	constant at int32 count 8388544 in 99.8% of samples
+C04	EEG	µV	n/a	n/a	LB8	C04	1024	n/a	bad	constant at int32 count 8388544 in 99.8% of samples
+CZ	EEG	µV	n/a	n/a	LB8	CZ	1024	n/a	bad	constant at int32 count 8388544 in 99.8% of samples
+ECG1	ECG	µV	n/a	n/a	uknown	n/a	1024	n/a	n/a	n/a
+ECG2	ECG	µV	n/a	n/a	uknown	n/a	1024	n/a	n/a	n/a
+FZ	EEG	µV	n/a	n/a	LB8	FZ	1024	n/a	bad	constant at int32 count 8388544 in 99.8% of samples
+LA01	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA02	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA03	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA04	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA05	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA06	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA07	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA09	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA10	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA11	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LA12	SEEG	µV	n/a	n/a	LB8	LA	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB01	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB02	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB03	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB04	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB05	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB06	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB07	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB09	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB10	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB11	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LB12	SEEG	µV	n/a	n/a	LB8	LB	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC01	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC02	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC03	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC04	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC05	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC06	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC07	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC08	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC09	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC10	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC11	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LC12	SEEG	µV	n/a	n/a	LB8	LC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD01	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD02	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD03	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD04	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD05	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD06	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD07	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD08	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD09	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD10	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD11	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LD12	SEEG	µV	n/a	n/a	LB8	LD	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE01	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE02	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE03	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE04	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE05	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE06	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE07	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE08	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE09	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE10	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE11	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LE12	SEEG	µV	n/a	n/a	LB8	LE	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LF01	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LF02	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LF03	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LF04	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+LF05	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 99.0% of samples
+LF06	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 98.4% of samples
+LF07	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 98.7% of samples
+LF08	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 98.7% of samples
+LF09	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LF10	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LF11	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LF12	SEEG	µV	n/a	n/a	LB8	LF	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LG01	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LG02	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LG03	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 99.0% of samples
+LG04	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LG05	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.4% of samples
+LG06	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LG07	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LG08	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 99.0% of samples
+LG09	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.9% of samples
+LG10	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LG11	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 98.2% of samples
+LG12	SEEG	µV	n/a	n/a	LB8	LG	1024	n/a	bad	constant at int32 count 8388544 in 93.3% of samples
+LH01	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 98.6% of samples
+LH02	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LH03	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 99.0% of samples
+LH04	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 99.0% of samples
+LH05	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 98.3% of samples
+LH06	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 98.6% of samples
+LH07	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LH08	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LH09	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 98.6% of samples
+LH10	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LH11	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LH12	SEEG	µV	n/a	n/a	LB8	LH	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LI01	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.3% of samples
+LI02	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LI03	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LI04	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LI05	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.6% of samples
+LI06	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.7% of samples
+LI07	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.9% of samples
+LI08	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.4% of samples
+LI09	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.8% of samples
+LI10	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 98.9% of samples
+LI11	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LI12	SEEG	µV	n/a	n/a	LB8	LI	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ01	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ02	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ03	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ04	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ05	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ06	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ07	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LJ08	SEEG	µV	n/a	n/a	LB8	LJ	1024	n/a	bad	constant at int32 count 8388544 in 99.1% of samples
+LOC	EOG	µV	n/a	n/a	LB8	LOC	1024	n/a	bad	constant at int32 count 8388544 in 100.0% of samples
+ROC	EOG	µV	n/a	n/a	LB8	ROC	1024	n/a	bad	constant at int32 count 8388544 in 99.8% of samples
