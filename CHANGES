@@ -1,3 +1,6 @@
+1.0.4 2026-11-26
+  - electrodes.tsv: 7156 electrode names in 65 files of 65 subjects are zero-padded to the channel names used in channels.tsv and the BrainVision headers (LA1 -> LA01), so that every renamed electrode now matches its channels.tsv row by name (name matches 2030 -> 9186). Only the name column changed; x/y/z and all other columns, channels.tsv, headers and recordings are unchanged. Source: nemarDatasets/nm000438#2 item 1.
+
 1.0.3 2026-11-22
   - The 32 subjects of batches b09-b12 get the 1.0.1 QC, which their conversion skipped: channels.tsv marks 1,907
     channels in 33 runs that are constant at an int32 count with |count| >= 8,388,000 for more than half of the run
