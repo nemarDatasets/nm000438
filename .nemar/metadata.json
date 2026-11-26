@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It contains 103 single-subject releases originally published on IEEG.org and republished on Pennsieve Discover / Epilepsy.Science. The data include electrode localisation (MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, and clinical and outcome variables. The recordings have been converted to BIDS with lossless BrainVision encoding.",
-  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated), split into runs at MEF discontinuities, and written as BrainVision INT_32 (lossless integer counts). Every sample was compared against the decoded MEF. Release sidecars, electrode localisations and defaced anatomical MRI were carried over, and all other release files were placed in sourcedata/.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The data were migrated from IEEG.org and Pennsieve Discover/Epilepsy.Science releases and converted to BIDS in BrainVision format. They are supplemented with per-contact electrode localisation (MNI152 coordinates and FreeSurfer labels), defaced pre-implant MRI, and clinical and outcome variables. The current version covers 103 subjects, 2780 runs, and about 21,000 hours of iEEG.",
+  "methods_description": "Source recordings in MEF 2.1 format were decoded with mef_lib_2_1 with block CRC validation and split at MEF discontinuities. They were written as lossless 32-bit integer BrainVision files, and every sample was verified against the decoded MEF data. Electrode localisation was performed with iEEG-recon. Release sidecars, electrodes and defaced anatomical MRI were carried over, and all other release files were placed in sourcedata/.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,9 +29,7 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
       "term": "Epilepsy",
@@ -686,5 +684,5 @@
     ".xfm",
     ".yml"
   ],
-  "source_hash": "6ec804cef06cf3238acfca6deb712416e96db71e4cd5dc8f39e232bc711198f4"
+  "source_hash": "1cdca24fa218b5617e0bb1c4a8b0275fa06ab47880cec8c3c687b4b8c5cecf9c"
 }
