@@ -1,3 +1,12 @@
+1.0.5 2026-11-28
+  - Imaging is no longer redistributed in the NEMAR copy: 31260 files removed from the tree (26832 iEEG-recon volumes (CT/MRI registration, MNI warps, per-contact masks); 2917 FreeSurfer mri/ volumes, transforms and logs; 619 iEEG-recon QA images; 558 FreeSurfer surfaces; 103 release banner images; 90 iEEG-recon ITK-SNAP workspaces; 90 iEEG-recon HTML viewers; 23 post-surgery T1w, DWI, field maps, BOLD and sidecars (not labelled defaced); 14 post-implant CT (labelled defaced) and sidecar; 11 BIDS-tree pre-implant MRI (labelled defaced) and sidecars; 3 other derivative volumes (post_to_pre)). Reason: face-bearing volumes and QA renders among the
+    releases' imaging derivatives (README 'Imaging is not redistributed in this copy'). The intracranial EEG, sidecars,
+    electrodes.tsv and clinical tables are unchanged. sub-*_sessions.tsv: the ses-preimplant row is dropped for the
+    8 subject(s) whose only pre-implant content was that MRI.
+  - dataset_description.json: SourceDatasets is the PennEPI collection (doi:10.26275/atmf-s8kb) instead of the 103
+    per-patient DOIs, which stay in participants.tsv pennsieve_doi; ReferencesAndLinks states the ds004100 overlap as
+    7 of 103 patients; keyword MRI dropped.
+
 1.0.4 2026-11-26
   - electrodes.tsv: 7156 electrode names in 65 files of 65 subjects are zero-padded to the channel names used in channels.tsv and the BrainVision headers (LA1 -> LA01), so that every renamed electrode now matches its channels.tsv row by name (name matches 2030 -> 9186). Only the name column changed; x/y/z and all other columns, channels.tsv, headers and recordings are unchanged. Source: nemarDatasets/nm000438#2 item 1.
 

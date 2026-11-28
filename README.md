@@ -3,7 +3,7 @@
 ## Overview
 Long-term clinical intracranial EEG (mostly stereo-EEG, some grids/strips) from patients with medication-resistant
 focal epilepsy evaluated at the Penn Epilepsy Center (Hospital of the University of Pennsylvania), with electrode
-localisation (iEEG-recon, MNI152 coordinates and FreeSurfer labels per contact), defaced pre-implant MRI, clinical
+localisation (iEEG-recon, MNI152 coordinates and FreeSurfer labels per contact), clinical
 and outcome variables. The source is 103 single-subject releases "PennEPI000xx" on Pennsieve Discover / Epilepsy.Science
 (publisher: The University of Pennsylvania; creator Nishant Sinha; contributors Erin C. Conrad, Kathryn A. Davis, Joost
 B. Wagenaar, Brian Litt; licence "Creative Commons Attribution" = CC-BY-4.0). Release readme: "Previously published on
@@ -12,7 +12,25 @@ using semi-automated migration methods."
 
 This NEMAR dataset is filled in subject batches; this version holds 103 subject(s), 2780 runs, 21262 h of iEEG.
 
-| participant | Pennsieve release | channels | Hz | runs | hours | defaced MRI | IEEG.org id |
+## Imaging is not redistributed in this copy (from Version 1.0.5, 2026-11-28)
+The Pennsieve releases also contain MRI, CT and imaging derivatives (iEEG-recon registration volumes, QA images and
+HTML viewers; FreeSurfer volumes and surfaces). None of them is part of the NEMAR copy from Version 1.0.5 on. Reason:
+in the releases checked, the iEEG-recon MNI-registered MRI and its QA renders show the head with the face intact, the
+post-surgery T1w, DWI, field maps and BOLD are not labelled defaced, and the "defaced" post-implant CT of one of the two
+patients checked still contains the facial skeleton. To keep one rule, the defaced pre-implant T1w/T2w that Versions up
+to 1.0.4 carried under `ses-preimplant/anat/` (8 subjects) are removed as well. The NEMAR copy keeps the intracranial
+EEG, the electrode coordinates and labels (BIDS electrodes.tsv; iEEG-recon tables in sourcedata) and the clinical
+tables. For imaging, use the original releases: the PennEPI collection on Epilepsy.Science / Pennsieve Discover,
+doi:10.26275/atmf-s8kb (per-patient DOIs in participants.tsv `pennsieve_doi`).
+`sourcedata/pennsieve-<id>-v<ver>/pennsieve_listing.tsv` still lists every release file with its checksum, including
+the files not redistributed here.
+
+## Relation to OpenNeuro ds004100, in short
+7 of the 103 patients (participants.tsv `ds004100_participant`) also appear in OpenNeuro ds004100, which holds short
+ictal and interictal clips of them. This dataset holds their continuous monitoring, and 96 further patients. Details
+in 'Overlap with OpenNeuro ds004100' below.
+
+| participant | Pennsieve release | channels | Hz | runs | hours | defaced MRI in release | IEEG.org id |
 |---|---|---|---|---|---|---|---|
 | sub-PennEPI00004 | 591 v1 (doi:10.26275/ohk1-qwbz) | 116 | 500 | 12 | 140.8 | 0 | n/a |
 | sub-PennEPI00005 | 580 v1 (doi:10.26275/yku7-tnny) | 76 | 500 | 34 | 275.8 | 0 | n/a |
@@ -120,7 +138,7 @@ This NEMAR dataset is filled in subject batches; this version holds 103 subject(
 
 ## Overlap with OpenNeuro ds004100 / NEMAR on004100
 ds004100 ("HUP iEEG Epilepsy Dataset", Bernabei et al.) holds short ictal and interictal EDF clips (minutes) of 58 HUP
-patients. PennEPI holds the full continuous monitoring of IEEG.org recordings plus imaging. The releases state their
+patients. PennEPI holds the full continuous monitoring of IEEG.org recordings (the releases also hold imaging, which is not redistributed here). The releases state their
 IEEG.org name only for PennEPI00049 ("Previously published on ieeg.org as HUP173_phaseII"); sub-HUP173 is in ds004100,
 so sub-PennEPI00049 is the same patient (participants.tsv `ieeg_org_id`, `ds004100_participant`). The other releases do
 not state their IEEG.org id; further overlap was checked from the signal (below). Decision recorded by
@@ -207,16 +225,15 @@ code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identit
   MNI152NLin2009cAsym standard space". Subjects whose release has no electrode localisation get an electrodes.tsv with
   the iEEG contacts of the channel list and coordinates n/a (coordsystem "Other"; see the notes per subject);
   electrode names in electrodes.tsv may drop the leading zero of the channel names (LD1 vs LD01). The coordsystem
-  `IntendedFor` (bids::derivatives/freesurfer/mri/T1.nii.gz) is removed because that file lives in sourcedata here.
-- `ses-preimplant/anat/*_acq-3Ddefaced_T1w|T2w`: the release's defaced pre-implant MRI (`acq-3D_defaced` renamed to a
-  valid BIDS label; empty JSON fields dropped). Other imaging (post-implant CT, post-surgery T1w, DWI, fMRI, field maps),
-  the scalp EEG EDF and all derivatives (FreeSurfer, iEEG-recon modules 1-4, voxtool) are in sourcedata (not BIDS-valid
-  as released).
+  `IntendedFor` (bids::derivatives/freesurfer/mri/T1.nii.gz) is removed because that file is not in the BIDS tree (from Version 1.0.5 it is not redistributed at all).
+- Imaging: none from Version 1.0.5 (see 'Imaging is not redistributed in this copy'). The scalp EEG EDF and the
+  non-imaging derivatives (iEEG-recon electrode tables, transforms and logs; FreeSurfer label files; voxtool) are in
+  sourcedata (not BIDS-valid as released).
 - `participants.tsv`: the release participants.tsv columns (population, sex, MRI lesion, focality, age and type of
   intervention, Engel outcome at 12/24 months, 5-SENSE score), Pennsieve id/version/DOI, the IEEG.org crosswalk, and
   enrichment columns (implant type/hemisphere, contacts, localised contacts, regions sampled).
-- `sourcedata/pennsieve-<id>-v<ver>/`: the complete release (MEF 2.1 originals byte-identical under
-  `files/primary/.../*_ieeg-mef/`, release sidecars, imaging, derivatives, metadata models, readme, manifest, the
+- `sourcedata/pennsieve-<id>-v<ver>/`: the release without its imaging (MEF 2.1 originals byte-identical under
+  `files/primary/.../*_ieeg-mef/`, release sidecars, non-imaging derivatives, metadata models, readme, manifest, the
   Pennsieve file listing with checksums `pennsieve_listing.tsv` and the fetch log). `promoted_to_bids.tsv` lists the
   files that moved into the BIDS tree, `date_scrub.tsv` / `edf_scrub.tsv` the privacy edits (see Privacy), and
   `nemar_convert_log.txt` the conversion log.
@@ -456,8 +473,8 @@ every converted subject (checked by the converter; a non-empty value stops the s
 January 2000, the IEEG.org de-identification epoch, not calendar dates; data unencrypted. Text files of the releases
 (JSON/TSV/CSV/JSONL/logs) are copied with every calendar date set to day 01 (`date_scrub.tsv`; the unedited copies are
 not part of this deposit). The scalp EEG EDF header has its patient field set to "X X X X" and its start date day set to
-01 (`edf_scrub.tsv`). Ages are as released (age at intervention / at session, years). The post-surgery T1w and the CT
-are not labelled defaced in the release and are kept only in sourcedata as released.
+01 (`edf_scrub.tsv`). Ages are as released (age at intervention / at session, years). Imaging is not
+redistributed from Version 1.0.5 (see 'Imaging is not redistributed in this copy').
 
 ## Ethics approval
 University of Pennsylvania Human Research Protections Program, Institutional Review Boards (Protocol 703979, 811097, and/or 821778) (release dataset_description.json).
