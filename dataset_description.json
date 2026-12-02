@@ -1,8 +1,8 @@
 {
-  "Name": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)",
+  "Name": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "License": "CC-BY-4.0",
   "Authors": [
     "Nishant Sinha",
@@ -52,7 +52,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.26275/atmf-s8kb",
+      "DOI": "10.26275/atmf-s8kb",
       "URL": "https://epilepsy.science/collections/590/version/2",
       "Version": "2"
     }

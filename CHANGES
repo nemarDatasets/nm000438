@@ -1,3 +1,11 @@
+1.0.6 2026-12-02
+  - Enrichment: Name 'PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-11-28
   - Imaging is no longer redistributed in the NEMAR copy: 31260 files removed from the tree (26832 iEEG-recon volumes (CT/MRI registration, MNI warps, per-contact masks); 2917 FreeSurfer mri/ volumes, transforms and logs; 619 iEEG-recon QA images; 558 FreeSurfer surfaces; 103 release banner images; 90 iEEG-recon ITK-SNAP workspaces; 90 iEEG-recon HTML viewers; 23 post-surgery T1w, DWI, field maps, BOLD and sidecars (not labelled defaced); 14 post-implant CT (labelled defaced) and sidecar; 11 BIDS-tree pre-implant MRI (labelled defaced) and sidecars; 3 other derivative volumes (post_to_pre)). Reason: face-bearing volumes and QA renders among the
     releases' imaging derivatives (README 'Imaging is not redistributed in this copy'). The intracranial EEG, sidecars,
