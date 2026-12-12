@@ -1,3 +1,7 @@
+1.0.7 2026-12-12
+  - Removed contradictory no-licence boilerplate from README.
+  - Removed the dangling Conversion-section pointer; recording content is unchanged.
+
 1.0.6 2026-12-02
   - Enrichment: Name 'PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration, Pennsieve Discover releases)' -> author title.
   - Enrichment: SourceDatasets DOI bare.

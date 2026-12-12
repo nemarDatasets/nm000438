@@ -566,9 +566,9 @@ Nishant Sinha, Erin C. Conrad, Kathryn A. Davis, Joost B. Wagenaar, Brian Litt. 
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0.
 - Ethics approvals recorded in dataset_description.json: University of Pennsylvania Human Research Protections Program, Institutional Review Boards (Protocol 703979, 811097, and/or 821778).
 
 ## At a glance
 
-- 103 participant(s); task(s): EEG, clinical (conversion is signal-identical; details in Conversion below).
+- 103 participant(s); task(s): EEG, clinical (conversion is signal-identical).

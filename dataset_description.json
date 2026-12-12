@@ -2,7 +2,7 @@
   "Name": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "License": "CC-BY-4.0",
   "Authors": [
     "Nishant Sinha",
