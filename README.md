@@ -562,7 +562,7 @@ compared with the decoded MEF sample (exact equality).
 
 ## Citation and contact
 
-Nishant Sinha, Erin C. Conrad, Kathryn A. Davis, Joost B. Wagenaar, Brian Litt. "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)". https://epilepsy.science/collections/590/version/2. This deposit is a signal-identical BIDS conversion of that release.
+Nishant Sinha, Erin C. Conrad, Kathryn A. Davis, Joost B. Wagenaar, Brian Litt. "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)". https://epilepsy.science/collections/590/version/2. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -571,4 +571,4 @@ Nishant Sinha, Erin C. Conrad, Kathryn A. Davis, Joost B. Wagenaar, Brian Litt. 
 
 ## At a glance
 
-- 103 participant(s); task(s): EEG, clinical (conversion is signal-identical).
+- 103 participant(s); task(s): EEG, clinical (conversion is converted from upstream recordings).
