@@ -1,3 +1,6 @@
+1.0.8 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.7 2026-12-12
   - Removed contradictory no-licence boilerplate from README.
   - Removed the dangling Conversion-section pointer; recording content is unchanged.
