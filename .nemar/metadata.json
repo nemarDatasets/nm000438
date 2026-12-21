@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from 103 patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It includes electrode localisation (iEEG-recon, MNI152 coordinates and FreeSurfer labels per contact) together with clinical and outcome variables. The data were migrated from IEEG.org and Pennsieve/Epilepsy.Science releases and converted from MEF 2.1 to BrainVision for NEMAR. Imaging is not redistributed in this copy.",
-  "methods_description": "Continuous clinical intracranial EEG was recorded at sampling rates of 256-1024 Hz. Source MEF 2.1 files were decoded with mef_lib_2_1 with block CRC validation, split at MEF discontinuities, and written losslessly as BrainVision INT_32. Every sample was compared against the decoded MEF data. Electrodes were localised with iEEG-recon.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from 103 patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The dataset includes electrode localisation (iEEG-recon, MNI152 coordinates and FreeSurfer labels per contact) plus clinical and outcome variables. It is a BIDS conversion of single-subject releases from Epilepsy.Science / Pennsieve Discover, originally published on IEEG.org, and totals about 21,000 hours of recordings across 2779 runs.",
+  "methods_description": "Source MEF 2.1 recordings were decoded with mef_lib_2_1 with block CRC validation, split at MEF discontinuities, and written as lossless BrainVision INT_32 files. Every sample was compared against the decoded MEF data. Electrode localisation used iEEG-recon. Imaging (MRI, CT) and imaging derivatives are not redistributed in this copy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "electrocorticography"
+      "term": "ECoG"
     },
     {
       "term": "Epilepsy",
@@ -639,7 +639,6 @@
     "51.15 TB (52494 files)"
   ],
   "formats": [
-    ".annot",
     ".csv",
     ".edf",
     ".eeg",
@@ -656,5 +655,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4b4f18e46470c4cec84aa5ea0e02836035229d72d975566fa2c9c69d27dde16b"
+  "source_hash": "f9a92738a3f3360bfb20430f58fcceee574ed51ead25c9558ce1687a0420743c"
 }
