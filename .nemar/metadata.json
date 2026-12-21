@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from 103 patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. The dataset includes electrode localisation (iEEG-recon, MNI152 coordinates and FreeSurfer labels per contact) plus clinical and outcome variables. It is a BIDS conversion of single-subject releases from Epilepsy.Science / Pennsieve Discover, originally published on IEEG.org, and totals about 21,000 hours of recordings across 2779 runs.",
-  "methods_description": "Source MEF 2.1 recordings were decoded with mef_lib_2_1 with block CRC validation, split at MEF discontinuities, and written as lossless BrainVision INT_32 files. Every sample was compared against the decoded MEF data. Electrode localisation used iEEG-recon. Imaging (MRI, CT) and imaging derivatives are not redistributed in this copy.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from 103 patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. Recordings were migrated from IEEG.org and converted from MEF 2.1 to BrainVision. The dataset includes per-contact electrode localisation (iEEG-recon, MNI152 coordinates, FreeSurfer labels) and clinical and outcome variables. Imaging data (MRI, CT) are not redistributed in this copy.",
+  "methods_description": "Source releases were published on Pennsieve Discover / Epilepsy.Science and converted for NEMAR from MEF 2.1 to BrainVision INT_32 (lossless integer counts). MEF decoding used mef_lib_2_1 with block CRC validation, and runs were split at MEF discontinuities. Every converted sample was compared against the decoded MEF data. Electrodes were localised with iEEG-recon.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -655,5 +655,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f9a92738a3f3360bfb20430f58fcceee574ed51ead25c9558ce1687a0420743c"
+  "source_hash": "b468b1c11f3d584880d9870f88a212898bf77ff5d9cdaa921df875bd8d677259"
 }
