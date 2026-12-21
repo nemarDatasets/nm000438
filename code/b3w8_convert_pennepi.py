@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """b3w8 c-pennepi converter (adapted from b3w5_convert_mayo.py): one Pennsieve PennEPI release (IEEG.org migration,
-MEF 2.1, one .mef per channel) -> one staged BIDS-iEEG subject in work/c-pennepi/stage/<pid>/.
+MEF 2.1, one .mef per channel) -> one staged BIDS-iEEG subject in <WORK_DIR>/stage/<pid>/.
 
 Per release:
  * gate: the fetch is complete (raw/<pid>.FETCHED, or the fetch TSV is all ok except readme.md, whose listing size 198 is
@@ -25,7 +25,7 @@ import collections, concurrent.futures as cf, csv, datetime as dt, glob, json, o
 import numpy as np
 
 R = "<WORK_ROOT>"
-W = f"{R}/work/c-pennepi"
+W = "<WORK_DIR>"
 RAW, DUMP, STAGE, CONV = f"{W}/raw", f"{W}/dump", f"{W}/stage", f"{W}/conv"
 ENR = f"{R}/harness/b3w8_enrich_pennepi"
 MEF2DUMP = os.environ.get("MEF2DUMP", f"{W}/mef2dump")
@@ -39,10 +39,10 @@ CHUNK = 1 << 19
 # match the subjects already on NEMAR. Default 0 = old behaviour, until Bruno/coordinator decide (deleting run-01 from the
 # published subjects needs Bruno's go). The segment is always reported in the summary (zero_lead).
 # 2026-10-17 18:32 (coordinator; Bruno go for removing the placeholder): the chain submits convert Jobs with a fixed
-# command string, so the switch is ALSO a flag file: work/c-pennepi/chain/SKIP_ZERO_LEAD present -> skip the zero lead.
+# command string, so the switch is ALSO a flag file: <WORK_DIR>/chain/SKIP_ZERO_LEAD present -> skip the zero lead.
 # Env SKIP_ZERO_LEAD=1 forces on, SKIP_ZERO_LEAD=0 forces off; unset -> the flag file decides (read at every start).
 # SKIP_ZERO_LEAD_FLAG overrides the flag path (unit tests only). Backup: b3w8_convert_pennepi.py.bak-20261017-zlflag.
-SKIP_ZERO_LEAD_FLAG = os.environ.get("SKIP_ZERO_LEAD_FLAG", f"{R}/work/c-pennepi/chain/SKIP_ZERO_LEAD")
+SKIP_ZERO_LEAD_FLAG = os.environ.get("SKIP_ZERO_LEAD_FLAG", f"{W}/chain/SKIP_ZERO_LEAD")
 _ZL_ENV = os.environ.get("SKIP_ZERO_LEAD", "")
 SKIP_ZERO_LEAD = (_ZL_ENV == "1") if _ZL_ENV in ("0", "1") else os.path.exists(SKIP_ZERO_LEAD_FLAG)
 SKIP_ZERO_LEAD_SRC = f"env SKIP_ZERO_LEAD={_ZL_ENV}" if _ZL_ENV in ("0", "1") else f"flag file {SKIP_ZERO_LEAD_FLAG} {'present' if SKIP_ZERO_LEAD else 'absent'}"
