@@ -47,7 +47,7 @@
   "GeneratedBy": [
     {
       "Name": "b3w8_convert_pennepi.py + mef2dump (NEMAR conversion)",
-      "Description": "MEF 2.1 decoded with mef_lib_2_1 (block CRCs validated), runs split at MEF discontinuities, written as BrainVision INT_32 (lossless integer counts), every sample compared with the decoded MEF; release sidecars and electrodes carried over; the other non-imaging release files in sourcedata/. From Version 1.0.5 the releases' imaging (MRI, CT) and imaging derivatives are not redistributed in this copy."
+      "Description": "MEF 2.1 decoded with mef_lib_2_1 (block CRCs validated), runs split at MEF discontinuities, written as BrainVision INT_32 (lossless integer counts), every sample compared with the decoded MEF; release sidecars and electrodes carried over; from Version 1.0.8 the other release files (sourcedata/) are not part of this copy. From Version 1.0.5 the releases' imaging (MRI, CT) and imaging derivatives are not redistributed in this copy."
     }
   ],
   "SourceDatasets": [
