@@ -10,7 +10,7 @@ B. Wagenaar, Brian Litt; licence "Creative Commons Attribution" = CC-BY-4.0). Re
 ieeg.org, this dataset has been supplemented with metadata, imaging, derivatives and republished on Epilepsy.Science
 using semi-automated migration methods."
 
-This NEMAR dataset is filled in subject batches; this version holds 103 subject(s), 2780 runs, 21262 h of iEEG.
+This NEMAR dataset is filled in subject batches; this version holds 103 subject(s), 2779 runs, 21261 h of iEEG.
 
 ## Imaging is not redistributed in this copy (from Version 1.0.5, 2026-11-28)
 The Pennsieve releases also contain MRI, CT and imaging derivatives (iEEG-recon registration volumes, QA images and
@@ -97,7 +97,7 @@ in 'Overlap with OpenNeuro ds004100' below.
 | sub-PennEPI00078 | 643 v1 (doi:10.26275/ygs7-ob9z) | 138 | 1024 | 16 | 138.2 | 0 | n/a |
 | sub-PennEPI00080 | 650 v1 (doi:10.26275/r0iz-klaz) | 238 | 1024 | 19 | 144.8 | 0 | n/a |
 | sub-PennEPI00081 | 649 v1 (doi:10.26275/apyx-xccs) | 181 | 1024 | 11 | 168.8 | 0 | n/a |
-| sub-PennEPI00082 | 549 v1 (doi:10.26275/iqgp-3b0i) | 226 | 1024 | 960 | 316.3 | 1 | n/a |
+| sub-PennEPI00082 | 549 v1 (doi:10.26275/iqgp-3b0i) | 226 | 1024 | 959 | 316.3 | 1 | n/a |
 | sub-PennEPI00083 | 550 v1 (doi:10.26275/dlmu-465o) | 147 | 1024 | 13 | 113.0 | 1 | n/a |
 | sub-PennEPI00084 | 648 v1 (doi:10.26275/zx21-idgn) | 114 | 1024 | 14 | 162.5 | 0 | n/a |
 | sub-PennEPI00086 | 551 v1 (doi:10.26275/syt8-qasv) | 117 | 1024 | 9 | 139.9 | 0 | n/a |
@@ -181,7 +181,7 @@ code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identit
 
 ## Notes from an external review (Oct 2026)
 
-- **Short runs.** 798 of the 2,194 runs are shorter than 1 s (750 of them in sub-PennEPI00082). They are the MEF
+- **Short runs.** 828 of the 2,779 runs are shorter than 1 s (750 of them in sub-PennEPI00082). They are the MEF
   segments between discontinuities flagged in the MEF block headers (see Data: one run per continuous MEF segment) and are
   kept so that every MEF sample is in the BIDS tree; `scans.tsv` gives each run's offset. Skip them if you need
   continuous signal.
