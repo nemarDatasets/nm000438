@@ -1,5 +1,7 @@
 {
-  "iEEGCoordinateSystem": "fsaverage",
+  "iEEGCoordinateSystem": "MNI152NLin6Asym",
   "iEEGCoordinateUnits": "mm",
-  "iEEGCoordinateSystemDescription": "Coordinates copied from OpenNeuro ds004100 v1.1.3 (doi:10.18112/openneuro.ds004100.v1.1.3, CC0), participant sub-HUP150, for the 58 contacts whose identity was confirmed from the signal (Oct 2026, code/nm000438_ds004100_identity.py: 3 ds004100 clip(s) found inside this subject's recording with normalised cross-correlation >= 0.9; per-contact correlation rule, lead rule). The other 36 contacts stay n/a; the release itself has no localisation. ds004100's coordsystem gives units 'm', but its values are in mm (its description: FreeSurfer surface RAS of a 256x256x256 mm^3 volume). ds004100: Defined by FreeSurfer, the MRI (surface RAS) origin is at the center of a 256×256×256 mm^3 anisotropic volume (may not be in the center of the head)."
+  "iEEGCoordinateSystemDescription": "Transformation of electrodes to MNI152NLin2009cAsym standard space",
+  "iEEGCoordinateProcessingDescription": "derivatives/ieeg_recon/dataset_description.json: PipelineSteps, Name: Module4_MNI152_Transformation",
+  "iEEGCoordinateProcessingReference": "Lucas A, Scheid BH, Pattnaik AR, Gallagher R, Mojena M, Tranquille A, Prager B, Gleichgerrcht E, Gong R, Litt B, Davis KA, Das S, Stein JM, Sinha N. iEEG-recon: A fast and scalable pipeline for accurate reconstruction of intracranial electrodes and implantable devices. Epilepsia. 2024 Mar;65(3):817-829. doi: 10.1111/epi.17863. Epub 2024 Jan 10. PMID: 38148517; PMCID: PMC10948311."
 }
