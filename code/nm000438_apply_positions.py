@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jfb1030 final lane (Oct 2026), nm000438: write ds004100 positions for the subjects whose identity was CONFIRMED by
+"""Final lane (Oct 2026), nm000438: write ds004100 positions for the subjects whose identity was CONFIRMED by
 nm438_ds004100_identity.py (report JSON). Per subject: electrodes.tsv x/y/z for the accepted contacts (confirmed from the signal,
 not contradicted, lead rule applied) that have exactly one non-n/a position in ds004100's space-fsaverage electrodes.tsv;
 every other contact stays n/a. coordsystem.json = ds004100's space (fsaverage), units mm (ds004100 says 'm' but its values and
@@ -57,7 +57,7 @@ for sub, S in rep["subjects"].items():
     d = {"iEEGCoordinateSystem": "fsaverage", "iEEGCoordinateUnits": "mm",
          "iEEGCoordinateSystemDescription": (
              f"Coordinates copied from OpenNeuro ds004100 v1.1.3 (doi:10.18112/openneuro.ds004100.v1.1.3, CC0), participant {hup}, "
-             f"for the {n} contacts whose identity was confirmed from the signal (Oct 2026, code/jfb1030_nm000438_ds004100_identity.py: "
+             f"for the {n} contacts whose identity was confirmed from the signal (Oct 2026, code/nm000438_ds004100_identity.py: "
              f"{len(clips)} ds004100 clip(s) found inside this subject's recording with normalised cross-correlation >= 0.9; per-contact correlation rule, "
              f"lead rule). The other {len(rows) - n} contacts stay n/a; the release itself has no localisation. ds004100's coordsystem gives units 'm', "
              f"but its values are in mm (its description: FreeSurfer surface RAS of a 256x256x256 mm^3 volume). ds004100: "

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jfb1030 final lane (Oct 2026), nm000438 Julien #6 / coordinator decision 9: are sub-PennEPI00021, 00032, 00041, 00042, 00044,
+"""Final lane (Oct 2026), nm000438 Julien #6 / coordinator decision 9: are sub-PennEPI00021, 00032, 00041, 00042, 00044,
 00061 the same patients as OpenNeuro ds004100 participants (signal identity)? Runs INSIDE a Voyager Job, READ-ONLY on NEMAR S3.
 
 Candidates (pre-stated): the ds004100 participant whose iEEG channel-name set is closest (Jaccard) to the PennEPI subject's;

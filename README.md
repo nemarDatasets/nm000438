@@ -176,8 +176,8 @@ them; their positions stay n/a. The ds004100 participant id is in participants.t
 848 contacts from ds004100's space-fsaverage electrodes.tsv into electrodes.tsv; coordsystem.json gives the space
 fsaverage with units mm. ds004100's coordsystem says units 'm', but its values and its own description
 (256x256x256 mm^3 volume) are in mm. Channel types were not changed: ds004100 types every channel of a file the same
-way, so its types do not describe single contacts. Code and per-clip numbers: code/jfb1030_nm000438_ds004100_identity.py,
-code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identity.json.
+way, so its types do not describe single contacts. Code and per-clip numbers: code/nm000438_ds004100_identity.py,
+code/nm000438_apply_positions.py, code/nm000438_ds004100_identity.json.
 
 ## Notes from an external review (Oct 2026)
 
@@ -195,7 +195,7 @@ code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identit
   outer canthus) `EEG` where every other release types it `EOG`; sub-PennEPI00004's release types `FP1`/`FP2` `ECOG`; both
   are the releases' own types and are kept. Corrected Oct 2026: the case-mismatched names now carry the release type `EEG`
   (2,123 channels.tsv rows in the 9 subjects, `_ieeg.json` channel counts recounted; script
-  code/jfb1030_nm000438_scalp_types.py).
+  code/nm000438_scalp_types.py).
 - **Positions.** 14 of the 71 participants have no electrode localisation in their release. An external review reported
   that 6 of them (sub-PennEPI00021, 00032, 00041, 00042, 00044, 00061) are ds004100 participants. Checked from the signal
   (Oct 2026): 6 of the 6 are confirmed. 489 contacts now have fsaverage positions from ds004100 (see 'Overlap
