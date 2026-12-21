@@ -227,8 +227,8 @@ code/jfb1030_nm000438_apply_positions.py, code/jfb1030_nm000438_ds004100_identit
   electrode names in electrodes.tsv may drop the leading zero of the channel names (LD1 vs LD01). The coordsystem
   `IntendedFor` (bids::derivatives/freesurfer/mri/T1.nii.gz) is removed because that file is not in the BIDS tree (from Version 1.0.5 it is not redistributed at all).
 - Imaging: none from Version 1.0.5 (see 'Imaging is not redistributed in this copy'). The scalp EEG EDF and the
-  non-imaging derivatives (iEEG-recon electrode tables, transforms and logs; FreeSurfer label files; voxtool) are in
-  sourcedata (not BIDS-valid as released).
+  non-imaging derivatives (iEEG-recon electrode tables, transforms and logs; voxtool) are in sourcedata (not BIDS-valid
+  as released); the FreeSurfer label maps (`label/*.annot`) are not included.
 - `participants.tsv`: the release participants.tsv columns (population, sex, MRI lesion, focality, age and type of
   intervention, Engel outcome at 12/24 months, 5-SENSE score), Pennsieve id/version/DOI, the IEEG.org crosswalk, and
   enrichment columns (implant type/hemisphere, contacts, localised contacts, regions sampled).
