@@ -175,7 +175,9 @@ them; their positions stay n/a. The ds004100 participant id is in participants.t
 6 subjects are the same patients in both datasets (count them once). Positions were copied for 489 of their
 848 contacts from ds004100's space-fsaverage electrodes.tsv into electrodes.tsv; coordsystem.json gives the space
 fsaverage with units mm. ds004100's coordsystem says units 'm', but its values and its own description
-(256x256x256 mm^3 volume) are in mm. Channel types were not changed: ds004100 types every channel of a file the same
+(256x256x256 mm^3 volume) are in mm. Since 2026-12-21 sub-PennEPI00032 carries the MNI coordinates and labels of its
+own release instead (see 'Positions' below), so 431 of the 754 contacts of the other 5 subjects keep fsaverage
+positions. Channel types were not changed: ds004100 types every channel of a file the same
 way, so its types do not describe single contacts. Code and per-clip numbers: code/nm000438_ds004100_identity.py,
 code/nm000438_apply_positions.py, code/nm000438_ds004100_identity.json.
 
@@ -196,10 +198,17 @@ code/nm000438_apply_positions.py, code/nm000438_ds004100_identity.json.
   are the releases' own types and are kept. Corrected Oct 2026: the case-mismatched names now carry the release type `EEG`
   (2,123 channels.tsv rows in the 9 subjects, `_ieeg.json` channel counts recounted; script
   code/nm000438_scalp_types.py).
-- **Positions.** 14 of the 71 participants have no electrode localisation in their release. An external review reported
-  that 6 of them (sub-PennEPI00021, 00032, 00041, 00042, 00044, 00061) are ds004100 participants. Checked from the signal
-  (Oct 2026): 6 of the 6 are confirmed. 489 contacts now have fsaverage positions from ds004100 (see 'Overlap
-  with OpenNeuro ds004100'); the other contacts, and the other 8 participants, stay n/a.
+- **Positions.** 15 of the 103 participants have no electrodes.tsv in their release. Two of them, sub-PennEPI00032 and
+  sub-PennEPI00097, have the release's own iEEG-recon tables in sourcedata
+  (`files/derivatives/ieeg_recon/module4/electrodes2ROI_mni.csv`). Since 2026-12-21 their electrodes.tsv carries the
+  MNI coordinates (`mm_x`, `mm_y`, `mm_z`) and `roi` labels of that table (the release electrodes.tsv of the other 88
+  subjects holds the values of the same table, some rounded) and the same coordsystem.json, for 93 of 94 and 160 of
+  162 contacts (RH12, RPV12 and RT08 are not in the table and stay n/a). An external review reported that 6 of the 15
+  (sub-PennEPI00021, 00032, 00041, 00042, 00044, 00061) are ds004100 participants. Checked from the signal (Oct 2026):
+  6 of the 6 are confirmed; the 5 other than sub-PennEPI00032 have fsaverage positions from ds004100 for 431 contacts
+  and no labels (see 'Overlap with OpenNeuro ds004100'). Coverage: 90 subjects have MNI coordinates and `roi` labels, 5 have partial fsaverage
+  coordinates from ds004100 and no labels, and 8 (sub-PennEPI00005, 00007, 00014, 00052, 00102, 00108, 00211, 00212)
+  have no localisation (coordinates n/a).
 
 ## Data
 - `sub-*/ses-postimplant/ieeg/*_task-clinical_run-NN_ieeg.vhdr/.eeg/.vmrk`: BrainVision INT_32, the MEF integer samples
@@ -222,8 +231,11 @@ code/nm000438_apply_positions.py, code/nm000438_ds004100_identity.json.
   `atlas_label_aal3_coarse`; see electrodes.json). The release writes the space as "MNI152NLin6ASym", which is not a
   BIDS label; it is written here as the BIDS template label "MNI152NLin6Asym" (case only, file names and
   iEEGCoordinateSystem). Source inconsistency kept as released: the description says "Transformation of electrodes to
-  MNI152NLin2009cAsym standard space". Subjects whose release has no electrode localisation get an electrodes.tsv with
-  the iEEG contacts of the channel list and coordinates n/a (coordsystem "Other"; see the notes per subject);
+  MNI152NLin2009cAsym standard space". Subjects whose release has no electrodes.tsv get an electrodes.tsv with
+  the iEEG contacts of the channel list and coordinates n/a (coordsystem "Other"; see the notes per subject), except
+  the ds004100 subjects (fsaverage, see 'Overlap with OpenNeuro ds004100') and sub-PennEPI00032 and sub-PennEPI00097,
+  whose coordinates and labels come from the release's iEEG-recon module4 table with the coordsystem.json above (file
+  names without the space entity; see 'Positions');
   electrode names in electrodes.tsv may drop the leading zero of the channel names (LD1 vs LD01). The coordsystem
   `IntendedFor` (bids::derivatives/freesurfer/mri/T1.nii.gz) is removed because that file is not in the BIDS tree (from Version 1.0.5 it is not redistributed at all).
 - Imaging: none from Version 1.0.5 (see 'Imaging is not redistributed in this copy'). The scalp EEG EDF and the
@@ -277,7 +289,7 @@ code/nm000438_apply_positions.py, code/nm000438_ds004100_identity.json.
 - sub-PennEPI00030: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00031: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00031: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
-- sub-PennEPI00032: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 94 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 58 contacts filled from ds004100 sub-HUP150 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100')
+- sub-PennEPI00032: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 94 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); Oct 2026: 58 contacts filled from ds004100 sub-HUP150 (fsaverage, mm; signal identity, see 'Overlap with OpenNeuro ds004100'); 2026-12-21: replaced by x/y/z and roi from the release's iEEG-recon table sourcedata/pennsieve-608-v1/files/derivatives/ieeg_recon/module4/electrodes2ROI_mni.csv for 93 of 94 contacts (RH12 is not in the table), coordsystem.json as for the release-localised subjects (MNI152NLin6Asym)
 - sub-PennEPI00033: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00033: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00034: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
@@ -403,7 +415,7 @@ code/nm000438_apply_positions.py, code/nm000438_ds004100_identity.json.
 - sub-PennEPI00096: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00096: sub-PennEPI00096_ses-postimplant_task-clinical: 2 MEF channel(s) not in the release channels.tsv: ['Cz', 'Fz']
 - sub-PennEPI00096: sub-PennEPI00096_ses-postimplant_task-clinical: 2 release channels.tsv row(s) without a MEF file: ['CZ', 'FZ']
-- sub-PennEPI00097: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 162 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a)
+- sub-PennEPI00097: no electrodes.tsv/coordsystem.json in the release: electrodes.tsv lists the 162 iEEG contacts of the channel list with coordinates n/a (coordsystem Other, units n/a); 2026-12-21: x/y/z and roi from the release's iEEG-recon table sourcedata/pennsieve-646-v1/files/derivatives/ieeg_recon/module4/electrodes2ROI_mni.csv for 160 of 162 contacts (RPV12 and RT08 are not in the table), coordsystem.json as for the release-localised subjects (MNI152NLin6Asym)
 - sub-PennEPI00098: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
 - sub-PennEPI00098: coordsystem: release iEEGCoordinateSystem 'MNI152NLin6ASym' (and the file space label) written as the BIDS template label 'MNI152NLin6Asym' (case only); the release description naming MNI152NLin2009cAsym is kept verbatim
 - sub-PennEPI00099: coordsystem IntendedFor 'bids::derivatives/freesurfer/mri/T1.nii.gz' removed (target is in sourcedata/.../files/derivatives/, not in the BIDS tree)
