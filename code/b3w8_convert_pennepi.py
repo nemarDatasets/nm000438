@@ -24,7 +24,7 @@ Usage: b3w8_convert_pennepi.py <pid> [<pid> ...]   env PAR (decode threads, 16),
 import collections, concurrent.futures as cf, csv, datetime as dt, glob, json, os, re, shutil, subprocess, sys, time, traceback
 import numpy as np
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
+R = "<WORK_ROOT>"
 W = f"{R}/work/c-pennepi"
 RAW, DUMP, STAGE, CONV = f"{W}/raw", f"{W}/dump", f"{W}/stage", f"{W}/conv"
 ENR = f"{R}/harness/b3w8_enrich_pennepi"

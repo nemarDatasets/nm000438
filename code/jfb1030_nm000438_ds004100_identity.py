@@ -42,7 +42,7 @@ if ONLY:
 
 cfg = json.load(open(os.path.expanduser("~/.config/nemar/config.json")))
 acc = cfg["accounts"][cfg["activeAccount"]]; API = (acc.get("apiUrl") or "https://api.nemar.org").rstrip("/")
-VER = json.load(open("/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/harness/laneB_nemar/node_modules/nemar-cli/package.json"))["version"]
+VER = json.load(open("<WORK_ROOT>/harness/laneB_nemar/node_modules/nemar-cli/package.json"))["version"]
 
 
 def find(d, *keys):
