@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)",
-  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from 103 patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It includes per-contact electrode localisation (iEEG-recon, MNI152 coordinates, FreeSurfer labels) along with clinical and outcome variables. The data were migrated from IEEG.org and Pennsieve/Epilepsy.Science releases and converted from MEF 2.1 to BrainVision format. Imaging is not redistributed in this copy.",
-  "methods_description": "Source MEF 2.1 recordings were decoded with mef_lib_2_1 (block CRCs validated), split into runs at MEF discontinuities, and written losslessly as BrainVision INT_32. Every sample was compared against the decoded MEF data. Electrode localisation was performed with iEEG-recon.",
+  "description": "PennEPI is a collection of long-term clinical intracranial EEG recordings, mostly stereo-EEG with some grids and strips, from 103 patients with medication-resistant focal epilepsy evaluated at the Penn Epilepsy Center. It includes per-contact electrode localisation (iEEG-recon, MNI152 coordinates, FreeSurfer labels) and clinical and outcome tables. The recordings were migrated from IEEG.org and the Pennsieve/Epilepsy.Science releases and converted to BIDS with BrainVision data files. Imaging data are not redistributed in this copy.",
+  "methods_description": "Original MEF 2.1 recordings were decoded with mef_lib_2_1 with block CRC validation, split at MEF discontinuities, and written losslessly as BrainVision INT_32. Every sample was compared against the decoded MEF data. Electrode coordinates and labels were carried over from the source releases, which were localised with iEEG-recon.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "ECoG"
+      "term": "electrocorticography"
     },
     {
       "term": "Epilepsy",
@@ -648,5 +648,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b12a2f961907add88af545547bb3e7396ac45096a941493e5520d0a2b3f42b2e"
+  "source_hash": "e2bbcf745e0a59a9aecff0c3a602e917b192f8a8c20bf68b01e8f09c5e58c661"
 }
