@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000438-blue)](https://doi.org/10.82901/nemar.nm000438)
+
 # PennEPI: Penn Epilepsy Center multimodal intracranial EEG (IEEG.org migration)
 
 ## Overview
